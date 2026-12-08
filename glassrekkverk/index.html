@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glass & Tre AS – Glassrekkverk og snekkerarbeid i Os (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Glass & Tre AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#12303a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2312303a'/%3E%3Crect x='8' y='9' width='16' height='14' rx='1' fill='%23a9d6e5' opacity='.6'/%3E%3Cpath d='M6 9h20' stroke='%23c98a4b' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#f5f7f6;--bg2:#e7eeee;--ink:#12303a;--mut:#58707a;--mut2:#94a9b1;--dark:#12303a;--dark2:#183c48;--dark3:#1f4957;
+--acc:#c98a4b;--acc2:#e3ab72;--accink:#fff;--line:rgba(18,48,58,.12);--lined:rgba(255,255,255,.12);
+--disp:'Newsreader',Georgia,serif;--ser:'Newsreader',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+h2{font-weight:300;letter-spacing:-.035em}
+h2 .s,.s{font-style:italic;font-weight:300}
+.logo{font-weight:500;font-size:22px;letter-spacing:-.01em}
+.rad2 h3{font-weight:300}
+.sp button{font-weight:400}
+.tlf{font-weight:300}
+.cur.stor{background:rgba(255,255,255,.18);backdrop-filter:blur(6px) saturate(1.6);-webkit-backdrop-filter:blur(6px) saturate(1.6);border:1px solid rgba(255,255,255,.6);color:#fff}
+
+/* preloader: glassrute */
+#laster{background:var(--dark)}
+#laster .rute{width:120px;height:150px;border:1.5px solid rgba(169,214,229,.7);border-radius:4px;position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(169,214,229,.12),rgba(169,214,229,.03))}
+#laster .rute::after{content:"";position:absolute;top:-20%;left:-80%;width:40%;height:140%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:glint 1.2s var(--ease) .3s forwards}
+@keyframes glint{to{left:150%}}
+#laster .list{position:absolute;top:calc(50% - 85px);left:calc(50% - 75px);width:150px;height:10px;background:var(--acc);border-radius:2px;transform:scaleX(0);animation:list .8s var(--ease) .1s forwards}
+@keyframes list{to{transform:scaleX(1)}}
+
+/* hero */
+.hero{position:relative;height:100vh;min-height:720px;max-height:1100px;color:#fff;overflow:hidden;background:var(--dark);isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 2.4s var(--ease)}
+.klar .bg img{transform:scale(1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,48,58,.5),rgba(18,48,58,0) 35%,rgba(18,48,58,.2) 60%,rgba(18,48,58,.92)),linear-gradient(90deg,rgba(18,48,58,.5),transparent 60%)}
+.hero .glass{position:absolute;right:6vw;top:22%;width:min(380px,30vw);aspect-ratio:.78;border-radius:6px;border:1px solid rgba(255,255,255,.55);background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.03));backdrop-filter:blur(2px) saturate(1.4) brightness(1.08);-webkit-backdrop-filter:blur(2px) saturate(1.4) brightness(1.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 40px 80px -30px rgba(0,0,0,.4);transform:perspective(900px) rotateY(var(--ry,-14deg)) rotateX(var(--rx,4deg));transition:transform .2s linear;overflow:hidden}
+.hero .glass::after{content:"";position:absolute;top:-30%;left:var(--gl,-60%);width:45%;height:160%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-18deg)}
+.hero .glass .topp{position:absolute;left:-1px;right:-1px;top:-1px;height:16px;background:linear-gradient(180deg,#d9a46e,#a8703c);border-radius:4px 4px 0 0}
+.hero .glass span{position:absolute;bottom:16px;left:18px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.85}
+.hero .inn{position:absolute;left:0;right:0;bottom:0;padding-bottom:64px}
+.kicker{color:#d9eef5}
+h1{font-family:var(--disp);font-weight:300;font-size:clamp(58px,9.4vw,156px);line-height:.9;letter-spacing:-.045em;margin:22px 0 26px}
+h1 .s{color:var(--acc2)}
+.hero .nede{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.hero .lead{font-size:19px;color:#d8e6ea;max-width:470px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.stripe dd{font-weight:300}
+
+/* utsikt-velger */
+.velger{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
+.typer{display:grid;gap:10px;margin:34px 0}
+.typer button{display:grid;grid-template-columns:56px 1fr auto;gap:18px;align-items:center;text-align:left;padding:16px 20px 16px 16px;border:1px solid var(--line);border-radius:18px;transition:all .4s var(--ease)}
+.typer button:hover{border-color:var(--ink)}
+.typer button.p{background:var(--dark);color:#fff;border-color:var(--dark)}
+.typer .ik{width:56px;height:56px;border-radius:12px;background:var(--bg2);display:grid;place-items:center}
+.typer button.p .ik{background:rgba(255,255,255,.08)}
+.typer .ik svg{width:34px}
+.typer b{font:400 22px var(--disp);display:block;letter-spacing:-.01em}
+.typer small{color:var(--mut);font-size:14px}
+.typer button.p small{color:var(--mut2)}
+.typer em{font-style:normal;font-size:13px;color:var(--acc)}
+.scene{position:relative;aspect-ratio:1.25;border-radius:calc(var(--r)*1.4);overflow:hidden;background:#000}
+.scene>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.scene .lag{transition:opacity .7s var(--ease)}
+.måler{position:absolute;left:20px;top:20px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-radius:16px;padding:14px 18px;min-width:200px}
+.måler small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.måler b{display:block;font:400 40px var(--disp);letter-spacing:-.03em;line-height:1.05}
+.måler i{display:block;height:4px;border-radius:4px;background:var(--bg2);margin-top:8px;overflow:hidden}
+.måler i::after{content:"";display:block;height:100%;width:var(--u,90%);background:linear-gradient(90deg,var(--acc),#5fb3cf);transition:width .8s var(--ease)}
+
+/* materialer horisontalt */
+.horis{position:relative;height:300vh}
+.horis .klistre{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center}
+.horis .spor{display:flex;gap:28px;padding-left:4vw;will-change:transform}
+.horis .intro{flex:none;width:min(440px,80vw);padding-right:40px;display:flex;flex-direction:column;justify-content:center}
+.horis .kort{flex:none;width:min(440px,78vw);height:min(64vh,560px);border-radius:calc(var(--r)*1.2);overflow:hidden;position:relative;color:#fff}
+.horis .kort img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.horis .kort:hover img{transform:scale(1.05)}
+.horis .kort::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,48,58,.9),transparent 55%)}
+.horis .kort div{position:absolute;left:28px;right:28px;bottom:28px;z-index:1}
+.horis .kort span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc2)}
+.horis .kort b{display:block;font:300 34px var(--disp);letter-spacing:-.02em;line-height:1.05;margin:6px 0 8px}
+.horis .kort p{color:#d0dde2;font-size:15px}
+.horis .kort .eks{top:16px;bottom:auto}
+
+/* sitat */
+.sitat{position:relative;padding:170px 0;overflow:hidden;color:#fff;isolation:isolate;text-align:center}
+.sitat>img{position:absolute;inset:-10% 0;width:100%;height:120%;object-fit:cover;z-index:-2}
+.sitat::before{content:"";position:absolute;inset:0;background:rgba(18,48,58,.6);z-index:-1}
+.sitat q{display:block;font:300 clamp(34px,4.6vw,68px)/1.1 var(--disp);letter-spacing:-.03em;max-width:18ch;margin:0 auto;quotes:none}
+.sitat q em{color:var(--acc2)}
+
+@media (max-width:980px){
+  .hero{min-height:680px;height:92vh}.hero .glass{display:none}.hero .lead{font-size:17px}
+  .velger{grid-template-columns:1fr;gap:40px}
+  .måler{left:10px;top:10px;padding:8px 12px;min-width:0;border-radius:12px}.måler b{font-size:26px}.måler small:last-child{display:none!important}
+  .horis{height:auto}.horis .klistre{position:relative;height:auto;padding:96px 0}
+  .horis .spor{overflow-x:auto;scroll-snap-type:x mandatory;padding-right:4vw;transform:none!important;flex-wrap:nowrap}
+  .horis .kort{scroll-snap-align:start;height:440px}
+  .horis .intro{width:80vw}
+}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="rute"></div><div class="list"></div><div class="navn">GLASS &amp; TRE · OS</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Glass &amp; Tre AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#c98a4b"/><rect x="10" y="13" width="18" height="16" rx="1" fill="#a9d6e5" opacity=".75"/><path d="M8 12h22" stroke="#12303a" stroke-width="3" stroke-linecap="round"/></svg><span>Glass &amp; Tre<small>Rekkverk · Snekker · Os</small></span></a>
+  <div class="menu"><a href="#utsikt">Velg rekkverk</a><a href="#tjenester">Tjenester</a><a href="#verksted">Verkstedet</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="tel:+4748233823"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>482 33 823</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#utsikt"><span>01</span>Velg rekkverk</a><a class="st" href="#tjenester"><span>02</span>Tjenester</a><a class="st" href="#verksted"><span>03</span>Verkstedet</a><a class="st" href="#kontakt"><span>04</span>Kontakt</a></div><div class="bunn">482 33 823<br>post@glassrekkverk.no<br>Hegglandsdalsvegen 999, Os</div></div>
+
+<header class="hero" id="top">
+  <div class="bg"><img src="../assets/foto/fjord-1.jpg" alt="" fetchpriority="high"></div>
+  <div class="glass" id="glass" aria-hidden="true"><div class="topp"></div><span>Herdet glass · Håndlist i tre</span></div>
+  <div class="inn"><div class="wrap">
+    <span class="kicker fade"><i></i>Glassrekkverk og snekkerarbeid i Os siden 2013</span>
+    <h1><span class="l"><span>Behold</span></span><span class="l"><span><span class="s">utsikten.</span></span></span></h1>
+    <div class="nede">
+      <p class="lead fade">Rekkverk i glass og tre til terrasse, balkong og trapp. Laget i eget snekkerverksted i Os, montert hos deg i Bjørnafjorden og Bergen.</p>
+      <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Få et tilbud <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#utsikt">Se forskjellen</a></div>
+    </div>
+  </div></div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Etablert</dt><dd>2013</dd></div><div><dt>Verksted</dt><dd>Os, <span class="s">Bjørnafjorden</span></dd></div><div><dt>Fag</dt><dd>Glass og tre</dd></div><div><dt>Org.nr.</dt><dd>912 338 762</dd></div>
+</div></div>
+
+<section class="seksjon" id="utsikt"><div class="wrap velger">
+  <div>
+    <span class="etikett rv">Velg rekkverk</span>
+    <h2 class="rv">Hvor mye utsikt<br><span class="s">vil du se?</span></h2>
+    <div class="typer rv d1" id="typer">
+      <button data-t="tre"><span class="ik"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h28M6 8v22M11 8v22M16 8v22M21 8v22M26 8v22"/></svg></span><span><b>Tre</b><small>Klassisk spilerekkverk</small></span><em id="u-tre"></em></button>
+      <button data-t="kombi"><span class="ik"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h28M5 8v22M29 8v22"/><rect x="8" y="11" width="18" height="17" rx="1" fill="currentColor" opacity=".15"/></svg></span><span><b>Glass og tre</b><small>Glass med håndlist og stolper i tre</small></span><em id="u-kombi"></em></button>
+      <button class="p" data-t="glass"><span class="ik"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h28"/><rect x="5" y="10" width="11" height="19" rx="1" fill="currentColor" opacity=".15"/><rect x="18" y="10" width="11" height="19" rx="1" fill="currentColor" opacity=".15"/></svg></span><span><b>Helglass</b><small>Glass med topplist, nesten usynlig</small></span><em id="u-glass"></em></button>
+    </div>
+    <a class="btn btn-d mag rv d2" href="#kontakt" id="velgbtn">Få pris på helglass <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <div class="scene rv d1" id="scene" data-cur="stor" data-curtekst="Bytt">
+    <img src="../assets/foto/fjord-1.jpg" alt="">
+    <svg viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid slice">
+      <defs><linearGradient id="treg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d9a46e"/><stop offset="1" stop-color="#9c6532"/></linearGradient>
+        <linearGradient id="gl" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="rgba(255,255,255,.22)"/><stop offset=".5" stop-color="rgba(220,240,248,.08)"/><stop offset="1" stop-color="rgba(255,255,255,.18)"/></linearGradient></defs>
+      <rect x="0" y="690" width="1000" height="110" fill="#6d4a2b"/><path d="M0 690h1000" stroke="#4a311b" stroke-width="4"/>
+      <g fill="none" stroke="rgba(0,0,0,.18)" stroke-width="2"><path d="M0 720h1000M0 750h1000M0 780h1000"/></g>
+      <g class="lag" id="l-tre"><rect x="0" y="420" width="1000" height="26" fill="url(#treg)"/><g id="spiler"></g><rect x="0" y="660" width="1000" height="16" fill="#9c6532"/></g>
+      <g class="lag" id="l-kombi"><rect x="0" y="420" width="1000" height="26" fill="url(#treg)"/><g id="kombi"></g></g>
+      <g class="lag" id="l-glass"><g id="ruter"></g><rect x="0" y="430" width="1000" height="10" rx="3" fill="#cfd6d9"/></g>
+    </svg>
+    <div class="måler"><small>Utsikt bevart</small><b id="uprosent">94 %</b><i id="ubar"></i><small style="display:block;margin-top:8px;letter-spacing:.04em;text-transform:none;font-size:11px">Beregnet fra illustrasjonen</small></div>
+  </div>
+</div></section>
+
+<section class="seksjon mork" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Tjenester</span><h2 class="rv">Glass, tre<br><span class="s">og alt imellom.</span></h2></div><p class="rv d1">Vi lager det meste selv i verkstedet, så delene passer når de kommer på plass hos deg.</p></div>
+  <div class="liste" id="liste">
+    <a href="#kontakt" class="rad2 rv" data-img="glass-1" data-v="Glassrekkverk"><span class="nr">01</span><h3>Glassrekkverk</h3><p>Til terrasse og balkong, med topplist i tre eller metall.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/glass-1.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="glass-2" data-v="Trapp"><span class="nr">02</span><h3>Trapp og rekkverk inne</h3><p>Glass langs trapp og gallerier, som slipper lyset gjennom huset.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/glass-2.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="glass-3" data-v="Levegg"><span class="nr">03</span><h3>Levegg og vindskjerm</h3><p>Ly for vinden på terrassen uten å miste lyset og utsikten.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/glass-3.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="glass-5" data-v="Snekker"><span class="nr">04</span><h3>Snekkerarbeid</h3><p>Håndlister, trapper og bygningsdetaljer laget på mål i eget verksted.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/glass-5.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="glass-4" data-v="Næring"><span class="nr">05</span><h3>Næring og borettslag</h3><p>Rekkverk på flere balkonger samtidig, med lik utførelse på alle.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/glass-4.jpg" alt="" loading="lazy"></div></a>
+  </div>
+</div></section>
+
+<section class="horis" id="verksted"><div class="klistre"><div class="spor" id="spor">
+  <div class="intro"><span class="etikett">Verkstedet</span><h2>Fra planke<br><span class="s">til terrasse.</span></h2><p style="color:var(--mut);margin-top:22px">Rull videre og se hvordan et rekkverk blir til, fra materialvalg til ferdig montert.</p></div>
+  <div class="kort" data-cur="stor"><img src="../assets/foto/glass-8.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><div><span>01 · Materialer</span><b>Riktig tre</b><p>Vi velger virke som tåler vær og vind på Vestlandet.</p></div></div>
+  <div class="kort" data-cur="stor"><img src="../assets/foto/glass-5.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><div><span>02 · Mål</span><b>Målt på stedet</b><p>Alt tilpasses terrassen din, ikke omvendt.</p></div></div>
+  <div class="kort" data-cur="stor"><img src="../assets/foto/glass-7.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><div><span>03 · Verksted</span><b>Laget i Os</b><p>Håndlister og detaljer høvles og bearbeides i eget verksted.</p></div></div>
+  <div class="kort" data-cur="stor"><img src="../assets/foto/glass-6.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><div><span>04 · Beslag</span><b>Solide festepunkter</b><p>Glass og stolper festes trygt og ryddig.</p></div></div>
+  <div class="kort" data-cur="stor"><img src="../assets/foto/glass-1.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><div><span>05 · Montering</span><b>Ferdig hos deg</b><p>Vi monterer, rydder og går over resultatet sammen med deg.</p></div></div>
+</div></div></section>
+
+<section class="sitat" data-mork><img src="../assets/foto/fjord-hus.jpg" alt="" loading="lazy" id="sitatimg"><div class="wrap"><q class="rv">Et godt rekkverk <em>merker du ikke.</em> Du ser bare fjorden.</q></div></section>
+
+<section class="seksjon"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Slik jobber vi</span><h2 class="rv">Enkelt,<br><span class="s">fra mål til montering.</span></h2></div></div>
+  <div class="steg4">
+    <div><span class="n">01</span><h4>Ta kontakt</h4><p>Send bilder og omtrentlige mål, så får du et første overslag.</p></div>
+    <div><span class="n">02</span><h4>Befaring</h4><p>Vi måler opp og avklarer type glass, tre og feste.</p></div>
+    <div><span class="n">03</span><h4>Produksjon</h4><p>Delene lages på mål i verkstedet i Os.</p></div>
+    <div><span class="n">04</span><h4>Montering</h4><p>Vi monterer og rydder etter oss.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-bottom:150px"><div class="wrap">
+  <div class="omr rv"><img src="../assets/foto/fjord-hus.jpg" alt="" loading="lazy">
+    <div class="t"><span class="etikett" style="color:var(--acc2)">Område</span><h2>Os og <span class="s">omegn.</span></h2><p>Verkstedet ligger i Hegglandsdalen i Os. Vi monterer i Bjørnafjorden, Bergen og kommunene rundt.</p>
+      <div class="steder"><span class="her">Os</span><span>Søfteland</span><span>Fana</span><span>Bergen</span><span>Fusa</span><span>Tysnes</span><span>Austevoll</span></div></div>
+    <div class="radar"><i></i><i></i><i></i><b></b><span>Os</span></div>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:24px;max-width:340px">Ring gjerne, så tar vi det over telefonen.</p></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Hvor høyt må et rekkverk være?<i></i></button><div class="svar"><div><p>Det avhenger av hvor det står og hvor høyt det er ned. Vi sørger for at rekkverket følger kravene for akkurat din terrasse.</p></div></div></div>
+    <div class="sp"><button>Blir glasset skittent fort?<i></i></button><div class="svar"><div><p>Glass må vaskes av og til, som vinduer. Vi gir råd om valg som gjør det enklere å holde rent.</p></div></div></div>
+    <div class="sp"><button>Kan dere bytte ut et gammelt rekkverk?<i></i></button><div class="svar"><div><p>Ja. Vi demonterer det gamle og monterer nytt, ofte på eksisterende terrasse.</p></div></div></div>
+    <div class="sp"><button>Hvor lang tid tar det?<i></i></button><div class="svar"><div><p>Det kommer an på størrelse og sesong. Du får en tydelig tidsplan sammen med tilbudet.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Kontakt</span><h2 class="rv">Klar for<br><span class="s">ny utsikt?</span></h2>
+      <a class="tlf rv d1" href="tel:+4748233823">482 33 823</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@glassrekkverk.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@glassrekkverk.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Hegglandsdalsvegen 999, 5211 Os</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 912 338 762</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Be om tilbud</h3><p>Omtrentlige mål holder. Bilder er gull.</p>
+      <span class="lbl">Type</span>
+      <div class="chips" id="chips"><button type="button" class="p">Helglass</button><button type="button">Glass og tre</button><button type="button">Tre</button><button type="button">Trapp</button><button type="button">Levegg</button><button type="button">Annet</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><input id="f4" placeholder=" " autocomplete="off"><label for="f4">Omtrent antall meter rekkverk</label></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Fortell litt om prosjektet</label></div>
+      <button type="submit" class="btn btn-a send">Send <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Hegglandsdalsvegen+999,+5211+Os&z=12&output=embed"></iframe>
+    <div class="nal"><div><b>Glass &amp; Tre AS</b><span>Hegglandsdalsvegen 999, Os</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Hegglandsdalsvegen+999,+5211+Os" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#c98a4b"/><rect x="10" y="13" width="18" height="16" rx="1" fill="#a9d6e5" opacity=".75"/><path d="M8 12h22" stroke="#12303a" stroke-width="3" stroke-linecap="round"/></svg><span>Glass &amp; Tre<small>Rekkverk · Snekker · Os</small></span></a><p style="max-width:34ch">Rekkverk i glass og tre, laget i eget verksted i Os siden 2013.</p></div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Glassrekkverk</a><a href="#tjenester">Trapp</a><a href="#tjenester">Levegg</a><a href="#tjenester">Snekkerarbeid</a></div>
+    <div><h5>Snarveier</h5><a href="#utsikt">Velg rekkverk</a><a href="#verksted">Verkstedet</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4748233823">482 33 823</a><a href="mailto:post@glassrekkverk.no">E-post</a><p>Hegglandsdalsvegen 999<br>5211 Os</p></div>
+  </div>
+  <div class="gigant" style="--gs:15vw;font-weight:300;font-style:italic">Glass &amp; Tre</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Glass &amp; Tre AS · Org.nr. 912 338 762</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="tel:+4748233823">Ring 482 33 823</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Send melding</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* bygg rekkverkene */
+let sp='';for(let x=10;x<1000;x+=34)sp+=`<rect x="${x}" y="446" width="18" height="214" fill="url(#treg)"/>`;$('#spiler').innerHTML=sp;
+let ko='';for(let x=0;x<=1000;x+=250){ko+=`<rect x="${x-12}" y="420" width="24" height="270" fill="url(#treg)"/>`;if(x<1000)ko+=`<rect x="${x+16}" y="452" width="218" height="222" fill="url(#gl)" stroke="rgba(255,255,255,.4)" stroke-width="1.5"/>`}$('#kombi').innerHTML=ko;
+let ru='';for(let x=0;x<1000;x+=200)ru+=`<rect x="${x+3}" y="440" width="194" height="240" fill="url(#gl)" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/><path d="M${x+40} 450l60 100" stroke="rgba(255,255,255,.35)" stroke-width="6" stroke-linecap="round"/>`;$('#ruter').innerHTML=ru;
+/* utsikt bevart: andel av rekkverkssonen (y 420–690) som ikke dekkes av ugjennomsiktig materiale */
+const sone=1000*270;
+const tett={tre:(1000*26+Math.ceil(990/34)*18*214+1000*16),kombi:(1000*26+5*24*244),glass:(1000*10)};
+const U={};for(const k in tett)U[k]=Math.round((1-tett[k]/sone)*100);
+for(const k in U)$('#u-'+k).textContent=U[k]+' % utsikt';
+const NAVN={tre:'trerekkverk',kombi:'glass og tre',glass:'helglass'};
+let typ='glass';
+function vis(t){typ=t;$$('#typer button').forEach(b=>b.classList.toggle('p',b.dataset.t===t));['tre','kombi','glass'].forEach(k=>$('#l-'+k).style.opacity=k===t?1:0);
+  $('#uprosent').textContent=U[t]+' %';$('#ubar').style.setProperty('--u',U[t]+'%');$('#velgbtn').firstChild.textContent='Få pris på '+NAVN[t]+' ';}
+$$('#typer button').forEach(b=>b.onclick=()=>vis(b.dataset.t));
+$('#scene').addEventListener('click',()=>{const o=['tre','kombi','glass'];vis(o[(o.indexOf(typ)+1)%3])});
+vis('glass');
+$('#velgbtn').addEventListener('click',()=>{const m={tre:'Tre',kombi:'Glass og tre',glass:'Helglass'}[typ];$$('#chips button').forEach(c=>c.classList.toggle('p',c.textContent===m))});
+/* glassrute i hero følger mus */
+const g=$('#glass'),hero=$('.hero');
+hero.addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;g.style.setProperty('--ry',(-14+x*22)+'deg');g.style.setProperty('--rx',(4-y*12)+'deg');g.style.setProperty('--gl',(-60+(x+.5)*200)+'%')});
+/* horisontal scroll + sitat-parallax */
+const hs=$('.horis'),spor=$('#spor'),si=$('#sitatimg');
+Kjerne({nokkel:'gt-sett',loader:1400,ramme:(y,vh)=>{
+  if(innerWidth>980){const r=hs.getBoundingClientRect(),maks=spor.scrollWidth-innerWidth+innerWidth*.04;const p=Math.min(1,Math.max(0,-r.top/(r.height-vh)));spor.style.transform=`translateX(${-p*maks}px)`}
+  const sr=si.parentElement.getBoundingClientRect();if(sr.top<vh&&sr.bottom>0)si.style.transform=`translateY(${(sr.top-vh/2)*.12}px)`;
+}});
+})();
+</script>
+</body>
+</html>

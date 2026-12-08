@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sørensen &amp; Moen Bygg AS – Byggmester i Arendal (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Sørensen & Moen Bygg AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#16243a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316243a'/%3E%3Cpath d='M6 16l10-8 10 8v10H6z' fill='%23fbfaf7'/%3E%3Crect x='13' y='18' width='6' height='8' fill='%23c4432f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#fbfaf7;--bg2:#f0ede5;--ink:#16243a;--mut:#5f6876;--mut2:#99a1ad;--dark:#16243a;--dark2:#1d2e48;--dark3:#253a59;
+--acc:#c4432f;--acc2:#e8705a;--accink:#fff;--line:rgba(22,36,58,.12);
+--disp:'DM Serif Display',Georgia,serif;--ser:'DM Serif Display',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
+h2{font-weight:400;letter-spacing:-.025em}
+.logo{font-weight:400;font-size:21px;letter-spacing:-.005em}
+.rad2 h3,.steg4 h4,.sp button{letter-spacing:-.01em}
+.tlf{font-weight:400;letter-spacing:-.03em;font-size:clamp(34px,4.4vw,64px)}
+
+/* preloader: hus tegnes */
+#laster{background:var(--dark)}
+#laster svg{width:160px}
+#laster path{stroke-dasharray:300;stroke-dashoffset:300;animation:hus 1.3s var(--ease2) forwards}
+#laster path:nth-child(2){animation-delay:.25s}
+@keyframes hus{to{stroke-dashoffset:0}}
+
+/* hero */
+.hero{position:relative;min-height:100vh;color:#fff;background:var(--dark);overflow:hidden;isolation:isolate;display:grid;grid-template-columns:1.05fr .95fr}
+.hero .venstre{display:flex;flex-direction:column;justify-content:flex-end;padding:200px 0 70px 4vw;position:relative;z-index:2}
+.hero .bilder{position:relative;overflow:hidden}
+.hero .bilder img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(100% 0 0 0);transition:clip-path 1.6s var(--ease2)}
+.klar .bilder img{clip-path:inset(0 0 0 0)}
+.hero .bilder::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--dark),transparent 30%)}
+.kicker{color:#cdd6e3}
+h1{font-family:var(--disp);font-weight:400;font-size:clamp(58px,7.8vw,132px);line-height:.92;letter-spacing:-.035em;margin:22px 0 28px}
+h1 .s{font-style:italic;color:var(--acc2)}
+.hero .lead{font-size:19px;color:#cdd6e3;max-width:470px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.hero .lag{position:absolute;right:28px;bottom:28px;z-index:3;background:rgba(251,250,247,.94);color:var(--ink);border-radius:18px;padding:18px 22px;display:flex;gap:16px;align-items:center;max-width:320px;opacity:0;transform:translateY(20px);transition:all 1s var(--ease) 1.2s}
+.klar .lag{opacity:1;transform:none}
+.hero .lag{flex-direction:column;align-items:flex-start;gap:6px;max-width:260px}.hero .lag b{font:400 30px var(--disp);line-height:1}
+.hero .lag span{font-size:14px;color:var(--mut);line-height:1.4}
+.stripe dd{font-family:var(--disp)}
+
+/* bygg et hus */
+.bygg{position:relative;height:520vh;background:var(--bg2)}
+.bygg .klistre{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:40px;width:min(1260px,92vw);margin:0 auto}
+.bygg .tekst{position:relative;height:300px}
+.bygg .fase{position:absolute;inset:0;opacity:0;transform:translateY(30px);transition:all .7s var(--ease)}
+.bygg .fase.p{opacity:1;transform:none}
+.bygg .fase .n{font:400 15px var(--sans);letter-spacing:.18em;color:var(--acc);text-transform:uppercase}
+.bygg .fase h3{font:400 clamp(40px,4.6vw,70px)/1 var(--disp);letter-spacing:-.03em;margin:12px 0 14px}
+.bygg .fase p{color:var(--mut);max-width:40ch;font-size:17.5px}
+.bygg .tavle{position:relative}
+.bygg svg{width:100%;height:auto;overflow:visible}
+.bygg .del{opacity:0;transform:translateY(-30px);transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.bygg .del.på{opacity:1;transform:none}
+.bygg .sol{transition:transform 1.4s var(--ease),opacity 1s}
+.prikker{display:flex;gap:8px;margin-top:340px}
+.prikker i{width:32px;height:3px;border-radius:3px;background:var(--line);overflow:hidden;position:relative}
+.prikker i b{position:absolute;inset:0;background:var(--acc);transform-origin:left;transform:scaleX(0)}
+
+/* prosjekttyper */
+.typer{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.type{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:.72;color:#fff;isolation:isolate;transition:transform .6s var(--ease)}
+.type img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.type::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(22,36,58,.92),rgba(22,36,58,.1) 60%)}
+.type:hover img{transform:scale(1.06)}
+.type .in{position:absolute;left:24px;right:24px;bottom:24px}
+.type b{display:block;font:400 30px var(--disp);letter-spacing:-.02em}
+.type p{font-size:14.5px;color:#cdd6e3;max-height:0;overflow:hidden;transition:max-height .6s var(--ease),margin .6s;margin-top:0}
+.type:hover p{max-height:120px;margin-top:8px}
+.type .eks{top:14px;bottom:auto;left:14px}
+
+/* lærling */
+.laerling{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:calc(var(--r)*1.4);overflow:hidden;background:var(--dark);color:#fff}
+.laerling .bilde{position:relative;min-height:520px}
+.laerling .bilde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.laerling .t{padding:70px 60px;display:flex;flex-direction:column;justify-content:center}
+.laerling .t h2 .s{color:var(--acc2)}
+.laerling .t p{color:#cdd6e3;margin:22px 0 30px;max-width:42ch}
+.merker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.merker span{padding:9px 15px;border:1px solid rgba(255,255,255,.22);border-radius:100px;font-size:14px}
+
+.tallrad{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.tallrad>div{padding:40px 30px 10px 0}
+.tallrad b{display:block;font:400 clamp(64px,7vw,110px)/.9 var(--disp);letter-spacing:-.04em}
+.tallrad b .s{font-style:italic;color:var(--acc);font-size:.5em}
+.tallrad p{color:var(--mut);margin-top:12px;max-width:28ch}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero .venstre{padding:150px 4vw 50px;order:2}
+  .hero .bilder{height:46vh;order:1;margin-top:0}
+  .hero .bilder::after{background:linear-gradient(0deg,var(--dark),transparent 40%)}
+  .hero .lag{display:none}.hero .lead{font-size:17px}
+  .bygg{height:auto}
+  .bygg .klistre{position:relative;height:auto;grid-template-columns:1fr;padding:90px 0}
+  .bygg .tekst{height:auto}.bygg .fase{position:relative;opacity:1;transform:none;display:none}.bygg .fase.p{display:block}
+  .prikker{margin-top:20px}
+  .typer{grid-template-columns:1fr 1fr}
+  .type p{max-height:none;margin-top:8px}
+  .laerling{grid-template-columns:1fr}.laerling .bilde{min-height:300px}.laerling .t{padding:40px 26px}
+  .tallrad{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><svg viewBox="0 0 160 120" fill="none"><path d="M20 60L80 15l60 45" stroke="#e8705a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 52v58h92V52M70 110V80h20v30" stroke="#fbfaf7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="navn">SØRENSEN &amp; MOEN BYGG</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Sørensen &amp; Moen Bygg AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#fbfaf7"/><path d="M8 19l11-9 11 9v11H8z" fill="#16243a"/><rect x="16" y="21" width="6" height="9" fill="#c4432f"/></svg><span>Sørensen &amp; Moen<small>Byggmester · Arendal</small></span></a>
+  <div class="menu"><a href="#bygg">Slik bygger vi</a><a href="#tjenester">Tjenester</a><a href="#laerling">Lærlinger</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="#kontakt">Send forespørsel</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#bygg"><span>01</span>Slik bygger vi</a><a class="st" href="#tjenester"><span>02</span>Tjenester</a><a class="st" href="#laerling"><span>03</span>Lærlinger</a><a class="st" href="#kontakt"><span>04</span>Kontakt</a></div><div class="bunn">post@sorensenmoen.no<br>Parkveien 4, Arendal</div></div>
+
+<header class="hero" id="top">
+  <div class="venstre">
+    <span class="kicker fade"><i></i>Byggmester i Arendal siden 2011</span>
+    <h1><span class="l"><span>Vi bygger</span></span><span class="l"><span>på <span class="s">Sørlandet.</span></span></span></h1>
+    <p class="lead fade">Nybygg, tilbygg og rehabilitering for private og næring. Rundt 20 fagfolk som planlegger godt, bygger ordentlig og rydder etter seg.</p>
+    <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Fortell om prosjektet <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#bygg">Se hvordan vi bygger</a></div>
+  </div>
+  <div class="bilder"><img src="../assets/foto/bygg-3.jpg" alt="" fetchpriority="high"><div class="lag"><b>Lærebedrift</b><span>Godkjent for å lære opp nye tømrere</span></div></div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Etablert</dt><dd>2011</dd></div><div><dt>Base</dt><dd>Arendal</dd></div><div><dt>Ansatte</dt><dd>Rundt 20</dd></div><div><dt>Org.nr.</dt><dd>996 546 438</dd></div>
+</div></div>
+
+<section class="bygg" id="bygg"><div class="klistre">
+  <div>
+    <span class="etikett">Slik bygger vi</span>
+    <div class="tekst" id="faser">
+      <div class="fase p"><span class="n">01 · Grunnmur</span><h3>Det starter under bakken.</h3><p>Et godt hus står på en riktig fundamentert grunnmur, med drenering og isolasjon på plass.</p></div>
+      <div class="fase"><span class="n">02 · Bjelkelag</span><h3>Et stødig gulv.</h3><p>Bjelkelaget legges i vater, så gulvene blir rette og stille i mange år.</p></div>
+      <div class="fase"><span class="n">03 · Reisverk</span><h3>Huset reiser seg.</h3><p>Vegger og sperrer settes opp etter tegningene, med riktig avstivning og vindtetting.</p></div>
+      <div class="fase"><span class="n">04 · Tak</span><h3>Tett før vinteren.</h3><p>Taket tekkes tidlig, så resten av jobben kan gjøres i tørre forhold.</p></div>
+      <div class="fase"><span class="n">05 · Kledning og vinduer</span><h3>Hvitt, som det skal være.</h3><p>Kledning, vinduer og dører monteres og tettes nøye mot vær og vind.</p></div>
+      <div class="fase"><span class="n">06 · Innflytting</span><h3>Nøkkelen er din.</h3><p>Vi går gjennom huset sammen med deg og rydder byggeplassen før vi gir deg nøkkelen.</p></div>
+    </div>
+    <div class="prikker" id="prikker"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+  </div>
+  <div class="tavle">
+    <svg viewBox="0 0 640 520" fill="none" id="hus">
+      <g class="sol" id="sol"><circle cx="540" cy="90" r="38" fill="#f2c14e" opacity=".9"/></g>
+      <path d="M20 440h600" stroke="#16243a" stroke-width="2"/>
+      <g class="del" data-f="0"><rect x="110" y="400" width="420" height="40" fill="#9aa3ad"/><path d="M110 412h420M110 426h420" stroke="#7e8792" stroke-width="1"/></g>
+      <g class="del" data-f="1"><rect x="104" y="386" width="432" height="16" fill="#c8a06a"/><path d="M130 386v16M170 386v16M210 386v16M250 386v16M290 386v16M330 386v16M370 386v16M410 386v16M450 386v16M490 386v16" stroke="#a07c4a" stroke-width="2"/></g>
+      <g class="del" data-f="2" stroke="#c8a06a" stroke-width="7" stroke-linecap="square"><path d="M116 386V216M524 386V216M116 216h408M170 386V216M224 386V216M278 386V216M362 386V216M416 386V216M470 386V216"/><path d="M110 216L320 80l210 136" stroke-width="8"/><path d="M180 172l140 -92 140 92M250 126h140" stroke-width="5"/></g>
+      <g class="del" data-f="3"><path d="M90 222L320 70l230 152z" fill="#2b2f36"/><path d="M90 222L320 70l230 152" stroke="#16243a" stroke-width="6" stroke-linejoin="round"/><path d="M150 182h340M200 148h240M250 115h140" stroke="#3a3f48" stroke-width="3"/><rect x="420" y="96" width="30" height="60" fill="#c4432f"/></g>
+      <g class="del" data-f="4"><rect x="116" y="216" width="408" height="170" fill="#fbfaf7"/><path d="M116 216h408" stroke="#16243a" stroke-width="1.5"/><g stroke="#e2ddd2" stroke-width="1.5"><path d="M136 216v170M156 216v170M176 216v170M196 216v170M216 216v170M236 216v170M256 216v170M276 216v170M296 216v170M316 216v170M336 216v170M356 216v170M376 216v170M396 216v170M416 216v170M436 216v170M456 216v170M476 216v170M496 216v170"/></g>
+        <g fill="#16243a"><rect x="150" y="250" width="70" height="80" rx="2"/><rect x="420" y="250" width="70" height="80" rx="2"/></g><g stroke="#fbfaf7" stroke-width="4"><path d="M185 250v80M150 290h70M455 250v80M420 290h70"/></g>
+        <rect x="282" y="290" width="76" height="96" fill="#c4432f"/><circle cx="345" cy="340" r="3.5" fill="#f2c14e"/><path d="M270 286h100" stroke="#16243a" stroke-width="5"/></g>
+      <g class="del" data-f="5"><path d="M30 440c20-30 50-30 60 0M560 440c16-40 50-40 64 0" fill="#3f7a52"/><path d="M290 386h60l20 54H270z" fill="#d6cfc0"/><g id="lys" opacity="0"><rect x="150" y="250" width="70" height="80" fill="#f2c14e" opacity=".55"/><rect x="420" y="250" width="70" height="80" fill="#f2c14e" opacity=".55"/></g><text x="320" y="480" text-anchor="middle" font-family="DM Serif Display" font-size="22" fill="#16243a" font-style="italic">Velkommen hjem</text></g>
+    </svg>
+  </div>
+</div></section>
+
+<section class="seksjon" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Tjenester</span><h2 class="rv">Store og små<br><span class="s">byggeprosjekter.</span></h2></div><p class="rv d1">Vi tar ansvar for hele jobben, og samordner rørlegger, elektriker og andre fag når det trengs.</p></div>
+  <div class="typer">
+    <a href="#kontakt" class="type rv" data-v="Nybygg" data-cur="stor" data-curtekst="Velg"><img src="../assets/foto/bygg-5.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><div class="in"><b>Nybygg</b><p>Eneboliger, rekkehus og fritidsboliger fra grunnmur til nøkkel.</p></div></a>
+    <a href="#kontakt" class="type rv d1" data-v="Tilbygg" data-cur="stor" data-curtekst="Velg"><img src="../assets/foto/bygg-4.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><div class="in"><b>Tilbygg og påbygg</b><p>Mer plass til familien, tilpasset huset du allerede har.</p></div></a>
+    <a href="#kontakt" class="type rv d2" data-v="Rehabilitering" data-cur="stor" data-curtekst="Velg"><img src="../assets/foto/bygg-2.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><div class="in"><b>Rehabilitering</b><p>Etterisolering, ny kledning, vinduer og tak på eldre hus.</p></div></a>
+    <a href="#kontakt" class="type rv d3" data-v="Næring" data-cur="stor" data-curtekst="Velg"><img src="../assets/foto/bygg-1.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><div class="in"><b>Næringsbygg</b><p>Oppføring, ombygging og vedlikehold for bedrifter og borettslag.</p></div></a>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap">
+  <div class="tallrad">
+    <div class="rv"><b><span data-tell="2011">0</span><span class="s"> år</span></b><p>som byggmester i Arendal og omegn.</p></div>
+    <div class="rv d1"><b>~20<span class="s"> fagfolk</span></b><p>tømrere og lærlinger i eget firma.</p></div>
+    <div class="rv d2"><b>1<span class="s"> kontaktperson</span></b><p>gjennom hele prosjektet, fra tilbud til overlevering.</p></div>
+  </div>
+</div></section>
+
+<section class="seksjon" id="laerling" style="padding-top:0"><div class="wrap">
+  <div class="laerling rv">
+    <div class="bilde" data-cur="stor"><img src="../assets/foto/bygg-7.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></div>
+    <div class="t">
+      <span class="etikett" style="color:var(--acc2)">Lærlinger</span>
+      <h2>Neste generasjon<br><span class="s">tømrere.</span></h2>
+      <p>Sørensen &amp; Moen Bygg er godkjent lærebedrift. Vi tar inn lærlinger og gir dem god opplæring på ekte byggeplasser.</p>
+      <div class="merker"><span>Tømrerfaget</span><span>Godkjent lærebedrift</span><span>Arendal</span></div>
+      <a class="btn btn-a mag" href="#kontakt" id="laerbtn" style="align-self:flex-start">Spør om læreplass <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="seksjon mork"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Slik jobber vi</span><h2 class="rv">Forutsigbart<br><span class="s">fra dag én.</span></h2></div><p class="rv d1">Du skal vite hva som skjer, når det skjer og hva det koster.</p></div>
+  <div class="steg4">
+    <div><span class="n">01</span><h4>Første møte</h4><p>Vi hører på hva du ønsker og ser på tomt eller hus.</p></div>
+    <div><span class="n">02</span><h4>Tilbud</h4><p>Et tydelig tilbud med beskrivelse, pris og fremdrift.</p></div>
+    <div><span class="n">03</span><h4>Bygging</h4><p>Fast kontaktperson og jevnlig oppdatering underveis.</p></div>
+    <div><span class="n">04</span><h4>Overlevering</h4><p>Ferdigbefaring, dokumentasjon og ryddig byggeplass.</p></div>
+  </div>
+</div></section>
+
+<section class="seksjon"><div class="wrap">
+  <div class="omr rv"><img src="../assets/foto/innsjo.jpg" alt="" loading="lazy">
+    <div class="t"><span class="etikett" style="color:var(--acc2)">Område</span><h2>Arendal og <span class="s">Agder.</span></h2><p>Vi holder til i Parkveien i Arendal og bygger i hele østre Agder.</p>
+      <div class="steder"><span class="her">Arendal</span><span>Grimstad</span><span>Froland</span><span>Tvedestrand</span><span>His</span><span>Tromøy</span><span>Nedenes</span></div></div>
+    <div class="radar"><i></i><i></i><i></i><b></b><span>Arendal</span></div>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Tar dere mindre jobber?<i></i></button><div class="svar"><div><p>Ja, vi tar både store prosjekter og mindre oppdrag som tilbygg, terrasser og utskifting av vinduer.</p></div></div></div>
+    <div class="sp"><button>Kan dere hjelpe med søknad til kommunen?<i></i></button><div class="svar"><div><p>Ja, vi kan hjelpe med tegninger og søknad, eller samarbeide med arkitekten din.</p></div></div></div>
+    <div class="sp"><button>Hvordan blir prisen satt?<i></i></button><div class="svar"><div><p>Etter befaring får du et skriftlig tilbud med beskrivelse av hva som er med, enten fastpris eller etter avtale.</p></div></div></div>
+    <div class="sp"><button>Hvordan søker jeg læreplass?<i></i></button><div class="svar"><div><p>Send oss en melding med litt om deg selv, så tar vi kontakt.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Kontakt</span><h2 class="rv">Hva skal<br><span class="s">vi bygge?</span></h2>
+      <a class="tlf rv d1" href="mailto:post@sorensenmoen.no">post@sorensenmoen.no</a>
+      <div class="kinfo rv d2">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Parkveien 4, 4838 Arendal</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 996 546 438</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Fortell om prosjektet</h3><p>Vi svarer innen kort tid.</p>
+      <span class="lbl">Type prosjekt</span>
+      <div class="chips" id="chips"><button type="button" class="p">Nybygg</button><button type="button">Tilbygg</button><button type="button">Rehabilitering</button><button type="button">Næring</button><button type="button">Læreplass</button><button type="button">Annet</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><input id="f4" placeholder=" " autocomplete="off"><label for="f4">Sted</label></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Kort om prosjektet</label></div>
+      <button type="submit" class="btn btn-a send">Send <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Parkveien+4,+4838+Arendal&z=13&output=embed"></iframe>
+    <div class="nal"><div><b>Sørensen &amp; Moen Bygg AS</b><span>Parkveien 4, Arendal</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Parkveien+4,+4838+Arendal" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#fbfaf7"/><path d="M8 19l11-9 11 9v11H8z" fill="#16243a"/><rect x="16" y="21" width="6" height="9" fill="#c4432f"/></svg><span>Sørensen &amp; Moen<small>Byggmester · Arendal</small></span></a><p style="max-width:34ch">Byggmester i Arendal siden 2011. Godkjent lærebedrift.</p></div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Nybygg</a><a href="#tjenester">Tilbygg</a><a href="#tjenester">Rehabilitering</a><a href="#tjenester">Næring</a></div>
+    <div><h5>Snarveier</h5><a href="#bygg">Slik bygger vi</a><a href="#laerling">Lærlinger</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="mailto:post@sorensenmoen.no">post@sorensenmoen.no</a><p>Parkveien 4<br>4838 Arendal</p></div>
+  </div>
+  <div class="gigant" style="--gs:14vw;font-weight:400">Sørensen &amp; Moen</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Sørensen &amp; Moen Bygg AS · Org.nr. 996 546 438</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="#kontakt">Send forespørsel</a><a class="btn btn-d" href="mailto:post@sorensenmoen.no" style="background:#fff;color:var(--ink)">E-post</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const bygg=$('.bygg'),faser=$$('#faser .fase'),deler=$$('#hus .del'),prikk=$$('#prikker b'),sol=$('#sol'),lys=$('#lys');
+let fase=-1;
+function settFase(f){if(f===fase)return;fase=f;faser.forEach((x,i)=>x.classList.toggle('p',i===f));deler.forEach(d=>d.classList.toggle('på',+d.dataset.f<=f));lys.setAttribute('opacity',f>=5?1:0)}
+Kjerne({nokkel:'sm2-sett',loader:1500,ramme:(y,vh)=>{
+  const r=bygg.getBoundingClientRect();
+  if(innerWidth>980){const p=Math.min(1,Math.max(0,-r.top/(r.height-vh)));const f=Math.min(5,Math.floor(p*6.2));settFase(f);prikk.forEach((b,i)=>b.style.transform=`scaleX(${Math.min(1,Math.max(0,p*6.2-i))})`);sol.style.transform=`translate(${-p*120}px,${Math.sin(p*Math.PI)*-40}px)`}
+}});
+if(innerWidth<=980){let i=0;settFase(0);prikk.forEach(b=>b.style.transform='scaleX(0)');
+  new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;const iv=setInterval(()=>{prikk[i]&&(prikk[i].style.transform='scaleX(1)');i++;if(i>5){clearInterval(iv)}else settFase(i)},1300);settFase(0);prikk[0].style.transform='scaleX(1)'},{threshold:.4}).observe(bygg)}
+$$('.type').forEach(t=>t.addEventListener('click',()=>$$('#chips button').forEach(c=>c.classList.toggle('p',c.textContent===t.dataset.v))));
+$('#laerbtn').addEventListener('click',()=>$$('#chips button').forEach(c=>c.classList.toggle('p',c.textContent==='Læreplass')));
+})();
+</script>
+</body>
+</html>

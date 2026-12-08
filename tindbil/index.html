@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Tind Bil AS – forslag til ny nettside</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+:root{--c1:#14213d;--c2:#fca311;--ink:#16191d;--mut:#5d6670;--soft:#f4f5f7;--line:#e3e6ea}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);font-size:17px;line-height:1.6;background:#fff}
+a{color:inherit}.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.forslag{background:#111;color:#f1f1f1;font-size:13.5px;text-align:center;padding:9px 16px}.forslag b{color:var(--c2)}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:750;font-size:18px;text-decoration:none}
+.lm{width:38px;height:38px;border-radius:10px;background:var(--c1);color:#fff;display:grid;place-items:center;font-size:14px;letter-spacing:.5px}
+.lm b{color:var(--c2)}.nl{display:none;gap:26px;font-size:15px}.nl a{text-decoration:none;color:var(--mut)}.nl a:hover{color:var(--ink)}
+.nb{background:var(--c2);color:#fff;text-decoration:none;padding:9px 16px;border-radius:8px;font-weight:650;font-size:15px}
+.hero{position:relative;overflow:hidden;background:var(--c1);color:#fff;padding:72px 0 88px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(900px 420px at 85% 10%,color-mix(in srgb,var(--c2) 45%,transparent),transparent 70%),radial-gradient(600px 300px at 0% 100%,rgba(255,255,255,.08),transparent 70%)}
+.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:40px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:99px;font-size:14px}
+h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08;margin:18px 0 16px;letter-spacing:-.02em}
+h1 span{color:var(--c2)}.lead{font-size:19px;opacity:.9;max-width:560px;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:10px;font-weight:650;text-decoration:none}
+.btn.pri{background:var(--c2);color:#fff;box-shadow:0 10px 30px -10px var(--c2)}.btn.sec{border:1.5px solid rgba(255,255,255,.45)}
+.heroart{display:none;justify-self:end;width:340px;height:340px;border-radius:32px;background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.18);place-items:center;color:var(--c2);transform:rotate(-4deg)}
+.heroart svg{width:150px;height:150px;stroke-width:1.2}
+.fakta{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px;position:relative;z-index:1;margin-top:36px;font-size:15px;opacity:.9}
+.fakta li{display:flex;align-items:center;gap:8px}.fakta svg{color:var(--c2)}
+section{padding:76px 0}.kick{color:var(--c2);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;margin:8px 0 14px;letter-spacing:-.01em}.sub{color:var(--mut);max-width:640px;margin:0 0 36px}
+.grid{display:grid;gap:18px}.tj{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;transition:.25s}
+.tj:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(0,0,0,.25);border-color:transparent}
+.ti{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--c2) 14%,#fff);color:var(--c2);margin-bottom:16px}
+.tj h3{margin:0 0 6px;font-size:19px}.tj p{margin:0;color:var(--mut);font-size:16px}
+.steg{background:var(--soft)}.st{position:relative;padding:26px 26px 26px 78px;background:#fff;border-radius:16px;border:1px solid var(--line)}
+.st b{position:absolute;left:24px;top:24px;width:38px;height:38px;border-radius:50%;background:var(--c1);color:#fff;display:grid;place-items:center}
+.st h3{margin:0 0 4px;font-size:18px}.st p{margin:0;color:var(--mut);font-size:16px}
+.kontakt .grid{align-items:start}.kl{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:18px}
+.kl svg{color:var(--c2);flex:none;margin-top:3px}
+form{background:var(--soft);border-radius:18px;padding:26px;display:grid;gap:12px}
+label{font-size:14px;font-weight:600}input,textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff}
+textarea{min-height:110px}form button{font:inherit;font-weight:650;background:var(--c1);color:#fff;border:0;border-radius:10px;padding:14px;cursor:pointer}
+.kart{border:0;width:100%;height:320px;border-radius:18px;margin-top:22px;filter:saturate(.85)}
+.merk{font-size:13px;color:var(--mut);margin-top:10px}
+footer{background:#0e1013;color:#aeb4bb;padding:34px 0 100px;font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:10px;padding:10px 14px;background:#fff;border-top:1px solid var(--line)}
+.callbar a{flex:1;display:flex;justify-content:center;align-items:center;gap:6px;background:var(--c2);color:#fff;font-weight:650;text-decoration:none;padding:13px;border-radius:10px}.callbar a.alt{background:var(--c1)}
+.fade{opacity:0;transform:translateY(16px);transition:.7s}.fade.in{opacity:1;transform:none}
+@media(min-width:760px){.nl{display:flex}.grid.g4{grid-template-columns:repeat(2,1fr)}.grid.g3{grid-template-columns:repeat(3,1fr)}.kontakt .grid{grid-template-columns:1fr 1fr;gap:44px}.callbar{display:none}footer{padding-bottom:34px}}
+@media(min-width:980px){.hero .wrap{grid-template-columns:1.4fr 1fr}.heroart{display:grid}.grid.g4{grid-template-columns:repeat(4,1fr)}}
+</style></head><body>
+<div class="forslag">Dette er et <b>forslag</b> fra Hamidi Partners til Tind Bil AS, ikke en publisert side. Tekstene er eksempler og tilpasses dere.</div>
+<nav><div class="wrap"><a class="logo" href="#"><span class="lm">TB</span>Tind Bil AS</a>
+<div class="nl"><a href="#tjenester">Tjenester</a><a href="#slik">Slik jobber vi</a><a href="#kontakt">Kontakt</a></div>
+<a class="nb" href="#kontakt">Se bilene våre</a></div></nav>
+<header class="hero"><div class="wrap"><div>
+<span class="tag"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg> Molde</span>
+<h1>Bruktbil i <span>Molde</span></h1>
+<p class="lead">Kvalitetssikrede bruktbiler, med innbytte og finansiering.</p><div class="btns"><a class="btn pri" href="tel:+4790636383"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> Ring 90 63 63 83</a><a class="btn sec" href="#tjenester">Se tjenestene</a></div></div>
+<div class="heroart"><svg viewBox="0 0 24 24" width="150" height="150" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16h14l-1.5-6h-11z"/><circle cx="8" cy="17.5" r="1.5"/><circle cx="16" cy="17.5" r="1.5"/><path d="M7 10l1.5-4h7L17 10"/></svg></div></div>
+<div class="wrap"><ul class="fakta"><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Etablert 2013</span></li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Molde og omegn</span></li><li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>Org.nr. 912 080 285</span></li></ul></div></header>
+<main>
+<section id="tjenester"><div class="wrap"><div class="kick">Tjenester</div><h2>Dette hjelper vi deg med</h2>
+<p class="sub">Her kommer en kort oversikt over det dere tilbyr, med bilder fra egne jobber.</p>
+<div class="grid g4"><div class="tj"><div class="ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16h14l-1.5-6h-11z"/><circle cx="8" cy="17.5" r="1.5"/><circle cx="16" cy="17.5" r="1.5"/><path d="M7 10l1.5-4h7L17 10"/></svg></div><h3>Bruktbiler</h3><p>Se hele lageret vårt, oppdatert hver dag.</p></div><div class="tj"><div class="ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5z"/></svg></div><h3>Innbytte</h3><p>Få et tilbud på bilen din før du kommer innom.</p></div><div class="tj"><div class="ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Trygt kjøp</h3><p>Gjennomgått bil og ordnede papirer.</p></div><div class="tj"><div class="ti"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Prøvekjøring</h3><p>Avtal tid, så står bilen klar.</p></div></div></div></section>
+<section id="slik" class="steg"><div class="wrap"><div class="kick">Slik jobber vi</div><h2>Enkelt fra første kontakt</h2>
+<div class="grid g3">
+<div class="st fade"><b>1</b><h3>Ta kontakt</h3><p>Ring eller send en forespørsel, så svarer vi raskt.</p></div>
+<div class="st fade"><b>2</b><h3>Vi ser på jobben</h3><p>Du får et tydelig tilbud uten skjulte kostnader.</p></div>
+<div class="st fade"><b>3</b><h3>Jobben blir gjort</h3><p>Til avtalt tid, og vi rydder etter oss.</p></div>
+</div></div></section>
+<section id="kontakt" class="kontakt"><div class="wrap"><div class="grid">
+<div><div class="kick">Kontakt</div><h2>Se bilene våre</h2><p class="sub">Fortell kort hva du trenger, så tar vi kontakt.</p><a class="kl" href="tel:+4790636383"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>90 63 63 83</span></a><a class="kl" href="mailto:post@tindbil.no"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>post@tindbil.no</span></a><div class="kl"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Nerlandsvegen 14B<br>6416 Molde</span></div>
+<iframe class="kart" loading="lazy" title="Kart" src="https://www.google.com/maps?q=Nerlandsvegen%2014B%2C%206416%20Molde&output=embed"></iframe></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Takk! (skjemaet er bare en demo)'">
+<label>Navn<input required></label><label>Telefon<input type="tel" required></label>
+<label>Hva gjelder det?<textarea></textarea></label><button>Send forespørsel</button>
+<div class="merk">I den ferdige siden går skjemaet rett til innboksen deres.</div></form>
+</div></div></section></main>
+<footer><div class="wrap"><span>© Tind Bil AS · Org.nr. 912 080 285</span><span>Forslag laget av Hamidi Partners · hamidipartners.com</span></div></footer>
+<div class="callbar"><a href="tel:+4790636383"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> Ring</a><a class="alt" href="#kontakt">Se bilene våre</a></div>
+<script>const o=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}}),{threshold:.15});document.querySelectorAll('.fade,.tj').forEach(el=>{el.classList.add('fade');o.observe(el)});</script>
+</body></html>

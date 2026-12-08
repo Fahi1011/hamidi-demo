@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tannlege Christian Tønnessen – Stavanger sentrum (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Tannlege Christian Tønnessen AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#f5faf7">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,100;1,9..144,300..500,100&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23cfeee2'/%3E%3Cpath d='M10 9c2-1 4 0 6 0s4-1 6 0 2 5 1 8-1 7-3 7-2-5-4-5-2 5-4 5-2-4-3-7-1-7 1-8z' fill='%2312312b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#f5faf7;--bg2:#e6f3ec;--ink:#12312b;--mut:#587069;--mut2:#94aba4;--dark:#12312b;--dark2:#173b34;--dark3:#1d463e;
+--acc:#2f9e7a;--acc2:#8fdcc0;--accink:#fff;--line:rgba(18,49,43,.12);--lined:rgba(255,255,255,.12);--r:28px;
+--disp:'Fraunces',Georgia,serif;--ser:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+h2{font-weight:300;letter-spacing:-.035em;font-variation-settings:"SOFT" 100}
+h2 .s,.s{font-style:italic;font-weight:300}
+.logo{font-weight:400;font-size:20px;font-variation-settings:"SOFT" 100}
+.rad2 h3{font-weight:300}
+.tlf{font-weight:300}
+.btn{border-radius:100px}
+
+#laster{background:var(--bg);color:var(--ink)}
+#laster .sirkel{width:90px;height:90px;border-radius:50%;background:var(--acc2);animation:pust 1.3s var(--ease) infinite alternate}
+@keyframes pust{from{transform:scale(.6);opacity:.5}to{transform:scale(1);opacity:1}}
+#laster .navn{color:var(--mut)}
+
+.hero{position:relative;min-height:100vh;display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center;padding:160px 4vw 70px;overflow:hidden}
+.hero::before{content:"";position:absolute;width:70vw;height:70vw;border-radius:50%;background:radial-gradient(circle,var(--bg2),transparent 65%);right:-20vw;top:-20vw;z-index:-1}
+.kicker{color:var(--acc)}
+h1{font-family:var(--disp);font-weight:300;font-size:clamp(52px,6.8vw,116px);line-height:.95;letter-spacing:-.045em;margin:22px 0 26px;font-variation-settings:"SOFT" 100}
+h1 em{font-style:italic;color:var(--acc)}
+.hero .lead{font-size:19px;color:var(--mut);max-width:450px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.hero .bildeboks{position:relative;height:min(74vh,700px)}
+.hero .bildeboks .b1{position:absolute;inset:0 0 0 12%;border-radius:200px 200px 32px 32px;overflow:hidden}
+.hero .bildeboks img{width:100%;height:100%;object-fit:cover;transform:scale(1.1);transition:transform 2.2s var(--ease)}
+.hero.klar .bildeboks img{transform:scale(1)}
+.flyt{position:absolute;background:#fff;border-radius:22px;padding:16px 20px;box-shadow:0 20px 50px -20px rgba(18,49,43,.25);display:flex;gap:14px;align-items:center;opacity:0;transform:translateY(16px);transition:all 1s var(--ease)}
+.klar .flyt{opacity:1;transform:none}
+.flyt.f1{left:0;top:18%;transition-delay:1s}.flyt.f2{right:-10px;bottom:12%;transition-delay:1.25s}
+.flyt i{width:42px;height:42px;border-radius:50%;background:var(--bg2);display:grid;place-items:center;flex:none}
+.flyt i svg{width:20px;color:var(--acc)}
+.flyt b{display:block;font:500 15px var(--sans)}
+.flyt span{font-size:13px;color:var(--mut)}
+.stripe{background:var(--bg2)}
+.stripe dd{font-family:var(--disp);font-weight:300}
+
+/* første besøk */
+.reise{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:20px}
+.reise::before{content:"";position:absolute;left:0;right:0;top:34px;height:2px;background:var(--line)}
+.reise .linje{position:absolute;left:0;top:34px;height:2px;background:var(--acc);width:calc(var(--p,0)*100%);transition:width .2s linear}
+.reise>div:not(.linje){position:relative;padding-top:80px}
+.reise .prikk{position:absolute;top:20px;left:0;width:30px;height:30px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:all .5s var(--ease);display:grid;place-items:center;font:500 12px var(--sans);color:var(--mut)}
+.reise>div.på .prikk{background:var(--acc);border-color:var(--acc);color:#fff;transform:scale(1.15)}
+.reise h4{font:300 28px var(--disp);letter-spacing:-.02em;margin-bottom:8px;font-variation-settings:"SOFT" 100}
+.reise p{color:var(--mut);font-size:15.5px;max-width:28ch}
+.reise small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+
+/* pust */
+.pust{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.pustboks{position:relative;aspect-ratio:1;max-width:460px;margin:0 auto;width:100%;display:grid;place-items:center}
+.pustboks .ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(143,220,192,.25)}
+.pustboks .ring:nth-child(2){inset:12%}.pustboks .ring:nth-child(3){inset:24%}
+.pustboks .ball{width:40%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#bff0dc,var(--acc) 75%);box-shadow:0 0 80px rgba(143,220,192,.35);transform:scale(var(--s,.7));transition:transform 4s cubic-bezier(.45,0,.55,1)}
+.pustboks .tekst{position:absolute;font:300 28px var(--disp);color:#fff;font-style:italic;text-align:center}
+.pustboks .tekst small{display:block;font:400 13px var(--sans);font-style:normal;color:var(--acc2);letter-spacing:.1em;margin-top:6px}
+
+/* timeønske */
+.onske{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:10px 0 18px}
+.onske button{padding:12px 4px;border-radius:16px;border:1px solid var(--lined);text-align:center;color:#fff;transition:all .3s}
+.onske button b{display:block;font:300 22px var(--disp)}
+.onske button span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut2)}
+.onske button.p{background:var(--acc2);color:var(--ink);border-color:var(--acc2)}
+.onske button.p span{color:var(--ink)}
+.oppsum{font-size:14px;color:var(--acc2);margin:-6px 0 14px;min-height:20px}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;padding-top:140px;gap:40px}
+  .hero .lead{font-size:17px}
+  .hero .bildeboks{height:56vh}.hero .bildeboks .b1{inset:0}
+  .flyt.f1{left:12px;top:auto;bottom:16px}.flyt.f2{display:none}
+  .reise{grid-template-columns:1fr;gap:0}.reise::before,.reise .linje{display:none}
+  .reise>div:not(.linje){padding:0 0 30px 50px}.reise .prikk{top:0}
+  .pust{grid-template-columns:1fr;gap:30px}
+  .onske{grid-template-columns:repeat(5,1fr);gap:5px}.onske button b{font-size:18px}
+}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="sirkel"></div><div class="navn">TANNLEGE CHRISTIAN TØNNESSEN</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Tannlege Christian Tønnessen AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="19" fill="#cfeee2"/><path d="M12 11c2.5-1.3 4.7 0 7 0s4.5-1.3 7 0 2.3 6 1.2 9.6S25.6 29 23.4 29s-2.2-6-4.4-6-2.2 6-4.4 6-2.7-4.8-3.8-8.4S9.5 12.3 12 11z" fill="#12312b"/></svg><span>Christian Tønnessen<small>Tannlege · Stavanger</small></span></a>
+  <div class="menu"><a href="#forste">Første besøk</a><a href="#tjenester">Behandlinger</a><a href="#pust">Nervøs?</a><a href="#kontakt">Bestill time</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="tel:+4751555545"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>51 55 55 45</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#forste"><span>01</span>Første besøk</a><a class="st" href="#tjenester"><span>02</span>Behandlinger</a><a class="st" href="#pust"><span>03</span>Nervøs?</a><a class="st" href="#kontakt"><span>04</span>Bestill time</a></div><div class="bunn">51 55 55 45<br>post@ctann.no<br>Hamneveien 15, Stavanger</div></div>
+
+<header class="hero" id="top" data-lys>
+  <div>
+    <span class="kicker fade"><i></i>Tannlege i Stavanger siden 2010</span>
+    <h1><span class="l"><span>Rolig tannhelse,</span></span><span class="l"><span><em>midt i byen.</em></span></span></h1>
+    <p class="lead fade">En liten klinikk der du møter samme tannlege hver gang. Vi tar oss tid til å forklare, og du bestemmer tempoet.</p>
+    <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Be om time <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-line mag" href="#forste">Ny pasient?</a></div>
+  </div>
+  <div class="bildeboks fade">
+    <div class="b1"><img src="../assets/foto/tann-1.jpg" alt="" fetchpriority="high"><span class="eks">Eksempelbilde</span></div>
+    <div class="flyt f1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i><div><b>Hamneveien 15</b><span>2. etasje, Stavanger</span></div></div>
+    <div class="flyt f2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></i><div><b>Samme tannlege</b><span>hver gang du kommer</span></div></div>
+  </div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Etablert</dt><dd>2010</dd></div><div><dt>Klinikk</dt><dd>Stavanger <span class="s">sentrum</span></dd></div><div><dt>Telefon</dt><dd>51 55 55 45</dd></div><div><dt>Org.nr.</dt><dd>995 695 383</dd></div>
+</div></div>
+
+<section class="seksjon" id="forste"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Første besøk</span><h2 class="rv">Slik blir<br><span class="s">din første time.</span></h2></div><p class="rv d1">Ingen overraskelser. Her er hva som skjer fra du kommer inn døra.</p></div>
+  <div class="reise" id="reise"><div class="linje" id="rlinje"></div>
+    <div><span class="prikk">1</span><small>Velkommen</small><h4>Kaffe eller vann?</h4><p>Du blir tatt imot i resepsjonen og får sette deg ned i ro.</p></div>
+    <div><span class="prikk">2</span><small>Samtale</small><h4>Vi prater først</h4><p>Fortell om tennene dine, tidligere erfaringer og hva du lurer på.</p></div>
+    <div><span class="prikk">3</span><small>Undersøkelse</small><h4>En grundig titt</h4><p>Vi forklarer hva vi gjør underveis. Du kan når som helst ta en pause.</p></div>
+    <div><span class="prikk">4</span><small>Plan</small><h4>Du får oversikt</h4><p>Hvis noe bør gjøres, får du en plan og pris før vi starter.</p></div>
+  </div>
+</div></section>
+
+<section class="seksjon mork" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Behandlinger</span><h2 class="rv">Det du trenger,<br><span class="s">på ett sted.</span></h2></div><p class="rv d1">Allmenn tannbehandling for voksne. Spør oss gjerne om det du lurer på.</p></div>
+  <div class="liste" id="liste">
+    <a href="#kontakt" class="rad2 rv" data-img="tann-4" data-v="Undersøkelse"><span class="nr">01</span><h3>Undersøkelse</h3><p>Jevnlig kontroll med gjennomgang av tenner og tannkjøtt.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/tann-4.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="tann-2" data-v="Tannrens"><span class="nr">02</span><h3>Tannrens</h3><p>Fjerning av tannstein og belegg, så tennene kjennes rene igjen.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/tann-2.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="tann-3" data-v="Fyllinger"><span class="nr">03</span><h3>Fyllinger</h3><p>Behandling av hull med tannfargede fyllinger.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/tann-3.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="tann-7" data-v="Kroner"><span class="nr">04</span><h3>Kroner og broer</h3><p>Når en tann trenger mer enn en fylling.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/tann-7.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="tann-5" data-v="Akutt"><span class="nr">05</span><h3>Akutt tannpine</h3><p>Ring oss, så prøver vi å finne en time så raskt som mulig.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/tann-5.jpg" alt="" loading="lazy"></div></a>
+  </div>
+</div></section>
+
+<section class="seksjon" id="pust" style="background:var(--dark);color:#fff" data-mork><div class="wrap pust">
+  <div>
+    <span class="etikett rv" style="color:var(--acc2)">Nervøs?</span>
+    <h2 class="rv">Du er ikke<br><span class="s" style="color:var(--acc2)">alene.</span></h2>
+    <p class="rv d1" style="color:#b9cdc6;margin:22px 0 30px;max-width:42ch">Mange gruer seg til tannlegen. Si fra når du bestiller, så setter vi av god tid, og du kan alltid be om en pause. Prøv gjerne pusteøvelsen mens du venter.</p>
+    <button class="btn btn-a mag rv d2" id="pustbtn" style="background:var(--acc2);color:var(--ink)">Start pusteøvelse</button>
+  </div>
+  <div class="pustboks rv d1"><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ball" id="ball"></span><span class="tekst" id="ptekst">Trykk start<small>4 · 4 · 6</small></span></div>
+</div></section>
+
+<section class="seksjon"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Klinikken</span><h2 class="rv">Lyst, rolig<br><span class="s">og sentralt.</span></h2></div><p class="rv d1">Klinikken ligger i andre etasje i Hamneveien 15, kort vei fra sentrum.</p></div>
+  <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:16px">
+    <figure class="rv" style="position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:1.3" data-cur="stor"><img src="../assets/foto/tann-6.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" style="position:relative;border-radius:var(--r);overflow:hidden" data-cur="stor"><img src="../assets/foto/tann-2.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover"><span class="eks">Eksempelbilde</span></figure>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Tar dere imot nye pasienter?<i></i></button><div class="svar"><div><p>Send en forespørsel eller ring, så finner vi ut av det sammen.</p></div></div></div>
+    <div class="sp"><button>Hva koster en undersøkelse?<i></i></button><div class="svar"><div><p>Prisliste kan legges ut her. Du får alltid vite prisen før større behandling starter.</p></div></div></div>
+    <div class="sp"><button>Jeg gruer meg. Hva gjør jeg?<i></i></button><div class="svar"><div><p>Si fra når du bestiller. Vi setter av ekstra tid og går fram i ditt tempo.</p></div></div></div>
+    <div class="sp"><button>Hvordan finner jeg fram?<i></i></button><div class="svar"><div><p>Hamneveien 15, andre etasje. Se kartet under for veibeskrivelse.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Bestill time</span><h2 class="rv">Når passer<br><span class="s">det for deg?</span></h2>
+      <a class="tlf rv d1" href="tel:+4751555545">51 55 55 45</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@ctann.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@ctann.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Hamneveien 15 (2. etg.), 4016 Stavanger</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 995 695 383</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Be om time</h3><p>Velg hva som passer best, så ringer vi deg med et konkret tidspunkt.</p>
+      <span class="lbl">Ønsket dag</span>
+      <div class="onske" id="dager"><button type="button" class="p"><span>Man</span><b>M</b></button><button type="button"><span>Tir</span><b>T</b></button><button type="button"><span>Ons</span><b>O</b></button><button type="button"><span>Tor</span><b>T</b></button><button type="button"><span>Fre</span><b>F</b></button></div>
+      <span class="lbl">Tid på dagen</span>
+      <div class="chips" id="tid"><button type="button" class="p">Formiddag</button><button type="button">Ettermiddag</button><button type="button">Uansett</button></div>
+      <p class="oppsum" id="oppsum"></p>
+      <span class="lbl">Det gjelder</span>
+      <div class="chips" id="chips"><button type="button" class="p">Undersøkelse</button><button type="button">Tannrens</button><button type="button">Fyllinger</button><button type="button">Kroner</button><button type="button">Akutt</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <button type="submit" class="btn btn-a send">Send forespørsel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Hamneveien+15,+4016+Stavanger&z=15&output=embed"></iframe>
+    <div class="nal"><div><b>Tannlege Christian Tønnessen</b><span>Hamneveien 15, Stavanger</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Hamneveien+15,+4016+Stavanger" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="19" fill="#cfeee2"/><path d="M12 11c2.5-1.3 4.7 0 7 0s4.5-1.3 7 0 2.3 6 1.2 9.6S25.6 29 23.4 29s-2.2-6-4.4-6-2.2 6-4.4 6-2.7-4.8-3.8-8.4S9.5 12.3 12 11z" fill="#12312b"/></svg><span>Christian Tønnessen<small>Tannlege · Stavanger</small></span></a><p style="max-width:34ch">Tannlege i Stavanger sentrum siden 2010.</p></div>
+    <div><h5>Behandlinger</h5><a href="#tjenester">Undersøkelse</a><a href="#tjenester">Tannrens</a><a href="#tjenester">Fyllinger</a><a href="#tjenester">Akutt</a></div>
+    <div><h5>Snarveier</h5><a href="#forste">Første besøk</a><a href="#pust">Nervøs?</a><a href="#kontakt">Bestill time</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4751555545">51 55 55 45</a><a href="mailto:post@ctann.no">E-post</a><p>Hamneveien 15, 2. etg.<br>4016 Stavanger</p></div>
+  </div>
+  <div class="gigant" style="--gs:15vw;font-weight:300;font-style:italic">Tønnessen</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Tannlege Christian Tønnessen AS · Org.nr. 995 695 383</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="tel:+4751555545">Ring 51 55 55 45</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Be om time</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reise=$('#reise'),steg=$$('#reise>div:not(.linje)'),rl=$('#rlinje');
+Kjerne({nokkel:'ct-sett',loader:1300,ramme:(y,vh)=>{
+  const r=reise.getBoundingClientRect();const p=Math.min(1,Math.max(0,(vh*.8-r.top)/(vh*.6)));
+  rl.style.setProperty('--p',p);rl.style.width=(p*100)+'%';steg.forEach((s,i)=>s.classList.toggle('på',p>=i/3-.01))}});
+/* pust 4-4-6 */
+const ball=$('#ball'),pt=$('#ptekst');let pIv=null;
+function fase(t,s,d,cb){pt.innerHTML=t+'<small>'+s+'</small>';ball.style.transition=`transform ${d}s cubic-bezier(.45,0,.55,1)`;cb();}
+$('#pustbtn').addEventListener('click',()=>{if(pIv){clearTimeout(pIv);pIv=null;ball.style.setProperty('--s',.7);pt.innerHTML='Trykk start<small>4 · 4 · 6</small>';$('#pustbtn').textContent='Start pusteøvelse';return}
+  $('#pustbtn').textContent='Stopp';let runde=0;
+  const syklus=()=>{fase('Pust inn','4 sekunder',4,()=>ball.style.setProperty('--s',1.25));
+    pIv=setTimeout(()=>{fase('Hold','4 sekunder',.3,()=>{});
+      pIv=setTimeout(()=>{fase('Pust ut','6 sekunder',6,()=>ball.style.setProperty('--s',.7));
+        pIv=setTimeout(()=>{runde++;if(runde<4)syklus();else{pIv=null;pt.innerHTML='Godt jobbet<small>Klar når du er</small>';$('#pustbtn').textContent='Start igjen'}},6000)},4000)},4000)};
+  syklus()});
+/* timeønske */
+const D=['mandag','tirsdag','onsdag','torsdag','fredag'];
+function oppsum(){const d=$$('#dager button').map((b,i)=>b.classList.contains('p')?D[i]:null).filter(Boolean);const t=$$('#tid button').find(b=>b.classList.contains('p'));
+  $('#oppsum').textContent=d.length?`Ønske: ${d.join(', ')}${t&&t.textContent!=='Uansett'?', '+t.textContent.toLowerCase():''}. Vi ringer og bekrefter.`:'Velg minst én dag.'}
+$$('#dager button').forEach(b=>b.addEventListener('click',()=>{b.classList.toggle('p');oppsum()}));
+$$('#tid button').forEach(b=>b.addEventListener('click',()=>{$$('#tid button').forEach(x=>x.classList.toggle('p',x===b));oppsum()}));
+oppsum();
+})();
+</script>
+</body>
+</html>

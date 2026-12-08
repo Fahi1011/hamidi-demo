@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termografi &amp; Takstconsult AS – Termografi og takst i Follo (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Termografi & Takstconsult AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#0b0d1a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300..700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0d1a'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ff5a1f'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffe27a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#f4f4f6;--bg2:#e8e8ee;--ink:#0b0d1a;--mut:#5c5f72;--mut2:#9294a8;--dark:#0b0d1a;--dark2:#13162a;--dark3:#1b1f38;
+--acc:#ff5a1f;--acc2:#ffb03a;--accink:#fff;--line:rgba(11,13,26,.12);--lined:rgba(255,255,255,.1);
+--disp:'Sora',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--sans:'Inter',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;
+--termo:linear-gradient(90deg,#07051a,#2a1e7a 18%,#7b1fa2 36%,#e0245e 54%,#ff5a1f 70%,#ffb03a 85%,#fff6c8)}
+h2{font-weight:500;letter-spacing:-.045em}
+.etikett,.stripe dt,.kicker,.lbl{font-family:var(--mono);letter-spacing:.1em}
+.termotekst{background:var(--termo);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+#laster{background:var(--dark)}
+#laster .skala{width:220px;height:8px;border-radius:8px;background:var(--termo);clip-path:inset(0 100% 0 0);animation:skala 1.2s var(--ease2) forwards}
+@keyframes skala{to{clip-path:inset(0 0 0 0)}}
+#laster .navn{font-family:var(--mono)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;background:radial-gradient(circle at 70% 40%,#1b1f38,var(--dark) 60%);color:#fff;overflow:hidden;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:20px;padding:150px 4vw 60px}
+.kicker{color:var(--acc2)}
+h1{font-family:var(--disp);font-weight:500;font-size:clamp(50px,6.4vw,108px);line-height:.95;letter-spacing:-.055em;margin:22px 0 26px}
+h1 em{font-family:var(--ser);font-weight:400;letter-spacing:-.02em}
+.hero .lead{font-size:18.5px;color:#c3c5d6;max-width:440px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.kamera{position:relative}
+.kamera svg{width:100%;height:auto;display:block;cursor:none;touch-action:pan-y}
+.kamera .hint{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);font:400 12px var(--mono);color:var(--mut2);letter-spacing:.1em;white-space:nowrap}
+.kamera .ill{position:absolute;right:0;top:0;font:400 11px var(--mono);color:var(--mut2);letter-spacing:.08em;border:1px solid var(--lined);padding:6px 10px;border-radius:100px}
+.måling{position:absolute;left:0;top:0;display:grid;gap:8px}
+.måling .temp{font:500 44px var(--mono);letter-spacing:-.04em;line-height:1}
+.måling .skala{width:180px;height:6px;border-radius:6px;background:var(--termo)}
+.måling .ends{display:flex;justify-content:space-between;font:400 11px var(--mono);color:var(--mut2);width:180px}
+.funn{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
+.funn div{border:1px solid var(--lined);border-radius:14px;padding:12px 14px;font:400 12.5px var(--mono);color:var(--mut2);transition:all .4s}
+.funn div b{display:block;color:#fff;font:500 14px var(--sans);margin-bottom:2px}
+.funn div.på{border-color:var(--acc);background:rgba(255,90,31,.08);color:#ffd2bd}
+.stripe dd{font-family:var(--mono);font-weight:500;letter-spacing:-.02em}
+
+/* rapportvelger */
+.velg{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.spm{display:grid;gap:10px;margin-top:30px}
+.spm button{text-align:left;padding:20px 22px;border:1px solid var(--line);border-radius:18px;display:flex;justify-content:space-between;align-items:center;gap:16px;font:500 17px var(--sans);transition:all .4s var(--ease)}
+.spm button:hover{border-color:var(--ink)}
+.spm button.p{background:var(--dark);color:#fff;border-color:var(--dark)}
+.spm button i{width:28px;height:28px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:13px;flex:none}
+.svarkort{position:sticky;top:120px;background:var(--dark);color:#fff;border-radius:calc(var(--r)*1.3);padding:44px;overflow:hidden;min-height:440px}
+.svarkort::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--termo)}
+.svarkort small{font:400 12px var(--mono);color:var(--acc2);letter-spacing:.12em;text-transform:uppercase}
+.svarkort h3{font:500 clamp(36px,3.6vw,54px)/1 var(--disp);letter-spacing:-.045em;margin:14px 0 16px}
+.svarkort p{color:#c3c5d6;max-width:44ch}
+.svarkort ul{list-style:none;margin:24px 0 30px;display:grid;gap:10px}
+.svarkort li{display:flex;gap:12px;color:#e3e4ee;font-size:15.5px}
+.svarkort li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);margin-top:8px;flex:none}
+.svarkort .inn{transition:opacity .35s,transform .35s}
+.svarkort .inn.bytt{opacity:0;transform:translateY(12px)}
+
+/* termogalleri */
+.tg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.tg figure{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:.9}
+.tg figure:first-child{grid-row:span 2;aspect-ratio:auto}
+.tg img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.tg figure:hover img{transform:scale(1.05)}
+.tg .eks{top:14px;bottom:auto}
+.tg figcaption{position:absolute;left:18px;bottom:16px;color:#fff;font:500 18px var(--disp);letter-spacing:-.02em;text-shadow:0 2px 16px rgba(0,0,0,.5)}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;padding-top:140px;gap:50px}
+  .hero .lead{font-size:17px}
+  .funn{grid-template-columns:1fr 1fr}
+  .måling{position:static;grid-template-columns:auto 1fr;align-items:center;column-gap:16px;margin-bottom:14px}.måling .lbl{display:none}.måling .temp{font-size:28px;grid-row:span 2}.måling .skala,.måling .ends{width:100%}.kamera .ill{top:auto;bottom:30px;right:8px}
+  .velg{grid-template-columns:1fr;gap:30px}.svarkort{position:relative;top:0;padding:30px;min-height:0}
+  .tg{grid-template-columns:1fr 1fr}.tg figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:1.3}
+}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="skala"></div><div class="navn">TERMOGRAFI &amp; TAKSTCONSULT</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Termografi &amp; Takstconsult AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#1b1f38"/><circle cx="19" cy="19" r="10" fill="#ff5a1f"/><circle cx="19" cy="19" r="5" fill="#ffe27a"/></svg><span>Termografi &amp; Takst<small>Consult · Kråkstad</small></span></a>
+  <div class="menu"><a href="#top">Termokamera</a><a href="#velg">Hvilken rapport?</a><a href="#tjenester">Tjenester</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="tel:+4764863200"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>64 86 32 00</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#top"><span>01</span>Termokamera</a><a class="st" href="#velg"><span>02</span>Hvilken rapport?</a><a class="st" href="#tjenester"><span>03</span>Tjenester</a><a class="st" href="#kontakt"><span>04</span>Kontakt</a></div><div class="bunn">64 86 32 00<br>post@ttc-as.no<br>Hesteskoen 6C, Kråkstad</div></div>
+
+<header class="hero" id="top">
+  <div>
+    <span class="kicker fade"><i></i>Termografi og takst i Follo siden 2011</span>
+    <h1><span class="l"><span>Se det</span></span><span class="l"><span><em class="termotekst" style="background-image:linear-gradient(90deg,#8a7bff,#c23bd4 25%,#ff3d6e 50%,#ff5a1f 70%,#ffb03a 88%,#fff6c8)">øyet ikke ser.</em></span></span></h1>
+    <p class="lead fade">Med termokamera finner vi varmetap, trekk og fukt før det blir dyrt. Og når boligen skal selges, kjøpes eller er skadet, gir vi deg en takst du kan stole på.</p>
+    <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Bestill befaring <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#velg">Hvilken rapport trenger jeg?</a></div>
+  </div>
+  <div class="kamera fade">
+    <div class="måling"><span class="lbl" style="color:var(--mut2);font-size:11px">MÅLEPUNKT</span><span class="temp" id="temp">−6,0 °C</span><span class="skala"></span><span class="ends"><span>−10°</span><span>+20°</span></span></div>
+    <span class="ill">ILLUSTRASJON</span>
+    <svg viewBox="0 0 600 520" id="hus" aria-label="Illustrasjon av et hus sett med og uten termokamera">
+      <defs>
+        <linearGradient id="himmel" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0f1330"/><stop offset="1" stop-color="#2a3560"/></linearGradient>
+        <radialGradient id="linse"><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+        <radialGradient id="varme"><stop offset="0" stop-color="#fff6c8"/><stop offset=".2" stop-color="#ffb03a"/><stop offset=".42" stop-color="#ff5a1f"/><stop offset=".64" stop-color="#e0245e"/><stop offset=".84" stop-color="#7b1fa2" stop-opacity=".7"/><stop offset="1" stop-color="#7b1fa2" stop-opacity="0"/></radialGradient>
+        <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+        <mask id="m"><rect width="600" height="520" fill="#000"/><circle id="lens" cx="300" cy="300" r="120" fill="url(#linse)"/></mask>
+        <clipPath id="husform"><path d="M130 230h340v230H130zM110 235L300 88l190 147z"/></clipPath>
+      </defs>
+      <!-- vanlig -->
+      <g>
+        <rect width="600" height="520" fill="url(#himmel)"/>
+        <g fill="#fff" opacity=".6"><circle cx="70" cy="60" r="1.4"/><circle cx="160" cy="34" r="1"/><circle cx="520" cy="70" r="1.6"/><circle cx="460" cy="30" r="1"/><circle cx="560" cy="140" r="1"/><circle cx="40" cy="170" r="1"/></g>
+        <path d="M0 460h600v60H0z" fill="#dfe5ec"/><path d="M0 460c80-8 160 6 260 0s200-10 340 2v6H0z" fill="#fff"/>
+        <rect x="390" y="110" width="30" height="80" fill="#3a3a44"/>
+        <path d="M100 240L300 82l200 158z" fill="#2b2b33"/><path d="M100 240L300 82l200 158" stroke="#eef2f6" stroke-width="7" stroke-linejoin="round" fill="none"/>
+        <path d="M108 236L300 84l192 152" stroke="#fff" stroke-width="6" fill="none" opacity=".9" stroke-dasharray="0" />
+        <rect x="130" y="240" width="340" height="220" fill="#9e3327"/>
+        <g stroke="#7f281f" stroke-width="1.5"><path d="M150 240v220M170 240v220M190 240v220M210 240v220M230 240v220M250 240v220M270 240v220M290 240v220M310 240v220M330 240v220M350 240v220M370 240v220M390 240v220M410 240v220M430 240v220M450 240v220"/></g>
+        <g fill="#f8c66a"><rect x="168" y="284" width="74" height="84"/><rect x="358" y="284" width="74" height="84"/><rect x="273" y="158" width="54" height="54"/></g>
+        <g stroke="#fff" stroke-width="5" fill="none"><rect x="168" y="284" width="74" height="84"/><rect x="358" y="284" width="74" height="84"/><rect x="273" y="158" width="54" height="54"/><path d="M205 284v84M168 326h74M395 284v84M358 326h74M300 158v54M273 185h54"/></g>
+        <rect x="268" y="346" width="64" height="114" fill="#2b2b33" stroke="#fff" stroke-width="5"/><circle cx="320" cy="404" r="3.5" fill="#f8c66a"/>
+        <rect x="124" y="452" width="352" height="14" fill="#8c939c"/>
+      </g>
+      <!-- termisk -->
+      <g mask="url(#m)">
+        <rect width="600" height="520" fill="#0e0830"/>
+        <path d="M0 460h600v60H0z" fill="#22125e"/>
+        <rect x="390" y="110" width="30" height="80" fill="#3a1680"/>
+        <path d="M100 240L300 82l200 158z" fill="#3a1d8f"/>
+        <rect x="130" y="240" width="340" height="220" fill="#4a24a8"/>
+        <g clip-path="url(#husform)" filter="url(#blur)">
+          <ellipse cx="300" cy="92" rx="90" ry="34" fill="url(#varme)" opacity=".85"/>
+          <ellipse cx="205" cy="326" rx="62" ry="66" fill="url(#varme)" opacity=".8"/>
+          <rect x="165" y="276" width="80" height="12" fill="url(#varme)"/>
+          <ellipse cx="395" cy="326" rx="48" ry="52" fill="url(#varme)" opacity=".6"/>
+          <ellipse cx="300" cy="350" rx="44" ry="20" fill="url(#varme)" opacity=".9"/>
+          <ellipse cx="300" cy="458" rx="50" ry="16" fill="url(#varme)"/>
+          <ellipse cx="134" cy="452" rx="38" ry="30" fill="url(#varme)" opacity=".95"/>
+          <ellipse cx="300" cy="185" rx="40" ry="38" fill="url(#varme)" opacity=".5"/>
+        </g>
+        <ellipse cx="405" cy="112" rx="22" ry="12" fill="url(#varme)" filter="url(#blur)"/>
+        <g stroke="rgba(255,255,255,.3)" stroke-width="2" fill="none"><path d="M100 240L300 82l200 158"/><rect x="130" y="240" width="340" height="220"/><rect x="168" y="284" width="74" height="84"/><rect x="358" y="284" width="74" height="84"/><rect x="273" y="158" width="54" height="54"/><rect x="268" y="346" width="64" height="114"/></g>
+      </g>
+      <g id="sikte" pointer-events="none"><circle id="ring" cx="300" cy="300" r="120" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/><path id="kryss" d="M290 300h20M300 290v20" stroke="#fff" stroke-width="1.5"/></g>
+    </svg>
+    <span class="hint" id="hint">BEVEG MUSA OVER HUSET</span>
+  </div>
+  <div class="funn wrap" style="grid-column:1/-1;width:100%;padding:0" id="funn">
+    <div data-x="300" data-y="96"><b>Varmetap ved mønet</b>Mulig svak isolasjon i taket</div>
+    <div data-x="205" data-y="286"><b>Trekk ved vindu</b>Utett overgang mellom karm og vegg</div>
+    <div data-x="300" data-y="350"><b>Lekkasje ved dør</b>Slitt tetningslist</div>
+    <div data-x="134" data-y="452"><b>Kuldebro ved grunnmur</b>Varme slipper ut i hjørnet</div>
+  </div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Etablert</dt><dd>2011</dd></div><div><dt>Base</dt><dd>Kråkstad, Follo</dd></div><div><dt>Fag</dt><dd>Termografi + takst</dd></div><div><dt>Org.nr.</dt><dd>996 677 605</dd></div>
+</div></div>
+
+<section class="seksjon" id="velg"><div class="wrap velg">
+  <div>
+    <span class="etikett rv">// Hvilken rapport?</span>
+    <h2 class="rv">Hva gjelder<br><span class="s">det for deg?</span></h2>
+    <div class="spm rv d1" id="spm">
+      <button class="p" data-r="0">Jeg skal selge bolig <i>→</i></button>
+      <button data-r="1">Jeg skal refinansiere eller vite hva boligen er verdt <i>→</i></button>
+      <button data-r="2">Jeg har fått en skade <i>→</i></button>
+      <button data-r="3">Huset er kaldt, trekker eller bruker mye strøm <i>→</i></button>
+      <button data-r="4">Jeg skal kjøpe og vil vite mer <i>→</i></button>
+    </div>
+  </div>
+  <div class="svarkort rv d1"><div class="inn" id="svar"></div></div>
+</div></section>
+
+<section class="seksjon mork" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">// Tjenester</span><h2 class="rv">Termografi<br><span class="s">og takst.</span></h2></div><p class="rv d1">Tilpasset privatpersoner, borettslag og næring i Follo og omegn.</p></div>
+  <div class="liste" id="liste">
+    <a href="#kontakt" class="rad2 rv" data-img="termo-1" data-v="Termografi"><span class="nr">01</span><h3>Termografering</h3><p>Vi finner varmetap, kuldebroer og trekk med termokamera, og forklarer hva som bør gjøres.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/termo-1.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="termo-5" data-v="Tilstandsrapport"><span class="nr">02</span><h3>Tilstandsrapport</h3><p>Grundig gjennomgang av boligen før salg, så kjøper og selger vet hva de forholder seg til.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/termo-5.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="bygg-1" data-v="Verditakst"><span class="nr">03</span><h3>Verditakst</h3><p>Uavhengig vurdering av hva boligen er verdt, for eksempel ved refinansiering eller arveoppgjør.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/bygg-1.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="termo-3" data-v="Skadetakst"><span class="nr">04</span><h3>Skadetakst</h3><p>Dokumentasjon av skade og kostnad etter vann, brann eller andre hendelser.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/termo-3.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="termo-6" data-v="Rådgivning"><span class="nr">05</span><h3>Byggteknisk rådgivning</h3><p>Hjelp til å prioritere tiltak, før du bruker penger på oppgradering.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/termo-6.jpg" alt="" loading="lazy"></div></a>
+  </div>
+</div></section>
+
+<section class="seksjon"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">// Termografi</span><h2 class="rv">Best når det<br><span class="s">er kaldt ute.</span></h2></div><p class="rv d1">Termografi gir de tydeligste bildene når det er stor forskjell mellom inne- og utetemperatur. Derfor er vinteren høysesong.</p></div>
+  <div class="tg">
+    <figure class="rv" data-cur="stor"><img src="../assets/foto/termo-2.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><figcaption>Varmebilde</figcaption></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/termo-6.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><figcaption>Termokamera</figcaption></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/termo-5.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><figcaption>Befaring</figcaption></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/termo-3.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><figcaption>Analyse</figcaption></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/bygg-7.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span><figcaption>Måling</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="seksjon mork"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">// Slik foregår det</span><h2 class="rv">Fra befaring<br><span class="s">til rapport.</span></h2></div></div>
+  <div class="steg4">
+    <div><span class="n">01</span><h4>Ta kontakt</h4><p>Fortell hva det gjelder, så finner vi riktig tjeneste og tidspunkt.</p></div>
+    <div><span class="n">02</span><h4>Befaring</h4><p>Vi går gjennom boligen, ute og inne, med måleutstyr.</p></div>
+    <div><span class="n">03</span><h4>Rapport</h4><p>Du får en skriftlig rapport med funn, bilder og vurderinger.</p></div>
+    <div><span class="n">04</span><h4>Gjennomgang</h4><p>Vi forklarer funnene, så du vet hva som haster og hva som kan vente.</p></div>
+  </div>
+</div></section>
+
+<section class="seksjon"><div class="wrap">
+  <div class="omr rv"><img src="../assets/foto/innsjo2.jpg" alt="" loading="lazy">
+    <div class="t"><span class="etikett" style="color:var(--acc2)">// Område</span><h2>Follo og <span class="s">omegn.</span></h2><p>Kontoret ligger på Kråkstad. Vi tar oppdrag i Follo, Oslo og Østfold.</p>
+      <div class="steder"><span class="her">Kråkstad</span><span>Ski</span><span>Ås</span><span>Vestby</span><span>Oppegård</span><span>Enebakk</span><span>Oslo</span></div></div>
+    <div class="radar"><i></i><i></i><i></i><b></b><span>Kråkstad</span></div>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div><span class="etikett rv">// Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Når på året bør termografi gjøres?<i></i></button><div class="svar"><div><p>Helst når det er kaldt ute og varmt inne, typisk fra senhøst til tidlig vår. Da kommer varmetapet tydeligst fram.</p></div></div></div>
+    <div class="sp"><button>Hva er forskjellen på tilstandsrapport og verditakst?<i></i></button><div class="svar"><div><p>Tilstandsrapporten beskriver tilstanden på boligen, og brukes ved salg. Verditaksten vurderer hva boligen er verdt, for eksempel overfor banken.</p></div></div></div>
+    <div class="sp"><button>Hvor lang tid tar en befaring?<i></i></button><div class="svar"><div><p>Det kommer an på størrelsen på boligen og hva som skal undersøkes. Du får et anslag når du bestiller.</p></div></div></div>
+    <div class="sp"><button>Tar dere oppdrag for borettslag og næring?<i></i></button><div class="svar"><div><p>Ja, ta kontakt så avtaler vi omfang og tidspunkt.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">// Kontakt</span><h2 class="rv">Bestill<br><span class="s">befaring.</span></h2>
+      <a class="tlf rv d1" href="tel:+4764863200">64 86 32 00</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@ttc-as.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@ttc-as.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Hesteskoen 6C, 1408 Kråkstad</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 996 677 605</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Hva trenger du?</h3><p>Vi ringer deg tilbake og avtaler tidspunkt.</p>
+      <span class="lbl">Tjeneste</span>
+      <div class="chips" id="chips"><button type="button" class="p">Tilstandsrapport</button><button type="button">Verditakst</button><button type="button">Skadetakst</button><button type="button">Termografi</button><button type="button">Rådgivning</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><input id="f4" placeholder=" " autocomplete="off"><label for="f4">Adresse til boligen</label></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Kort om oppdraget</label></div>
+      <button type="submit" class="btn btn-a send">Send <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Hesteskoen+6C,+1408+Kr%C3%A5kstad&z=12&output=embed"></iframe>
+    <div class="nal"><div><b>Termografi &amp; Takstconsult AS</b><span>Hesteskoen 6C, Kråkstad</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Hesteskoen+6C,+1408+Kr%C3%A5kstad" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#1b1f38"/><circle cx="19" cy="19" r="10" fill="#ff5a1f"/><circle cx="19" cy="19" r="5" fill="#ffe27a"/></svg><span>Termografi &amp; Takst<small>Consult · Kråkstad</small></span></a><p style="max-width:34ch">Termografi og takst i Follo siden 2011.</p></div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Termografi</a><a href="#tjenester">Tilstandsrapport</a><a href="#tjenester">Verditakst</a><a href="#tjenester">Skadetakst</a></div>
+    <div><h5>Snarveier</h5><a href="#top">Termokamera</a><a href="#velg">Hvilken rapport?</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4764863200">64 86 32 00</a><a href="mailto:post@ttc-as.no">E-post</a><p>Hesteskoen 6C<br>1408 Kråkstad</p></div>
+  </div>
+  <div class="gigant" style="--gs:17vw">TERMOGRAFI</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Termografi &amp; Takstconsult AS · Org.nr. 996 677 605</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="tel:+4764863200">Ring 64 86 32 00</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Send melding</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+Kjerne({nokkel:'ttc-sett',loader:1300});
+if(matchMedia('(hover:none)').matches)document.querySelector('#hint').textContent='DRA FINGEREN OVER HUSET';
+/* termokamera */
+const svg=$('#hus'),lens=$('#lens'),ring=$('#ring'),kryss=$('#kryss'),temp=$('#temp'),funn=$$('#funn>div');
+const pkt=funn.map(f=>({x:+f.dataset.x,y:+f.dataset.y,el:f}));
+const kilder=[[300,92,16],[205,300,9],[300,350,12],[300,458,10],[134,452,15],[405,112,12],[395,326,6],[300,185,7]];
+let mx=300,my=300,tx=300,ty=300,bruker=false,t0=performance.now();
+function flytt(x,y){lens.setAttribute('cx',x);lens.setAttribute('cy',y);ring.setAttribute('cx',x);ring.setAttribute('cy',y);kryss.setAttribute('d',`M${x-10} ${y}h20M${x} ${y-10}v20`);
+  let T=-6;const innenfor=x>110&&x<490&&y>84&&y<466;if(innenfor)T=2;kilder.forEach(([kx,ky,s])=>{const d=Math.hypot(x-kx,y-ky);T+=Math.max(0,s*(1-d/80))});
+  temp.textContent=(T<0?'−':'+')+Math.abs(T).toFixed(1).replace('.',',')+' °C';temp.style.color=T>12?'#ffb03a':T>4?'#ff5a1f':T>0?'#e0245e':'#8a8cff';
+  pkt.forEach(p=>p.el.classList.toggle('på',Math.hypot(x-p.x,y-p.y)<110))}
+function tilSvg(e){const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(svg.getScreenCTM().inverse())}
+svg.addEventListener('pointermove',e=>{bruker=true;const p=tilSvg(e);tx=p.x;ty=p.y;$('#hint').style.opacity=0});
+svg.addEventListener('pointerleave',()=>{bruker=false;t0=performance.now()});
+funn.forEach(f=>f.addEventListener('mouseenter',()=>{bruker=true;tx=+f.dataset.x;ty=+f.dataset.y}));
+funn.forEach(f=>f.addEventListener('mouseleave',()=>{bruker=false}));
+(function loop(t){
+  if(!bruker){const k=(t-t0)/1000;tx=300+Math.cos(k*.6)*150;ty=290+Math.sin(k*.9)*140}
+  mx+=(tx-mx)*.12;my+=(ty-my)*.12;flytt(mx,my);requestAnimationFrame(loop)})(performance.now());
+/* rapportvelger */
+const R=[
+ {t:'Tilstandsrapport',k:'Når du skal selge',p:'En tilstandsrapport beskriver boligens tilstand før salg. Den gir kjøperen trygghet og deg et bedre grunnlag i salgsprosessen.',l:['Gjennomgang av boligen ute og inne','Skriftlig rapport med funn og bilder','Klar til bruk i salgsoppgaven'],c:'Tilstandsrapport'},
+ {t:'Verditakst',k:'Når du trenger en verdi',p:'En verditakst er en uavhengig vurdering av hva boligen er verdt, nyttig ved refinansiering, arv, skifte eller deling.',l:['Befaring av boligen','Vurdering av verdi og standard','Rapport du kan bruke overfor banken'],c:'Verditakst'},
+ {t:'Skadetakst',k:'Når uhellet er ute',p:'Etter vannskade, brann eller annen skade dokumenterer vi omfang og kostnad, slik at saken blir riktig behandlet.',l:['Dokumentasjon av skaden','Beregning av utbedringskostnad','Rapport til forsikring eller motpart'],c:'Skadetakst'},
+ {t:'Termografi',k:'Når huset er kaldt',p:'Med termokamera ser vi hvor varmen forsvinner, enten det er trekk rundt vinduer, kuldebroer eller svak isolasjon.',l:['Varmebilder ute og inne','Funn markert og forklart','Råd om hvilke tiltak som lønner seg'],c:'Termografi'},
+ {t:'Rådgivning før kjøp',k:'Når du vurderer å kjøpe',p:'Har du lest tilstandsrapporten og lurer på noe? Vi kan bli med og se på boligen, og forklare hva funnene betyr.',l:['Gjennomgang av salgsdokumenter','Befaring sammen med deg','Ærlig vurdering av hva som venter'],c:'Rådgivning'}];
+let valgt=0;
+function vis(i){valgt=i;$$('#spm button').forEach((b,j)=>b.classList.toggle('p',j===i));const s=$('#svar');s.classList.add('bytt');
+  setTimeout(()=>{const r=R[i];s.innerHTML=`<small>${r.k}</small><h3>${r.t}</h3><p>${r.p}</p><ul>${r.l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn btn-a mag" href="#kontakt" id="rbtn">Bestill ${r.t.toLowerCase()} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>`;s.classList.remove('bytt');
+    $('#rbtn').addEventListener('click',()=>$$('#chips button').forEach(c=>c.classList.toggle('p',c.textContent===r.c)))},i===valgt&&s.innerHTML?250:0)}
+$$('#spm button').forEach((b,i)=>b.onclick=()=>vis(i));vis(0);
+})();
+</script>
+</body>
+</html>

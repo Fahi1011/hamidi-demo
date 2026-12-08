@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nøtterøy Graveservice AS – Graving og transport på Nøtterøy (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Nøtterøy Graveservice AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#17181a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f2b705'/%3E%3Cpath d='M6 22h20l-4-8H12z' fill='%2317181a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#efe9dd;--bg2:#e3dccb;--ink:#17181a;--mut:#5e5a50;--mut2:#9c978a;--dark:#17181a;--dark2:#212225;--dark3:#2c2d31;
+--acc:#f2b705;--acc2:#ffd23f;--accink:#17181a;--line:rgba(23,24,26,.13);
+--disp:'Archivo',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+.logo{font-stretch:115%;font-weight:800;letter-spacing:-.01em;text-transform:uppercase;font-size:17px}
+h2{font-stretch:112%;font-weight:700;letter-spacing:-.035em;text-transform:uppercase;font-size:clamp(38px,5.4vw,82px)}
+h2 .s{text-transform:none;font-weight:400;letter-spacing:-.01em}
+
+/* preloader: skuffe som graver */
+#laster .grop{position:relative;width:240px;height:90px}
+#laster .jord{position:absolute;left:0;right:0;bottom:0;height:46px;background:repeating-linear-gradient(0deg,#3a2f22 0 6px,#47392a 6px 12px);border-top:3px solid var(--acc);clip-path:polygon(0 0,100% 0,100% 100%,0 100%);animation:grav 1.2s var(--ease2) .2s forwards}
+@keyframes grav{to{clip-path:polygon(0 0,28% 0,40% 85%,62% 85%,74% 0,100% 0,100% 100%,0 100%)}}
+#laster .tall{position:absolute;right:0;top:0;font:800 40px var(--disp);font-stretch:120%;color:var(--acc)}
+
+/* hero */
+.hero{position:relative;height:100vh;min-height:720px;max-height:1100px;color:#fff;overflow:hidden;background:var(--dark);isolation:isolate}
+.hero .bg{position:absolute;inset:-4% 0 0;z-index:-2;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 2.6s var(--ease)}
+.klar .bg img{transform:scale(1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(23,24,26,.6),rgba(23,24,26,.05) 35%,rgba(23,24,26,.35) 62%,rgba(23,24,26,.96)),linear-gradient(90deg,rgba(23,24,26,.55),transparent 55%)}
+.hero .inn{position:absolute;left:0;right:0;bottom:0;padding-bottom:60px}
+.kicker{color:var(--acc2)}
+h1{font-family:var(--disp);font-stretch:125%;font-weight:800;font-size:clamp(48px,9.2vw,152px);line-height:.86;letter-spacing:-.04em;text-transform:uppercase;margin:20px 0 26px}
+h1 .grus{background:url(../assets/foto/grav-7.jpg) center/420px;-webkit-background-clip:text;background-clip:text;color:transparent;filter:brightness(1.35) contrast(1.1)}
+h1 .s{text-transform:none;font-stretch:100%;font-weight:400;color:var(--acc)}
+.hero .nede{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.hero .lead{font-size:19px;color:#ddd8cc;max-width:470px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.merke{position:absolute;right:4vw;top:150px;width:150px;height:150px;animation:snurr 22s linear infinite}
+.merke text{font:700 11.5px var(--disp);letter-spacing:.32em;fill:#fff;text-transform:uppercase}
+@keyframes snurr{to{transform:rotate(360deg)}}
+.stripe dd{font-stretch:110%;font-weight:600}
+.stripe dd .s{color:var(--acc2)}
+
+/* fareband */
+.fare{height:16px;background:repeating-linear-gradient(-45deg,var(--acc) 0 22px,var(--dark) 22px 44px);background-size:62px 16px;animation:bandkjor 1.6s linear infinite}
+@keyframes bandkjor{to{background-position:62px 0}}
+
+/* kalkulator */
+.kalk{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
+.kontroll{display:grid;gap:26px;margin-top:36px}
+.sl label{display:flex;justify-content:space-between;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut2);margin-bottom:12px}
+.sl label b{font:700 22px var(--disp);font-stretch:115%;letter-spacing:0;color:#fff;text-transform:none}
+.sl input{width:100%;-webkit-appearance:none;appearance:none;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--acc) var(--p,50%),rgba(255,255,255,.15) var(--p,50%));outline:none}
+.sl input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:6px;background:var(--acc);border:4px solid var(--dark);box-shadow:0 0 0 1px var(--acc);cursor:grab}
+.sl input::-moz-range-thumb{width:18px;height:18px;border-radius:5px;background:var(--acc);border:4px solid var(--dark);cursor:grab}
+.masser{display:flex;gap:8px;flex-wrap:wrap}
+.masser button{padding:11px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.16);font-size:14px;color:#ddd;display:flex;gap:10px;align-items:center;transition:all .3s}
+.masser button i{width:16px;height:16px;border-radius:4px;background:var(--c)}
+.masser button.p{border-color:var(--acc);background:rgba(242,183,5,.1);color:#fff}
+.vis3d{position:relative;background:var(--dark2);border:1px solid var(--lined);border-radius:calc(var(--r)*1.3);padding:34px;overflow:hidden}
+.vis3d svg{width:100%;height:auto;display:block}
+.vis3d .flate{transition:all .5s var(--ease)}
+.resultat{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--lined);border:1px solid var(--lined);border-radius:16px;overflow:hidden;margin-top:24px}
+.resultat>div{background:var(--dark);padding:18px 18px 16px}
+.resultat small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut2)}
+.resultat b{display:block;font:700 34px var(--disp);font-stretch:118%;letter-spacing:-.02em;line-height:1.1;margin-top:4px}
+.resultat b em{font:400 15px var(--sans);font-style:normal;color:var(--mut2);margin-left:4px}
+.lass{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;min-height:30px}
+.lass svg{width:46px;height:26px;color:var(--acc);animation:inn .4s var(--ease) both}
+@keyframes inn{from{opacity:0;transform:translateX(-12px)}}
+.forbehold{font-size:13px;color:var(--mut2);margin-top:16px}
+
+/* lag for lag */
+.lag{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.snitt{position:sticky;top:120px;border-radius:calc(var(--r)*1.3);overflow:hidden;border:1px solid var(--line);background:#fff}
+.snitt .l2{display:flex;align-items:center;justify-content:space-between;padding:0 24px;transition:all .6s var(--ease);position:relative;font:600 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.snitt .l2 span{opacity:0;transform:translateX(-10px);transition:all .5s var(--ease)}
+.snitt .l2.på span{opacity:1;transform:none}
+.snitt .l2.på{box-shadow:inset 6px 0 0 var(--acc)}
+.snitt .l2.av{opacity:.5}
+.lagtekst>div{min-height:46vh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid var(--line);padding:30px 0;opacity:.35;transition:opacity .5s}
+.lagtekst>div.på{opacity:1}
+.lagtekst .n{font:800 14px var(--disp);font-stretch:120%;color:var(--acc);letter-spacing:.1em}
+.lagtekst h3{font:700 34px var(--disp);font-stretch:110%;letter-spacing:-.02em;text-transform:uppercase;margin:8px 0 10px}
+.lagtekst p{color:var(--mut);max-width:44ch}
+
+/* galleri */
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:300px 300px;gap:14px}
+.gal figure{position:relative;border-radius:18px;overflow:hidden}
+.gal figure:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+
+@media (max-width:980px){
+  .hero{min-height:680px;height:92vh}.merke{display:none}.hero .lead{font-size:17px}
+  .kalk,.lag{grid-template-columns:1fr;gap:44px}
+  .snitt{position:relative;top:0}.lag>*{min-width:0}.snitt .l2{padding:0 14px;font-size:11px;letter-spacing:.06em;gap:8px}
+  .lagtekst>div{min-height:auto;opacity:1}
+  .resultat b{font-size:26px}
+  .gal{grid-template-columns:1fr 1fr;grid-template-rows:220px 160px 160px}
+  .gal figure:first-child{grid-column:span 2;grid-row:auto}
+}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="grop"><div class="jord"></div></div><div class="navn">NØTTERØY GRAVESERVICE</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Nøtterøy Graveservice AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#f2b705"/><path d="M8 27h22l-5-10H14z" fill="#17181a"/><path d="M14 17l4-7h6" stroke="#17181a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nøtterøy Graveservice<small>Anlegg · Transport</small></span></a>
+  <div class="menu"><a href="#tjenester">Tjenester</a><a href="#kalkulator">Massekalkulator</a><a href="#lag">Slik bygger vi</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="tel:+4798816600"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>988 16 600</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#tjenester"><span>01</span>Tjenester</a><a class="st" href="#kalkulator"><span>02</span>Massekalkulator</a><a class="st" href="#lag"><span>03</span>Slik bygger vi</a><a class="st" href="#kontakt"><span>04</span>Kontakt</a></div><div class="bunn">988 16 600<br>post@notteroygraveservice.no<br>Nesbryggveien 1B, Duken</div></div>
+
+<header class="hero" id="top">
+  <div class="bg"><img src="../assets/foto/grav-4.jpg" alt="" fetchpriority="high"></div>
+  <svg class="merke" viewBox="0 0 150 150"><defs><path id="sirk" d="M75 75m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0"/></defs><text><textPath href="#sirk">Nøtterøy · Tjøme · Tønsberg · Siden 2013 ·</textPath></text><circle cx="75" cy="75" r="20" fill="#f2b705"/><path d="M66 81h18l-4-8h-10z" fill="#17181a"/></svg>
+  <div class="inn"><div class="wrap">
+    <span class="kicker fade"><i></i>Graving og transport på Nøtterøy siden 2013</span>
+    <h1><span class="l"><span>Vi flytter</span></span><span class="l"><span><span class="grus">jord.</span> <span class="s">Og stein.</span></span></span></h1>
+    <div class="nede">
+      <p class="lead fade">Tomtearbeid, drenering, oppkjørsler og massetransport for hjem og hytter på Nøtterøy og i Færder. Riktig maskin, riktig masse, gjort skikkelig.</p>
+      <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Be om pris <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#kalkulator">Regn ut masser</a></div>
+    </div>
+  </div></div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Etablert</dt><dd>2013</dd></div><div><dt>Base</dt><dd>Duken, <span class="s">Nøtterøy</span></dd></div><div><dt>Fag</dt><dd>Anlegg og transport</dd></div><div><dt>Org.nr.</dt><dd>911 906 287</dd></div>
+</div></div>
+<div class="fare"></div>
+
+<section class="seksjon" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Tjenester</span><h2 class="rv">Fra første spadetak<br><span class="s">til siste lass.</span></h2></div><p class="rv d1">Små og store jobber for private, hytteeiere og byggefirma. Én telefon, så tar vi maskin og bil.</p></div>
+  <div class="liste" id="liste">
+    <a href="#kontakt" class="rad2 rv" data-img="grav-2" data-v="Tomt"><span class="nr">01</span><h3>Tomt og grunnarbeid</h3><p>Utgraving for hus, garasje og tilbygg. Klart for grunnmur til avtalt tid.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/grav-2.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="grav-3" data-v="Drenering"><span class="nr">02</span><h3>Drenering</h3><p>Ny drenering rundt grunnmuren, så kjelleren holder seg tørr.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/grav-3.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="grav-7" data-v="Oppkjørsel"><span class="nr">03</span><h3>Oppkjørsel og plass</h3><p>Masseutskifting, bærelag og planering, klart for asfalt eller belegg.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/grav-7.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="grav-6" data-v="Transport"><span class="nr">04</span><h3>Massetransport</h3><p>Levering av pukk, grus og matjord, og bortkjøring av overskuddsmasser.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/grav-6.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="grav-1" data-v="Grøft"><span class="nr">05</span><h3>Grøfter og ledninger</h3><p>Grøfter for vann, avløp, strøm og fiber, med fylling og istandsetting etterpå.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/grav-1.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="grav-8" data-v="Terreng"><span class="nr">06</span><h3>Hage og terreng</h3><p>Forming av terreng, murer og støttekanter, og klargjøring for plen.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/grav-8.jpg" alt="" loading="lazy"></div></a>
+  </div>
+</div></section>
+
+<section class="seksjon mork" id="kalkulator"><div class="wrap kalk">
+  <div>
+    <span class="etikett rv">Massekalkulator</span>
+    <h2 class="rv">Hvor mye<br><span class="s">trenger du?</span></h2>
+    <p class="rv d1 mut" style="margin-top:22px;max-width:440px">Dra i målene for flaten du skal fylle. Kalkulatoren viser omtrent hvor mye masse det blir, og hvor mange lass.</p>
+    <div class="kontroll rv d2">
+      <div class="sl"><label>Lengde <b><span id="vL">10</span> m</b></label><input type="range" id="L" min="1" max="40" value="10"></div>
+      <div class="sl"><label>Bredde <b><span id="vB">5</span> m</b></label><input type="range" id="B" min="1" max="20" value="5"></div>
+      <div class="sl"><label>Dybde <b><span id="vD">30</span> cm</b></label><input type="range" id="D" min="5" max="100" step="5" value="30"></div>
+      <div><span class="lbl" style="margin-top:0">Type masse</span>
+        <div class="masser" id="masser">
+          <button class="p" data-t="1.7" data-n="Pukk" style="--c:#8b8f94"><i></i>Pukk</button>
+          <button data-t="1.8" data-n="Grus" style="--c:#b5a07c"><i></i>Grus</button>
+          <button data-t="1.6" data-n="Sand" style="--c:#d8c08a"><i></i>Sand</button>
+          <button data-t="1.2" data-n="Matjord" style="--c:#4a3626"><i></i>Matjord</button>
+        </div></div>
+    </div>
+  </div>
+  <div class="rv d1">
+    <div class="vis3d" data-cur="stor" data-curtekst="Masse">
+      <svg viewBox="0 0 520 300" id="iso"><g id="boks"></g></svg>
+      <div class="resultat">
+        <div><small>Volum</small><b><span id="rV">15</span><em>m³</em></b></div>
+        <div><small>Vekt</small><b><span id="rT">26</span><em>tonn</em></b></div>
+        <div><small>Lass</small><b><span id="rLass">2</span><em>stk</em></b></div>
+      </div>
+      <div class="lass" id="lass"></div>
+      <p class="forbehold">Omtrentlige tall, regnet med ca. 10 m³ per lass. Endelig mengde avklares på befaring.</p>
+      <a class="btn btn-a mag" href="#kontakt" id="kalkbtn" style="margin-top:22px">Få pris på <span id="kalkTxt">15 m³ pukk</span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="seksjon" id="lag"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Slik bygger vi</span><h2 class="rv">En god oppkjørsel<br><span class="s">er mest under bakken.</span></h2></div><p class="rv d1">Rull nedover og se hvert lag. Det er arbeidet du ikke ser som gjør at den ikke synker eller sprekker.</p></div>
+  <div class="lag">
+    <div class="snitt rv" id="snitt">
+      <div class="l2" style="height:56px;background:#2a2b2e" data-i="0"><span>Toppdekke</span></div>
+      <div class="l2" style="height:80px;background:url(../assets/foto/grav-7.jpg) center/260px" data-i="1"><span>Bærelag</span></div>
+      <div class="l2" style="height:130px;background:linear-gradient(rgba(60,50,40,.35),rgba(60,50,40,.35)),url(../assets/foto/grav-7.jpg) 30% 60%/700px" data-i="2"><span>Forsterkningslag</span></div>
+      <div class="l2" style="height:14px;background:#e8e4da;color:#17181a" data-i="3"><span></span></div>
+      <div class="l2" style="height:150px;background:linear-gradient(180deg,#6b4f36,#4c3726)" data-i="4"><span>Stedlig grunn</span></div>
+    </div>
+    <div class="lagtekst" id="lagtekst">
+      <div data-i="0"><span class="n">01 · TOPP</span><h3>Toppdekke</h3><p>Asfalt, belegningsstein eller grus. Det er det eneste du ser, men det er helt avhengig av lagene under.</p></div>
+      <div data-i="1"><span class="n">02 · BÆRELAG</span><h3>Bærelag</h3><p>Finere pukk som komprimeres godt og gir en jevn, stabil flate for toppdekket.</p></div>
+      <div data-i="2"><span class="n">03 · FORSTERKNING</span><h3>Forsterkningslag</h3><p>Grovere stein som fordeler vekten fra bilen og lar vannet renne unna. Tykkelsen tilpasses grunnen.</p></div>
+      <div data-i="3"><span class="n">04 · DUK</span><h3>Fiberduk</h3><p>Skiller pukken fra leire og jord under, så lagene ikke blander seg over tid.</p></div>
+      <div data-i="4"><span class="n">05 · GRUNN</span><h3>Stedlig grunn</h3><p>Vi graver bort det som ikke tåler belastning, og sjekker hvordan vannet går før vi bygger opp igjen.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="seksjon mork"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Maskinpark og jobber</span><h2 class="rv">Riktig maskin<br><span class="s">til hver jobb.</span></h2></div><p class="rv d1">Her kommer bilder av egne maskiner og ferdige jobber. Bildene under er eksempler.</p></div>
+  <div class="gal">
+    <figure class="rv" data-cur="stor"><img src="../assets/foto/grav-1.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/grav-5.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/grav-3.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/grav-6.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/grav-8.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+  </div>
+</div></section>
+
+<section class="seksjon"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Slik jobber vi</span><h2 class="rv">Enkelt fra<br><span class="s">start til slutt.</span></h2></div></div>
+  <div class="steg4">
+    <div><span class="n">01</span><h4>Du ringer</h4><p>Fortell kort hva du skal ha gjort. Bilder av tomta hjelper.</p></div>
+    <div><span class="n">02</span><h4>Befaring</h4><p>Vi ser på grunnen, adkomst og masser på stedet.</p></div>
+    <div><span class="n">03</span><h4>Pris og plan</h4><p>Du får et tydelig tilbud og en dato før vi starter.</p></div>
+    <div><span class="n">04</span><h4>Jobben gjøres</h4><p>Vi graver, kjører og rydder, og går over resultatet med deg.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-bottom:150px"><div class="wrap">
+  <div class="omr rv"><img src="../assets/foto/grav-3.jpg" alt="" loading="lazy">
+    <div class="t"><span class="etikett" style="color:var(--acc2)">Område</span><h2>Hele <span class="s">Færder.</span></h2><p>Vi holder til i Duken og tar oppdrag på Nøtterøy, Tjøme og i Tønsberg. Bor du litt utenfor? Spør likevel.</p>
+      <div class="steder"><span class="her">Duken</span><span>Nøtterøy</span><span>Teie</span><span>Borgheim</span><span>Kjøpmannskjær</span><span>Tjøme</span><span>Hvasser</span><span>Tønsberg</span></div></div>
+    <div class="radar"><i></i><i></i><i></i><b></b><span>Duken</span></div>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:24px;max-width:340px">Finner du ikke svaret, er det bare å ringe.</p></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Tar dere små jobber?<i></i></button><div class="svar"><div><p>Ja. En grøft til en ny strømkabel eller et par lass med pukk er like velkomment som en hel tomt.</p></div></div></div>
+    <div class="sp"><button>Hvordan får jeg pris?<i></i></button><div class="svar"><div><p>Ring eller send skjemaet med en kort beskrivelse og gjerne bilder. På større jobber tar vi en befaring først.</p></div></div></div>
+    <div class="sp"><button>Kan dere levere masser uten graving?<i></i></button><div class="svar"><div><p>Ja, vi kan levere pukk, grus, sand og matjord, og kjøre bort overskuddsmasser.</p></div></div></div>
+    <div class="sp"><button>Må jeg søke kommunen?<i></i></button><div class="svar"><div><p>Det kommer an på jobben. Vi sier fra hvis noe bør avklares med kommunen før vi starter.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Kontakt</span><h2 class="rv">Hva skal<br><span class="s">graves?</span></h2>
+      <a class="tlf rv d1" href="tel:+4798816600">988 16 600</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@notteroygraveservice.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@notteroygraveservice.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Nesbryggveien 1B, 3133 Duken</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 911 906 287</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Beskriv jobben</h3><p>Tar under ett minutt. Vi tar kontakt så fort vi kan.</p>
+      <span class="lbl">Hva gjelder det?</span>
+      <div class="chips" id="chips"><button type="button" class="p">Tomt</button><button type="button">Drenering</button><button type="button">Oppkjørsel</button><button type="button">Transport</button><button type="button">Grøft</button><button type="button">Terreng</button><button type="button">Annet</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><input id="f4" placeholder=" " autocomplete="off"><label for="f4">Adresse for jobben</label></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Kort om jobben</label></div>
+      <button type="submit" class="btn btn-a send">Send forespørsel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Nesbryggveien+1B,+3133+Duken&z=11&output=embed"></iframe>
+    <div class="nal"><div><b>Nøtterøy Graveservice AS</b><span>Nesbryggveien 1B, Duken</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Nesbryggveien+1B,+3133+Duken" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#f2b705"/><path d="M8 27h22l-5-10H14z" fill="#17181a"/></svg><span>Nøtterøy Graveservice<small>Anlegg · Transport</small></span></a><p style="max-width:34ch">Graving, drenering og massetransport på Nøtterøy siden 2013.</p></div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Tomt og grunnarbeid</a><a href="#tjenester">Drenering</a><a href="#tjenester">Oppkjørsel</a><a href="#tjenester">Massetransport</a></div>
+    <div><h5>Snarveier</h5><a href="#kalkulator">Massekalkulator</a><a href="#lag">Slik bygger vi</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4798816600">988 16 600</a><a href="mailto:post@notteroygraveservice.no">E-post</a><p>Nesbryggveien 1B<br>3133 Duken</p></div>
+  </div>
+  <div class="gigant" style="--gs:13.5vw">NØTTERØY</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Nøtterøy Graveservice AS · Org.nr. 911 906 287</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="tel:+4798816600">Ring 988 16 600</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Send melding</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+const bg=document.querySelector('.hero .bg'),lt=[...document.querySelectorAll('#lagtekst>div')],ls=[...document.querySelectorAll('#snitt .l2')];
+const K=Kjerne({nokkel:'ng-sett',loader:1500,ramme:(y,vh)=>{
+  if(y<vh)bg.style.transform=`translateY(${y*.25}px)`;
+  let akt=-1;lt.forEach((d,i)=>{const r=d.getBoundingClientRect();if(r.top<vh*.6)akt=i});
+  lt.forEach((d,i)=>d.classList.toggle('på',i===akt||K.mobil()));
+  ls.forEach((d,i)=>{d.classList.toggle('på',i===akt);d.classList.toggle('av',akt>=0&&i<akt&&!K.mobil())});
+}});
+/* massekalkulator */
+const $=s=>document.querySelector(s);let tett=1.7,mnavn='Pukk',farge='#8b8f94';
+function iso(x,y,z){return[260+(x-y)*Math.cos(Math.PI/6),150+(x+y)*Math.sin(Math.PI/6)-z]}
+function poly(p){return p.map(q=>q.join(',')).join(' ')}
+function skygge(h,f){const c=parseInt(h.slice(1),16),r=(c>>16)*f,g=((c>>8)&255)*f,b=(c&255)*f;return`rgb(${r|0},${g|0},${b|0})`}
+function tegn(){
+  const L=+$('#L').value,B=+$('#B').value,D=+$('#D').value;
+  ['L','B','D'].forEach(k=>{const i=$('#'+k);i.style.setProperty('--p',((i.value-i.min)/(i.max-i.min)*100)+'%')});
+  $('#vL').textContent=L;$('#vB').textContent=B;$('#vD').textContent=D;
+  const V=L*B*D/100,T=V*tett,lass=Math.max(1,Math.ceil(V/10));
+  $('#rV').textContent=V<10?V.toFixed(1).replace('.',','):Math.round(V);$('#rT').textContent=Math.round(T);$('#rLass').textContent=lass;
+  $('#kalkTxt').textContent=(V<10?V.toFixed(1).replace('.',','):Math.round(V))+' m³ '+mnavn.toLowerCase();
+  const s=Math.min(230/Math.max(L,B),24),x=L*s,yy=B*s,z=Math.max(10,D/100*s*3.2);
+  const ox=-x/2,oy=-yy/2;
+  const A=iso(ox,oy,0),Bp=iso(ox+x,oy,0),C=iso(ox+x,oy+yy,0),Dp=iso(ox,oy+yy,0);
+  const A2=iso(ox,oy,z),B2=iso(ox+x,oy,z),C2=iso(ox+x,oy+yy,z),D2=iso(ox,oy+yy,z);
+  const gnd=[iso(-130,-130,0),iso(130,-130,0),iso(130,130,0),iso(-130,130,0)];
+  $('#boks').innerHTML=`<polygon points="${poly(gnd)}" fill="none" stroke="rgba(255,255,255,.08)" stroke-dasharray="4 6"/>
+   <polygon class="flate" points="${poly([Bp,C,C2,B2])}" fill="${skygge(farge,.7)}"/>
+   <polygon class="flate" points="${poly([Dp,C,C2,D2])}" fill="${skygge(farge,.85)}"/>
+   <polygon class="flate" points="${poly([A2,B2,C2,D2])}" fill="${farge}" stroke="#f2b705" stroke-width="1.5"/>
+   <text x="${(Dp[0]+C[0])/2}" y="${(Dp[1]+C[1])/2+22}" fill="#9c978a" font-size="12" text-anchor="middle" font-family="Inter">${L} m</text>
+   <text x="${(Bp[0]+C[0])/2+18}" y="${(Bp[1]+C[1])/2+18}" fill="#9c978a" font-size="12" text-anchor="middle" font-family="Inter">${B} m</text>`;
+  const ikon='<svg viewBox="0 0 46 26" fill="currentColor"><path d="M2 6h24v12H2z" opacity=".9"/><path d="M27 10h9l6 5v3H27z"/><circle cx="9" cy="21" r="3.4" fill="#17181a" stroke="currentColor" stroke-width="2"/><circle cx="35" cy="21" r="3.4" fill="#17181a" stroke="currentColor" stroke-width="2"/></svg>';
+  const n=Math.min(lass,24);$('#lass').innerHTML=Array.from({length:n},(_,i)=>ikon.replace('<svg',`<svg style="animation-delay:${i*.03}s"`)).join('')+(lass>24?`<span style="color:#9c978a;align-self:center">+${lass-24}</span>`:'');
+}
+['L','B','D'].forEach(k=>$('#'+k).addEventListener('input',tegn));
+document.querySelectorAll('#masser button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#masser button').forEach(x=>x.classList.remove('p'));b.classList.add('p');tett=+b.dataset.t;mnavn=b.dataset.n;farge=getComputedStyle(b).getPropertyValue('--c').trim();tegn()});
+tegn();
+$('#kalkbtn').addEventListener('click',()=>{document.querySelectorAll('#chips button').forEach(c=>c.classList.toggle('p',c.textContent==='Transport'));const t=$('#f3');t.value='Ca. '+$('#kalkTxt').textContent+' ('+$('#vL').textContent+' × '+$('#vB').textContent+' m, '+$('#vD').textContent+' cm)';});
+})();
+</script>
+</body>
+</html>

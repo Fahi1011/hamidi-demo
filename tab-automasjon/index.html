@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAB Automasjon AS – Spesialmaskiner og elektro på Askøy (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for TAB Automasjon AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#0d1216">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400;500;700&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d1216'/%3E%3Cpath d='M17 4L8 18h7l-2 10 11-15h-7z' fill='%233ef0a1'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#eef1f2;--bg2:#e1e6e8;--ink:#0d1216;--mut:#56626b;--mut2:#8a979f;--dark:#0d1216;--dark2:#141b20;--dark3:#1c252b;
+--acc:#3ef0a1;--acc2:#7cf7c0;--accink:#0d1216;--line:rgba(13,18,22,.12);--lined:rgba(124,247,192,.12);
+--disp:'Space Grotesk',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--sans:'Inter',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+.mono{font-family:var(--mono)}
+.etikett{font-family:var(--mono);font-weight:500;letter-spacing:.08em}
+.etikett::before{border-radius:2px}
+.mork .etikett,.etikett{color:#16a86b}.mork .etikett{color:var(--acc)}
+h2{font-weight:500;letter-spacing:-.045em}
+.stripe dt,.lbl,.kicker{font-family:var(--mono);letter-spacing:.1em}
+.rutenett{background-image:linear-gradient(rgba(124,247,192,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(124,247,192,.06) 1px,transparent 1px);background-size:40px 40px}
+
+/* preloader: krets */
+#laster{background:var(--dark)}
+#laster svg{width:240px}
+#laster .kr{stroke-dasharray:400;stroke-dashoffset:400;animation:kr 1.3s var(--ease2) forwards}
+#laster .kr:nth-child(2){animation-delay:.15s}#laster .kr:nth-child(3){animation-delay:.3s}
+@keyframes kr{to{stroke-dashoffset:0}}
+#laster .led{opacity:0;animation:led .3s 1.2s forwards}
+@keyframes led{to{opacity:1}}
+#laster .navn{font-family:var(--mono)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;color:#fff;overflow:hidden;background:var(--dark);isolation:isolate;display:grid;align-items:end}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg img{width:100%;height:100%;object-fit:cover;opacity:.38;filter:grayscale(.3) contrast(1.1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,18,22,.7),rgba(13,18,22,.25) 40%,rgba(13,18,22,.97)),radial-gradient(circle at 80% 30%,rgba(62,240,161,.14),transparent 50%)}
+.hero .rutenett{position:absolute;inset:0;z-index:-1;-webkit-mask:radial-gradient(circle at var(--mx,70%) var(--my,40%),#000,transparent 340px);mask:radial-gradient(circle at var(--mx,70%) var(--my,40%),#000,transparent 340px);background-image:linear-gradient(rgba(124,247,192,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(124,247,192,.22) 1px,transparent 1px)}
+.hero .inn{padding:200px 0 60px}
+.kicker{color:var(--acc)}
+h1{font-family:var(--disp);font-weight:400;font-size:clamp(56px,9vw,144px);line-height:.9;letter-spacing:-.06em;margin:22px 0 28px}
+h1 .s{color:var(--acc);letter-spacing:-.03em}
+h1 .blink::after{content:"_";color:var(--acc);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero .nede{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.hero .lead{font-size:19px;color:#c7d2d8;max-width:480px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.koord{position:absolute;right:4vw;top:150px;font:400 12px var(--mono);color:rgba(124,247,192,.7);text-align:right;line-height:1.8}
+.stripe dd{font-family:var(--mono);font-size:22px;font-weight:500;letter-spacing:-.02em}
+
+/* styrepanel */
+.panel{display:grid;grid-template-columns:330px 1fr;gap:0;border:1px solid var(--lined);border-radius:calc(var(--r)*1.3);overflow:hidden;background:var(--dark2)}
+.knapper{padding:34px;border-right:1px solid var(--lined);display:flex;flex-direction:column;gap:22px}
+.knapper h3{font:500 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mut2)}
+.bryter{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border:1px solid var(--lined);border-radius:14px;font:500 14px var(--mono);color:#cfe;transition:all .3s}
+.bryter i{width:46px;height:26px;border-radius:26px;background:#2a353c;position:relative;transition:background .3s}
+.bryter i::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#8a979f;transition:all .35s var(--ease)}
+.bryter.på i{background:rgba(62,240,161,.25)}
+.bryter.på i::after{left:23px;background:var(--acc);box-shadow:0 0 12px var(--acc)}
+.startknapp{height:84px;border-radius:16px;background:var(--acc);color:var(--accink);font:700 18px var(--mono);letter-spacing:.14em;display:flex;align-items:center;justify-content:center;gap:12px;box-shadow:0 6px 0 #1f9b64,0 20px 40px -10px rgba(62,240,161,.4);transition:transform .15s,box-shadow .15s}
+.startknapp:active{transform:translateY(5px);box-shadow:0 1px 0 #1f9b64}
+.startknapp.kjorer{background:#1c252b;color:var(--acc);box-shadow:0 6px 0 #0a0f12,inset 0 0 0 1px var(--acc)}
+.nod{align-self:center;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ff6b5a,#c4231a 70%);border:10px solid #f2c400;box-shadow:0 0 0 4px #1a1a1a,0 12px 0 #7d1610,0 24px 40px -10px rgba(0,0,0,.6);font:700 12px var(--mono);color:#fff;letter-spacing:.1em;transition:transform .12s,box-shadow .12s}
+.nod:active,.nod.inne{transform:translateY(8px);box-shadow:0 0 0 4px #1a1a1a,0 4px 0 #7d1610}
+.skjerm{position:relative;min-height:520px;display:flex;flex-direction:column}
+.skjerm .topp{display:flex;justify-content:space-between;align-items:center;padding:18px 26px;border-bottom:1px solid var(--lined);font:500 13px var(--mono);color:var(--mut2)}
+.skjerm .topp b{color:#fff;font-weight:500}
+.lampe{display:inline-flex;align-items:center;gap:8px}
+.lampe::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,#8a979f);box-shadow:0 0 10px var(--c,transparent)}
+.linje{flex:1;position:relative}
+.linje svg{position:absolute;inset:0;width:100%;height:100%}
+.belte{stroke-dasharray:14 10;animation:belte .6s linear infinite;animation-play-state:paused}
+.kjorer .belte{animation-play-state:running}
+@keyframes belte{to{stroke-dashoffset:-24}}
+.hjul{transform-box:fill-box;transform-origin:center;animation:hj 1s linear infinite;animation-play-state:paused}
+.kjorer .hjul{animation-play-state:running}
+@keyframes hj{to{transform:rotate(360deg)}}
+.stopp .skjermalarm{opacity:1}
+.skjermalarm{position:absolute;inset:0;display:grid;place-items:center;background:repeating-linear-gradient(-45deg,rgba(239,90,76,.12) 0 20px,transparent 20px 40px);opacity:0;transition:opacity .3s;pointer-events:none;font:700 22px var(--mono);color:#ff6b5a;letter-spacing:.12em}
+.teller{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--lined)}
+.teller div{padding:18px 26px;border-left:1px solid var(--lined);font:400 12px var(--mono);color:var(--mut2);letter-spacing:.08em;text-transform:uppercase}
+.teller div:first-child{border-left:0}
+.teller b{display:block;font:500 30px var(--mono);color:#fff;letter-spacing:-.03em;text-transform:none}
+
+/* tegning */
+.tegning{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.ark{background:#0f3b5c;border-radius:calc(var(--r)*1.2);padding:30px;position:relative;overflow:hidden;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:24px 24px}
+.ark svg{width:100%;height:auto;display:block}
+.ark .t{fill:none;stroke:#cfe8ff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ark .m{fill:#cfe8ff;font:400 10px var(--mono);opacity:0;transition:opacity .6s}
+.ark.ferdig .m{opacity:.85}
+.ark .stempel{position:absolute;right:18px;bottom:18px;border:1px solid rgba(207,232,255,.5);color:#cfe8ff;font:400 10px/1.6 var(--mono);padding:8px 12px;border-radius:4px;background:rgba(15,59,92,.85)}
+.faser{display:grid;gap:4px;margin-top:30px}
+.faser div{display:grid;grid-template-columns:50px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line);opacity:.4;transition:opacity .5s}
+.faser div.på{opacity:1}
+.faser span{font:500 13px var(--mono);color:#16a86b;padding-top:4px}
+.faser b{font:500 22px var(--disp);letter-spacing:-.02em;display:block}
+.faser p{color:var(--mut);font-size:15.5px}
+
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.duo figure{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}
+.duo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.duo figure:hover img{transform:scale(1.05)}
+.duo figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px;background:linear-gradient(0deg,rgba(13,18,22,.9),transparent);color:#fff}
+.duo figcaption b{font:500 26px var(--disp);letter-spacing:-.02em;display:block}
+.duo figcaption span{font:400 13px var(--mono);color:var(--acc2)}
+
+@media (max-width:980px){
+  .koord{display:none}.hero .lead{font-size:17px}.hero .inn{padding-top:160px}
+  .panel{grid-template-columns:1fr}
+  .knapper{border-right:0;border-bottom:1px solid var(--lined);display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .knapper h3,.startknapp{grid-column:span 2}
+  .nod{width:96px;height:96px;grid-column:span 2}
+  .skjerm{min-height:340px}
+  .teller div{padding:14px}.teller b{font-size:22px}
+  .tegning,.duo{grid-template-columns:1fr;gap:44px}
+}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><svg viewBox="0 0 240 120" fill="none"><path class="kr" d="M10 60h60l20-30h60l20 30h60" stroke="#3ef0a1" stroke-width="2"/><path class="kr" d="M70 60v40h100V60" stroke="rgba(124,247,192,.4)" stroke-width="2"/><path class="kr" d="M90 30V10M150 30V10" stroke="rgba(124,247,192,.4)" stroke-width="2"/><circle class="led" cx="230" cy="60" r="6" fill="#3ef0a1"/><circle class="led" cx="10" cy="60" r="4" fill="#3ef0a1"/></svg><div class="navn">TAB AUTOMASJON · ASKØY</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til TAB Automasjon AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#3ef0a1"/><path d="M21 7L11 21h8l-3 11 12-16h-8z" fill="#0d1216"/></svg><span>TAB Automasjon<small>Maskin · Elektro · Askøy</small></span></a>
+  <div class="menu"><a href="#tjenester">Tjenester</a><a href="#panel">Styrepanel</a><a href="#tegning">Fra idé til maskin</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="tel:+4791817150"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>91 81 71 50</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#tjenester"><span>01</span>Tjenester</a><a class="st" href="#panel"><span>02</span>Styrepanel</a><a class="st" href="#tegning"><span>03</span>Fra idé til maskin</a><a class="st" href="#kontakt"><span>04</span>Kontakt</a></div><div class="bunn">91 81 71 50<br>post@tab-automasjon.no<br>Søre Tjuvavågen 12, Florvåg</div></div>
+
+<header class="hero" id="top">
+  <div class="bg"><img src="../assets/foto/auto-6.jpg" alt="" fetchpriority="high"></div>
+  <div class="rutenett"></div>
+  <div class="koord">60.4129° N<br>5.2381° Ø<br>FLORVÅG · ASKØY</div>
+  <div class="inn"><div class="wrap">
+    <span class="kicker fade"><i></i>Spesialmaskiner og elektro siden 2013</span>
+    <h1><span class="l"><span>Vi bygger</span></span><span class="l"><span><span class="s">maskinen</span></span></span><span class="l"><span class="blink">dere mangler</span></span></h1>
+    <div class="nede">
+      <p class="lead fade">Fra en idé på et ark til en maskin som går. Vi konstruerer og bygger spesialmaskiner, og tar det elektriske, fra styring til installasjon.</p>
+      <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Fortell om behovet <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#panel">Prøv styrepanelet</a></div>
+    </div>
+  </div></div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Etablert</dt><dd>2013</dd></div><div><dt>Base</dt><dd>Florvåg, Askøy</dd></div><div><dt>Fag</dt><dd>Maskin + elektro</dd></div><div><dt>Org.nr.</dt><dd>912 830 004</dd></div>
+</div></div>
+
+<section class="seksjon" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">// Tjenester</span><h2 class="rv">Mekanikk og strøm<br><span class="s">under samme tak.</span></h2></div><p class="rv d1">Når samme firma bygger maskinen og tar det elektriske, blir det færre grensesnitt, færre feil og én å ringe.</p></div>
+  <div class="liste" id="liste">
+    <a href="#kontakt" class="rad2 rv" data-img="auto-5" data-v="Spesialmaskin"><span class="nr">01</span><h3>Spesialmaskiner</h3><p>Maskiner laget for akkurat deres prosess, fra skisse og konstruksjon til ferdig bygget.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/auto-5.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="auto-2" data-v="Styring"><span class="nr">02</span><h3>Styring og automasjon</h3><p>Styresystemer, sensorer og sikkerhet som får maskinen til å gjøre jobben av seg selv.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/auto-2.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="auto-1" data-v="Tavle"><span class="nr">03</span><h3>Tavler og skap</h3><p>Styre- og fordelingstavler bygget ryddig, merket og dokumentert.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/auto-1.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="auto-7" data-v="Elektro"><span class="nr">04</span><h3>Elektrisk installasjon</h3><p>Installasjon for industri og næring, med sikker og godkjent utførelse.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/auto-7.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="auto-4" data-v="Ombygging"><span class="nr">05</span><h3>Ombygging og oppgradering</h3><p>Gamle maskiner får nytt liv med ny styring, nye komponenter og bedre sikkerhet.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/auto-4.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="auto-8" data-v="Service"><span class="nr">06</span><h3>Service og feilsøking</h3><p>Når noe står, finner vi feilen og får det i gang igjen, mekanisk eller elektrisk.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/auto-8.jpg" alt="" loading="lazy"></div></a>
+  </div>
+</div></section>
+
+<section class="seksjon mork rutenett" id="panel"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">// Styrepanel</span><h2 class="rv">Trykk start.<br><span class="s">Se hva som skjer.</span></h2></div><p class="rv d1">En liten demo av hva automasjon gjør: maskinen jobber av seg selv, teller og stopper trygt når den skal.</p></div>
+  <div class="panel rv" id="anlegg">
+    <div class="knapper">
+      <h3>Betjening</h3>
+      <button class="startknapp" id="start"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg><span>START</span></button>
+      <button class="bryter på" id="sensor">Sensor <i></i></button>
+      <button class="bryter" id="turbo">Høy hastighet <i></i></button>
+      <button class="nod" id="nod">NØD<br>STOPP</button>
+    </div>
+    <div class="skjerm" id="skjerm">
+      <div class="topp"><span>LINJE 01 · <b id="modus">KLAR</b></span><span class="lampe" id="lampe" style="--c:#8a979f">Status</span></div>
+      <div class="linje">
+        <svg viewBox="0 0 700 300" preserveAspectRatio="xMidYMid meet" fill="none">
+          <rect x="40" y="200" width="620" height="22" rx="11" stroke="rgba(124,247,192,.35)" stroke-width="1.5"/>
+          <path class="belte" d="M52 200H648" stroke="#3ef0a1" stroke-width="2"/>
+          <path class="belte" d="M648 222H52" stroke="rgba(124,247,192,.4)" stroke-width="2" style="animation-direction:reverse"/>
+          <g fill="none" stroke="rgba(124,247,192,.6)" stroke-width="1.5"><circle class="hjul" cx="51" cy="211" r="8"/><circle class="hjul" cx="649" cy="211" r="8"/><path d="M51 211l4 0M649 211l4 0"/></g>
+          <path d="M80 222v40M620 222v40M60 262h580" stroke="rgba(124,247,192,.2)" stroke-width="1.5"/>
+          <g id="sensorsvg"><path d="M330 120v70" stroke="#3ef0a1" stroke-width="1.5" stroke-dasharray="3 4" id="laser" opacity=".9"/><rect x="316" y="100" width="28" height="22" rx="4" fill="#1c252b" stroke="#3ef0a1"/></g>
+          <g id="arm" style="transition:transform .5s cubic-bezier(.2,.7,.1,1)"><rect x="500" y="40" width="40" height="18" rx="4" fill="#1c252b" stroke="rgba(124,247,192,.6)"/><path id="armstang" d="M520 58V120" stroke="rgba(124,247,192,.8)" stroke-width="6" stroke-linecap="round" style="transition:d .4s"/><path d="M506 124h28M510 124v12M530 124v12" stroke="#3ef0a1" stroke-width="3" stroke-linecap="round" id="grip"/></g>
+          <g id="esker"></g>
+          <rect x="600" y="150" width="70" height="50" rx="6" stroke="rgba(124,247,192,.35)" stroke-dasharray="4 4"/><text x="635" y="142" fill="rgba(124,247,192,.6)" font-family="JetBrains Mono" font-size="10" text-anchor="middle">UT</text>
+        </svg>
+        <div class="skjermalarm">NØDSTOPP AKTIV · TRYKK START FOR Å TILBAKESTILLE</div>
+      </div>
+      <div class="teller"><div>Produsert<b id="tProd">0</b></div><div>Avvist<b id="tAvv">0</b></div><div>Takt<b id="tTakt">0/min</b></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="seksjon" id="tegning"><div class="wrap tegning">
+  <div class="ark rv" id="ark" data-cur="stor" data-curtekst="Tegning">
+    <svg viewBox="0 0 520 380" id="tegn">
+      <path class="t" d="M60 300h400M80 300v-40h360v40"/>
+      <path class="t" d="M110 260V140h120v120M230 200h150v60"/>
+      <path class="t" d="M120 140v-30h100v30M170 110V70h110"/>
+      <circle class="t" cx="300" cy="70" r="22"/><circle class="t" cx="300" cy="70" r="8"/>
+      <path class="t" d="M322 70h60v60M370 130h24v16h-24z"/>
+      <path class="t" d="M260 230h100M260 245h100"/>
+      <circle class="t" cx="150" cy="320" r="14"/><circle class="t" cx="370" cy="320" r="14"/>
+      <path class="t" d="M60 340h400M60 335v10M460 335v10" stroke-dasharray="4 4"/>
+      <text class="m" x="260" y="360" text-anchor="middle">2400</text>
+      <path class="t" d="M490 300V70M485 300h10M485 70h10" stroke-dasharray="4 4"/>
+      <text class="m" x="500" y="190" transform="rotate(90 500 190)">1650</text>
+      <text class="m" x="120" y="128">A</text><text class="m" x="390" y="124">B</text><text class="m" x="236" y="196">C</text>
+    </svg>
+    <div class="stempel">TEGN. NR. 0001 · EKSEMPEL<br>TAB AUTOMASJON AS</div>
+  </div>
+  <div>
+    <span class="etikett rv">// Fra idé til maskin</span>
+    <h2 class="rv">Tegnet,<br><span class="s">bygget, testet.</span></h2>
+    <div class="faser" id="faser">
+      <div><span>01</span><div><b>Behov</b><p>Vi ser på prosessen deres og hva maskinen må klare.</p></div></div>
+      <div><span>02</span><div><b>Konstruksjon</b><p>Tegninger og løsning dere kan kommentere før noe bygges.</p></div></div>
+      <div><span>03</span><div><b>Bygging og elektro</b><p>Mekanikk, tavle og styring settes sammen i eget verksted.</p></div></div>
+      <div><span>04</span><div><b>Test og overlevering</b><p>Maskinen prøvekjøres, dokumenteres og settes i drift hos dere.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="seksjon mork" style="padding-top:0"><div class="wrap">
+  <div class="duo" style="padding-top:150px">
+    <figure class="rv" data-cur="stor"><img src="../assets/foto/auto-3.jpg" alt="" loading="lazy"><span class="eks" style="top:16px;bottom:auto">Eksempelbilde</span><figcaption><span>// verksted</span><b>Bygget i eget verksted på Askøy</b></figcaption></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/auto-7.jpg" alt="" loading="lazy"><span class="eks" style="top:16px;bottom:auto">Eksempelbilde</span><figcaption><span>// elektro</span><b>Installasjon og tilkobling på stedet</b></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="seksjon"><div class="wrap faq">
+  <div><span class="etikett rv">// Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:24px;max-width:340px">Ring oss, så tar vi en prat om hva dere trenger.</p></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Hva er en spesialmaskin?<i></i></button><div class="svar"><div><p>En maskin som ikke finnes ferdig å kjøpe, fordi den er laget for akkurat deres produkt eller prosess.</p></div></div></div>
+    <div class="sp"><button>Kan dere bygge om en gammel maskin?<i></i></button><div class="svar"><div><p>Ja. Ofte er mekanikken god, mens styringen er utdatert. Da kan en oppgradering være et godt alternativ til ny maskin.</p></div></div></div>
+    <div class="sp"><button>Tar dere vanlige elektrojobber?<i></i></button><div class="svar"><div><p>Ja, vi gjør elektrisk installasjonsarbeid i tillegg til maskinene. Spør gjerne.</p></div></div></div>
+    <div class="sp"><button>Hvor holder dere til?<i></i></button><div class="svar"><div><p>I Florvåg på Askøy, og vi tar oppdrag i hele Bergensområdet.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork rutenett" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">// Kontakt</span><h2 class="rv">Hva skal<br><span class="s">vi bygge?</span></h2>
+      <a class="tlf rv d1" href="tel:+4791817150">91 81 71 50</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@tab-automasjon.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@tab-automasjon.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Søre Tjuvavågen 12, 5305 Florvåg</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 912 830 004</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Fortell om behovet</h3><p>Kort er bra. Vi ringer tilbake for detaljene.</p>
+      <span class="lbl">Det gjelder</span>
+      <div class="chips" id="chips"><button type="button" class="p">Spesialmaskin</button><button type="button">Styring</button><button type="button">Tavle</button><button type="button">Elektro</button><button type="button">Ombygging</button><button type="button">Service</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn og firma</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Hva skal maskinen gjøre?</label></div>
+      <button type="submit" class="btn btn-a send">Send <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=S%C3%B8re+Tjuvav%C3%A5gen+12,+5305+Florv%C3%A5g&z=12&output=embed"></iframe>
+    <div class="nal"><div><b>TAB Automasjon AS</b><span>Søre Tjuvavågen 12, Florvåg</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=S%C3%B8re+Tjuvav%C3%A5gen+12,+5305+Florv%C3%A5g" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#3ef0a1"/><path d="M21 7L11 21h8l-3 11 12-16h-8z" fill="#0d1216"/></svg><span>TAB Automasjon<small>Maskin · Elektro · Askøy</small></span></a><p style="max-width:34ch">Spesialmaskiner og elektrisk installasjon fra Askøy siden 2013.</p></div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Spesialmaskiner</a><a href="#tjenester">Styring</a><a href="#tjenester">Tavler</a><a href="#tjenester">Elektro</a></div>
+    <div><h5>Snarveier</h5><a href="#panel">Styrepanel</a><a href="#tegning">Fra idé til maskin</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4791817150">91 81 71 50</a><a href="mailto:post@tab-automasjon.no">E-post</a><p>Søre Tjuvavågen 12<br>5305 Florvåg</p></div>
+  </div>
+  <div class="gigant" style="--gs:16vw;-webkit-text-stroke-color:rgba(124,247,192,.2)">AUTOMASJON</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> TAB Automasjon AS · Org.nr. 912 830 004</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="tel:+4791817150">Ring 91 81 71 50</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Send melding</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* tegning som tegner seg selv */
+const streker=$$('#tegn .t');streker.forEach(p=>{const l=p.getTotalLength();p.style.strokeDasharray=p.getAttribute('stroke-dasharray')?p.getAttribute('stroke-dasharray'):l;p.dataset.l=l;if(!p.getAttribute('stroke-dasharray')){p.style.strokeDashoffset=l}});
+const ark=$('#ark'),fas=$$('#faser>div');
+const K=Kjerne({nokkel:'tab-sett',loader:1500,ramme:(y,vh)=>{
+  const r=ark.getBoundingClientRect();const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height*1.1)));
+  streker.forEach((s,i)=>{if(s.getAttribute('stroke-dasharray'))return;const del=Math.min(1,Math.max(0,p*1.6-i*.05));s.style.strokeDashoffset=s.dataset.l*(1-del)});
+  ark.classList.toggle('ferdig',p>.85);
+  fas.forEach((f,i)=>f.classList.toggle('på',p>i*.22));
+}});
+/* rutenett følger mus i hero */
+const hero=$('.hero');hero.addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-r.left)+'px');hero.style.setProperty('--my',(e.clientY-r.top)+'px')});
+/* produksjonslinje */
+const anlegg=$('#anlegg'),esker=$('#esker'),arm=$('#armstang'),grip=$('#grip');
+let kjorer=false,stopp=false,sensor=true,turbo=false,prod=0,avv=0,liste=[],sist=0,neste=0,tider=[];
+function status(m,c){$('#modus').textContent=m;$('#lampe').style.setProperty('--c',c)}
+function nyEske(){const feil=Math.random()<.18;const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.innerHTML=`<rect x="-16" y="-30" width="32" height="30" rx="3" fill="${feil?'#3a2a2a':'#1c252b'}" stroke="${feil?'#ff6b5a':'#3ef0a1'}" stroke-width="1.5"/><path d="M-16 -18h32" stroke="${feil?'#ff6b5a':'rgba(124,247,192,.5)'}"/>`;esker.appendChild(g);liste.push({g,x:40,feil,sjekket:false,loft:0})}
+function loop(t){
+  const dt=Math.min(50,t-sist);sist=t;
+  if(kjorer&&!stopp){
+    const v=(turbo?.16:.09)*dt;
+    if(t>neste){nyEske();neste=t+(turbo?900:1600)}
+    liste.forEach(e=>{
+      if(sensor&&!e.sjekket&&e.x>=330){e.sjekket=true;if(e.feil){e.avvis=true}}
+      if(e.avvis){e.loft+=dt*.12;e.x+=v*.3}else e.x+=v;
+      e.g.setAttribute('transform',`translate(${e.x},${200-e.loft})`);
+      e.g.style.opacity=e.avvis?Math.max(0,1-e.loft/90):1;
+    });
+    liste=liste.filter(e=>{if(e.avvis&&e.loft>90){e.g.remove();avv++;$('#tAvv').textContent=avv;return false}if(e.x>640){e.g.remove();prod++;tider.push(t);$('#tProd').textContent=prod;return false}return true});
+    tider=tider.filter(x=>t-x<60000);$('#tTakt').textContent=Math.round(tider.length*(60000/Math.max(8000,Math.min(60000,t-(tider[0]||t)+1))))+'/min';
+    const nær=liste.find(e=>!e.avvis&&e.x>480&&e.x<560);arm.setAttribute('d',nær?'M520 58V160':'M520 58V120');grip.setAttribute('transform',nær?'translate(0,40)':'');
+  }
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+$('#start').onclick=()=>{if(stopp){stopp=false;$('#nod').classList.remove('inne');anlegg.classList.remove('stopp')}kjorer=!kjorer;anlegg.classList.toggle('kjorer',kjorer);$('#start').classList.toggle('kjorer',kjorer);$('#start span').textContent=kjorer?'PAUSE':'START';status(kjorer?'I DRIFT':'PAUSE',kjorer?'#3ef0a1':'#f2c14e');if(kjorer&&!liste.length)neste=0};
+$('#nod').onclick=()=>{stopp=true;kjorer=false;$('#nod').classList.add('inne');anlegg.classList.add('stopp');anlegg.classList.remove('kjorer');$('#start').classList.remove('kjorer');$('#start span').textContent='START';status('NØDSTOPP','#ff6b5a')};
+$('#sensor').onclick=()=>{sensor=!sensor;$('#sensor').classList.toggle('på',sensor);$('#laser').style.opacity=sensor?.9:0};
+$('#turbo').onclick=()=>{turbo=!turbo;$('#turbo').classList.toggle('på',turbo);$$('.belte').forEach(b=>b.style.animationDuration=turbo?'.3s':'.6s')};
+})();
+</script>
+</body>
+</html>

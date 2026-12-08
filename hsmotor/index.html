@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HS Motor AS – Bruktbil i Gjerdrum (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for HS Motor AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e63027'/%3E%3Ctext x='16' y='22' font-family='Arial Black' font-size='14' fill='white' text-anchor='middle'%3EHS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#f2f1ef;--bg2:#e6e4e0;--ink:#0c0c0d;--mut:#5c5c60;--mut2:#8e8e94;--dark:#0c0c0d;--dark2:#161618;--dark3:#202023;
+--acc:#e63027;--acc2:#ff5a4e;--accink:#fff;--line:rgba(12,12,13,.12);
+--disp:'Big Shoulders Display',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+.cur.stor{background:var(--acc)}
+.logo{font-weight:800;font-size:24px;letter-spacing:.01em;text-transform:uppercase}
+h2{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:clamp(46px,6.6vw,104px);line-height:.9}
+h2 .s{text-transform:none;font-weight:400;letter-spacing:-.02em}
+.rad2 h3,.steg4 h4,.sp button{font-weight:700;letter-spacing:0;text-transform:uppercase}
+.sp button{font-size:24px}
+.tlf{font-weight:800;letter-spacing:0}
+.stripe dd{font-weight:700;font-size:30px;text-transform:uppercase;letter-spacing:.01em}
+
+/* preloader: turteller */
+#laster .turt{width:200px;height:120px}
+#laster .turt path.m{stroke-dasharray:283;stroke-dashoffset:283;animation:turt 1.2s var(--ease2) .1s forwards}
+#laster .naal{transform-origin:100px 100px;transform:rotate(-90deg);animation:naal 1.2s var(--ease2) .1s forwards}
+@keyframes turt{to{stroke-dashoffset:40}}@keyframes naal{to{transform:rotate(62deg)}}
+
+/* hero: lyskaster */
+.hero{position:relative;height:100vh;min-height:720px;max-height:1100px;color:#fff;overflow:hidden;background:#000;isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-3}
+.hero .bg img{width:100%;height:100%;object-fit:cover;filter:brightness(.3) saturate(.7)}
+.hero .lys{position:absolute;inset:0;z-index:-2;pointer-events:none}
+.hero .lys img{width:100%;height:100%;object-fit:cover;filter:brightness(1.3) saturate(1.15);-webkit-mask:radial-gradient(circle 300px at var(--mx,70%) var(--my,55%),#000 0,rgba(0,0,0,.6) 45%,transparent 100%);mask:radial-gradient(circle 300px at var(--mx,70%) var(--my,55%),#000 0,rgba(0,0,0,.6) 45%,transparent 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.55),transparent 30%,transparent 55%,rgba(12,12,13,.95)),linear-gradient(90deg,rgba(0,0,0,.55),transparent 60%);pointer-events:none}
+.hero .inn{position:absolute;left:0;right:0;bottom:0;padding-bottom:60px}
+.kicker{color:#fff}.kicker i{background:var(--acc)}
+h1{font-family:var(--disp);font-weight:900;font-size:clamp(64px,12vw,196px);line-height:.82;letter-spacing:-.01em;text-transform:uppercase;margin:20px 0 26px}
+h1 .s{text-transform:none;font-weight:400;color:var(--acc2);letter-spacing:-.03em}
+h1 .kontur{color:transparent;-webkit-text-stroke:2px #fff}
+.hero .nede{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.hero .lead{font-size:19px;color:#cfcfd4;max-width:470px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hint{position:absolute;right:4vw;top:150px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.6);display:flex;align-items:center;gap:10px}
+.hint i{width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 18px 6px rgba(255,255,255,.5)}
+
+/* ticker */
+.tick{background:var(--acc);color:#fff;overflow:hidden;padding:16px 0;white-space:nowrap}
+.tick div{display:inline-flex;gap:40px;animation:tk 30s linear infinite;font:800 26px var(--disp);text-transform:uppercase;letter-spacing:.02em}
+.tick span::after{content:"✦";margin-left:40px;opacity:.6}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* bilutvalg */
+.filter{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:40px}
+.filter button{padding:12px 20px;border-radius:100px;border:1px solid var(--line);font-size:15px;transition:all .35s var(--ease)}
+.filter button.p{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filter .pris{margin-left:auto;display:flex;align-items:center;gap:14px;font-size:14px;color:var(--mut)}
+.filter .pris input{width:180px;accent-color:var(--acc)}
+.filter .pris b{font:700 20px var(--disp);color:var(--ink);min-width:110px;text-align:right}
+.biler{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.bil{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line);transition:transform .6s var(--ease),box-shadow .6s var(--ease),opacity .5s,filter .5s;position:relative}
+.bil:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+.bil.skjult{opacity:.12;filter:grayscale(1);pointer-events:none;transform:scale(.97)}
+.bil .bilde{aspect-ratio:16/10;position:relative;overflow:hidden}
+.bil .bilde img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.bil:hover .bilde img{transform:scale(1.06)}
+.bil .eks{bottom:auto;top:14px;left:14px}
+.bil .info{padding:22px 22px 20px}
+.bil h3{font:800 28px var(--disp);text-transform:uppercase;letter-spacing:.01em;line-height:1}
+.bil .spes{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 18px}
+.bil .spes span{font-size:12.5px;padding:5px 10px;border-radius:8px;background:var(--bg);color:var(--mut)}
+.bil .bunn{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px}
+.bil .pr{font:800 30px var(--disp)}
+.bil .pr small{font:500 12px var(--sans);color:var(--mut);display:block;letter-spacing:.1em;text-transform:uppercase}
+.bil .se{width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;transition:all .4s var(--ease)}
+.bil:hover .se{background:var(--acc);transform:rotate(-45deg)}
+.bil .se svg{width:18px}
+.finn{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:30px;padding:22px 26px;border-radius:18px;border:1px dashed var(--line);color:var(--mut);font-size:15px;flex-wrap:wrap}
+
+/* samme dag */
+.samme{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.klokke{position:relative;aspect-ratio:1;max-width:460px;justify-self:center;width:100%}
+.klokke svg{width:100%;height:100%;overflow:visible}
+.klokke .sk{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.klokke .sk b{display:block;font:900 92px var(--disp);line-height:.85}
+.klokke .sk span{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut2)}
+.tidslinje{display:grid;gap:0;margin-top:34px;border-left:1px solid var(--lined);padding-left:28px}
+.tidslinje div{position:relative;padding:14px 0}
+.tidslinje div::before{content:"";position:absolute;left:-34px;top:22px;width:11px;height:11px;border-radius:50%;background:var(--dark);border:2px solid var(--acc)}
+.tidslinje b{font:700 22px var(--disp);text-transform:uppercase;letter-spacing:.02em;display:block}
+.tidslinje span{color:var(--mut2);font-size:15.5px}
+
+/* innbytte */
+.innbytte{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.skilt{display:flex;align-items:stretch;background:#fff;border:3px solid #0c0c0d;border-radius:10px;overflow:hidden;height:92px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4);max-width:420px}
+.skilt .eu{background:#0047ab;color:#fff;width:46px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:8px 0;font:700 17px var(--sans)}
+.skilt .eu svg{width:26px;margin-bottom:auto;margin-top:4px}
+.skilt input{flex:1;border:0;outline:0;font:900 60px var(--disp);letter-spacing:.06em;text-transform:uppercase;text-align:center;color:#0c0c0d;width:100%;background:transparent}
+.ib-steg{display:grid;gap:22px;margin-top:30px}
+.ib-steg .sl label{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.ib-steg .sl b{font:800 24px var(--disp);color:var(--ink);letter-spacing:0}
+.ib-steg input[type=range]{width:100%;accent-color:var(--acc)}
+.tilstand{display:flex;gap:8px;flex-wrap:wrap}
+.tilstand button{padding:11px 18px;border-radius:100px;border:1px solid var(--line);font-size:14.5px;transition:all .3s}
+.tilstand button.p{background:var(--ink);color:#fff;border-color:var(--ink)}
+.oppsum{background:var(--dark);color:#fff;border-radius:calc(var(--r)*1.2);padding:36px;position:sticky;top:120px}
+.oppsum h3{font:800 34px var(--disp);text-transform:uppercase;line-height:1}
+.oppsum dl{margin:24px 0;border-top:1px solid var(--lined)}
+.oppsum dl div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--lined);font-size:15px}
+.oppsum dt{color:var(--mut2)}.oppsum dd{font-weight:500}
+.oppsum p{color:var(--mut2);font-size:14px;margin-top:14px}
+
+@media (max-width:980px){
+  .hero{min-height:680px;height:92vh}.hint{display:none}.hero .lead{font-size:17px}
+  .biler{grid-template-columns:1fr}
+  .filter .pris{margin-left:0;width:100%}
+  .samme,.innbytte{grid-template-columns:1fr;gap:44px}
+  .oppsum{position:relative;top:0}
+  .skilt input{font-size:46px}
+}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><svg class="turt" viewBox="0 0 200 120" fill="none"><path d="M10 100a90 90 0 0 1 180 0" stroke="rgba(255,255,255,.12)" stroke-width="8" stroke-linecap="round"/><path class="m" d="M10 100a90 90 0 0 1 180 0" stroke="#e63027" stroke-width="8" stroke-linecap="round"/><g class="naal"><path d="M100 100V30" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g><circle cx="100" cy="100" r="7" fill="#fff"/></svg><div class="navn">HS MOTOR · GJERDRUM</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til HS Motor AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Biler, tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#e63027"/><text x="19" y="26" font-family="Big Shoulders Display,Arial Black" font-weight="900" font-size="19" fill="#fff" text-anchor="middle">HS</text></svg><span>HS Motor<small>Bruktbil · Gjerdrum</small></span></a>
+  <div class="menu"><a href="#biler">Biler</a><a href="#samme-dag">Samme dag</a><a href="#innbytte">Innbytte</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="tel:+4721420909"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>21 42 09 09</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#biler"><span>01</span>Biler</a><a class="st" href="#samme-dag"><span>02</span>Samme dag</a><a class="st" href="#innbytte"><span>03</span>Innbytte</a><a class="st" href="#kontakt"><span>04</span>Kontakt</a></div><div class="bunn">21 42 09 09<br>post@hsmotor.no<br>Askheim 1, Gjerdrum</div></div>
+
+<header class="hero" id="top">
+  <div class="bg"><img src="../assets/foto/bil-4.jpg" alt="" fetchpriority="high"></div>
+  <div class="lys"><img src="../assets/foto/bil-4.jpg" alt=""></div>
+  <div class="hint"><i></i>Lys opp bilen med musen</div>
+  <div class="inn"><div class="wrap">
+    <span class="kicker fade"><i></i>Bruktbilforhandler på Gjerdrum</span>
+    <h1><span class="l"><span>Neste bil?</span></span><span class="l"><span><span class="kontur">Kjør</span> <span class="s">hjem i dag.</span></span></span></h1>
+    <div class="nede">
+      <p class="lead fade">Utvalgte bruktbiler til fornuftige priser. Vi registrerer bilen selv, så du kan kjøre den hjem samme dag.</p>
+      <div class="cta fade"><a class="btn btn-a mag" href="#biler">Se bilene <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#innbytte">Bytt inn bilen din</a></div>
+    </div>
+  </div></div>
+</header>
+<div class="tick"><div><span>Bil og båt i over 30 år</span><span>Registrering samme dag</span><span>Innbytte</span><span>Askheim 1, Gjerdrum</span><span>Bil og båt i over 30 år</span><span>Registrering samme dag</span><span>Innbytte</span><span>Askheim 1, Gjerdrum</span></div></div>
+
+<section class="seksjon" id="biler"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">På lager</span><h2 class="rv">Finn din<br><span class="s">neste bil.</span></h2></div><p class="rv d1">Filtrer på type og pris. Her kobles lageret mot FINN-annonsene deres, så listen alltid er oppdatert. Bilene under er eksempler.</p></div>
+  <div class="filter rv" id="filter">
+    <button class="p" data-f="alle">Alle</button><button data-f="suv">SUV</button><button data-f="stv">Stasjonsvogn</button><button data-f="el">Elbil</button><button data-f="liten">Småbil</button>
+    <div class="pris">Maks pris <input type="range" id="maks" min="80000" max="450000" step="10000" value="450000"><b id="maksv">450 000</b></div>
+  </div>
+  <div class="biler" id="bilgrid"></div>
+  <div class="finn rv"><span>Alle biler ligger også på FINN. Ser du noe du liker, ring oss, så gjør vi bilen klar for prøvekjøring.</span><a class="btn btn-d mag" href="tel:+4721420909">Ring for prøvekjøring</a></div>
+</div></section>
+
+<section class="seksjon mork" id="samme-dag"><div class="wrap samme">
+  <div>
+    <span class="etikett rv">Samme dag</span>
+    <h2 class="rv">Kjøp i dag.<br><span class="s">Kjør i dag.</span></h2>
+    <p class="rv d1 mut" style="margin-top:22px;max-width:460px">HS Motor er godkjent av Statens vegvesen til å registrere bilene selv. Du slipper å vente på skilt og papirer, og kan ta med deg bilen med en gang.</p>
+    <div class="tidslinje rv d2">
+      <div><b>Prøvekjør</b><span>Se bilen, kjør en tur og still alle spørsmål.</span></div>
+      <div><b>Bli enige</b><span>Pris, eventuelt innbytte og papirer på plass.</span></div>
+      <div><b>Vi registrerer</b><span>Omregistrering gjøres her hos oss.</span></div>
+      <div><b>Kjør hjem</b><span>Samme dag, med alle papirer i orden.</span></div>
+    </div>
+  </div>
+  <div class="klokke rv d1" id="klokke">
+    <svg viewBox="0 0 400 400" fill="none"><circle cx="200" cy="200" r="180" stroke="rgba(255,255,255,.08)" stroke-width="2"/>
+      <g id="streker"></g>
+      <circle id="bue" cx="200" cy="200" r="160" stroke="#e63027" stroke-width="10" stroke-linecap="round" stroke-dasharray="1005" stroke-dashoffset="1005" transform="rotate(-90 200 200)"/></svg>
+    <div class="sk"><div><b>1</b><span>dag fra prøvetur<br>til egen bil</span></div></div>
+  </div>
+</div></section>
+
+<section class="seksjon" id="innbytte"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Innbytte</span><h2 class="rv">Hva er bilen<br><span class="s">din verdt?</span></h2></div><p class="rv d1">Skriv inn skiltnummeret og litt om bilen. Vi ser på den og gir deg et bud, uten forpliktelser.</p></div>
+  <div class="innbytte">
+    <div class="rv">
+      <span class="lbl" style="color:var(--mut);margin-top:0">Registreringsnummer</span>
+      <label class="skilt"><span class="eu"><svg viewBox="0 0 24 24" fill="#ffd400"><g id="st"><circle cx="12" cy="3" r="1.1"/></g><circle cx="12" cy="21" r="1.1"/><circle cx="3" cy="12" r="1.1"/><circle cx="21" cy="12" r="1.1"/><circle cx="5.6" cy="5.6" r="1.1"/><circle cx="18.4" cy="18.4" r="1.1"/><circle cx="18.4" cy="5.6" r="1.1"/><circle cx="5.6" cy="18.4" r="1.1"/></svg>N</span><input id="regnr" maxlength="8" value="EL 12345" spellcheck="false" aria-label="Registreringsnummer"></label>
+      <div class="ib-steg">
+        <div class="sl"><label>Kilometerstand <b><span id="km">85 000</span> km</b></label><input type="range" id="kmr" min="5000" max="300000" step="5000" value="85000"></div>
+        <div><span class="lbl" style="color:var(--mut);margin-top:0">Tilstand</span><div class="tilstand" id="tilst"><button>Som ny</button><button class="p">God</button><button>Brukbar</button><button>Trenger arbeid</button></div></div>
+        <div><span class="lbl" style="color:var(--mut);margin-top:0">Service fulgt?</span><div class="tilstand" id="serv"><button class="p">Ja, full historikk</button><button>Delvis</button><button>Vet ikke</button></div></div>
+      </div>
+    </div>
+    <div class="oppsum rv d1">
+      <h3>Din innbytte</h3>
+      <dl><div><dt>Bil</dt><dd id="o1">EL 12345</dd></div><div><dt>Kilometer</dt><dd id="o2">85 000 km</dd></div><div><dt>Tilstand</dt><dd id="o3">God</dd></div><div><dt>Service</dt><dd id="o4">Ja, full historikk</dd></div></dl>
+      <a class="btn btn-a mag" href="#kontakt" id="ibsend" style="width:100%;justify-content:center">Be om bud på bilen</a>
+      <p>Budet gis etter at vi har sett bilen. Dette er en demo, ingenting sendes.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="seksjon mork" style="padding-top:0;padding-bottom:0"><div class="tick" style="background:#fff;color:var(--ink)"><div style="animation-direction:reverse"><span>Prøvekjøring</span><span>Innbytte</span><span>Rask registrering</span><span>Gjerdrum</span><span>Prøvekjøring</span><span>Innbytte</span><span>Rask registrering</span><span>Gjerdrum</span></div></div></section>
+
+<section class="seksjon"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:24px;max-width:340px">Ring oss, så svarer vi med en gang.</p></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Kan jeg kjøre bilen hjem samme dag?<i></i></button><div class="svar"><div><p>Ja. Vi er godkjent av Statens vegvesen til å registrere bilene selv, så du slipper ventetid.</p></div></div></div>
+    <div class="sp"><button>Tar dere innbytte?<i></i></button><div class="svar"><div><p>Ja. Send inn skiltnummer og litt om bilen, så gir vi et bud etter at vi har sett den.</p></div></div></div>
+    <div class="sp"><button>Kan jeg prøvekjøre?<i></i></button><div class="svar"><div><p>Selvfølgelig. Ring på forhånd, så står bilen klar når du kommer.</p></div></div></div>
+    <div class="sp"><button>Hvor ligger dere?<i></i></button><div class="svar"><div><p>Askheim 1 på Gjerdrum, en kort kjøretur fra Jessheim, Lillestrøm og Oslo.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Kontakt</span><h2 class="rv">Kom innom<br><span class="s">på Gjerdrum.</span></h2>
+      <a class="tlf rv d1" href="tel:+4721420909">21 42 09 09</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@hsmotor.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@hsmotor.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Askheim 1, 2022 Gjerdrum</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 898 037 622</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Send oss en melding</h3><p>Om en bil, innbytte eller prøvekjøring.</p>
+      <span class="lbl">Det gjelder</span>
+      <div class="chips" id="chips"><button type="button" class="p">En bil på lager</button><button type="button">Innbytte</button><button type="button">Prøvekjøring</button><button type="button">Annet</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Melding</label></div>
+      <button type="submit" class="btn btn-a send">Send <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Askheim+1,+2022+Gjerdrum&z=12&output=embed"></iframe>
+    <div class="nal"><div><b>HS Motor AS</b><span>Askheim 1, Gjerdrum</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Askheim+1,+2022+Gjerdrum" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#e63027"/><text x="19" y="26" font-family="Big Shoulders Display,Arial Black" font-weight="900" font-size="19" fill="#fff" text-anchor="middle">HS</text></svg><span>HS Motor<small>Bruktbil · Gjerdrum</small></span></a><p style="max-width:34ch">Bruktbiler på Gjerdrum, med registrering samme dag.</p></div>
+    <div><h5>Biler</h5><a href="#biler">På lager</a><a href="#innbytte">Innbytte</a><a href="#samme-dag">Samme dag</a></div>
+    <div><h5>Snarveier</h5><a href="#biler">Filtrer biler</a><a href="#kontakt">Prøvekjøring</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4721420909">21 42 09 09</a><a href="mailto:post@hsmotor.no">E-post</a><p>Askheim 1<br>2022 Gjerdrum</p></div>
+  </div>
+  <div class="gigant" style="--gs:24vw;font-weight:900;letter-spacing:0">HS MOTOR</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> HS Motor AS · Org.nr. 898 037 622</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="tel:+4721420909">Ring 21 42 09 09</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Send melding</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const kl=$('#bue');
+const K=Kjerne({nokkel:'hs-sett',loader:1500,ramme:(y,vh)=>{
+  const r=$('#klokke').getBoundingClientRect();const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height*.9)));kl.style.strokeDashoffset=1005*(1-p*.92);
+}});
+/* lyskaster */
+const hero=$('.hero');let tx=70,ty=55,cx=70,cy=55;
+hero.addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect();tx=(e.clientX-r.left)/r.width*100;ty=(e.clientY-r.top)/r.height*100});
+(function l(t){if(K.grov){tx=55+Math.sin(t/1400)*20;ty=58+Math.cos(t/1900)*8}cx+=(tx-cx)*.08;cy+=(ty-cy)*.08;hero.style.setProperty('--mx',cx+'%');hero.style.setProperty('--my',cy+'%');requestAnimationFrame(l)})(0);
+/* streker i klokka */
+$('#streker').innerHTML=Array.from({length:60},(_,i)=>{const a=i/60*Math.PI*2,l=i%5?8:18,r1=178,r2=r1-l;return`<line x1="${200+Math.cos(a)*r1}" y1="${200+Math.sin(a)*r1}" x2="${200+Math.cos(a)*r2}" y2="${200+Math.sin(a)*r2}" stroke="rgba(255,255,255,${i%5?.15:.4})" stroke-width="${i%5?1:2}"/>`}).join('');
+/* biler (eksempler) */
+const BILER=[
+ {n:'Kompakt SUV',t:'suv',a:2019,km:78000,d:'Hybrid',g:'Automat',p:239000,img:'bil-1'},
+ {n:'Stasjonsvogn',t:'stv',a:2017,km:132000,d:'Diesel',g:'Automat',p:149000,img:'bil-3'},
+ {n:'Elbil, mellomklasse',t:'el',a:2021,km:41000,d:'Elektrisk',g:'Automat',p:279000,img:'bil-6'},
+ {n:'Småbil',t:'liten',a:2016,km:96000,d:'Bensin',g:'Manuell',p:89000,img:'bil-7'},
+ {n:'Familie-SUV',t:'suv',a:2020,km:64000,d:'Ladbar hybrid',g:'Automat',p:369000,img:'bil-8'},
+ {n:'Sportslig sedan',t:'stv',a:2018,km:88000,d:'Bensin',g:'Automat',p:199000,img:'bil-5'}];
+const pil='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const kr=n=>n.toLocaleString('nb-NO').replace(/,/g,' ');
+$('#bilgrid').innerHTML=BILER.map((b,i)=>`<a href="#kontakt" class="bil rv ${['','d1','d2'][i%3]}" data-t="${b.t}" data-p="${b.p}" data-cur="stor" data-curtekst="Se bil"><div class="bilde"><img src="../assets/foto/${b.img}.jpg" alt="" loading="lazy"><span class="eks">Eksempel</span></div><div class="info"><h3>${b.n}</h3><div class="spes"><span>${b.a}</span><span>${kr(b.km)} km</span><span>${b.d}</span><span>${b.g}</span></div><div class="bunn"><div class="pr"><small>Eksempelpris</small>kr ${kr(b.p)}</div><span class="se">${pil}</span></div></div></a>`).join('');
+$$('#bilgrid .rv').forEach(el=>new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){el.classList.add('vis');o.disconnect()}},{threshold:.1}).observe(el));
+let ftype='alle';
+function filtrer(){const m=+$('#maks').value;$('#maksv').textContent=kr(m);$$('.bil').forEach(b=>b.classList.toggle('skjult',!((ftype==='alle'||b.dataset.t===ftype)&&+b.dataset.p<=m)))}
+$$('#filter button').forEach(b=>b.onclick=()=>{$$('#filter button').forEach(x=>x.classList.remove('p'));b.classList.add('p');ftype=b.dataset.f;filtrer()});
+$('#maks').oninput=filtrer;
+$$('.bil').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();K.lenis?K.lenis.scrollTo($('#kontakt'),{offset:-20,duration:1.6}):$('#kontakt').scrollIntoView({behavior:'smooth'});$$('#chips button').forEach(c=>c.classList.toggle('p',c.textContent==='En bil på lager'));$('#f3').value='Jeg er interessert i: '+b.querySelector('h3').textContent+' ('+b.querySelector('.spes span').textContent+')'}));
+/* innbytte */
+function ib(){const r=$('#regnr').value.toUpperCase();$('#o1').textContent=r||'–';const km=+$('#kmr').value;$('#km').textContent=kr(km);$('#o2').textContent=kr(km)+' km';$('#o3').textContent=$('#tilst .p').textContent;$('#o4').textContent=$('#serv .p').textContent}
+$('#regnr').oninput=e=>{e.target.value=e.target.value.toUpperCase().replace(/[^A-ZÆØÅ0-9 ]/g,'');ib()};$('#kmr').oninput=ib;
+['#tilst','#serv'].forEach(g=>$$(g+' button').forEach(b=>b.onclick=()=>{$$(g+' button').forEach(x=>x.classList.remove('p'));b.classList.add('p');ib()}));
+$('#ibsend').addEventListener('click',()=>{$$('#chips button').forEach(c=>c.classList.toggle('p',c.textContent==='Innbytte'));$('#f3').value=`Innbytte: ${$('#o1').textContent}, ${$('#o2').textContent}, tilstand ${$('#o3').textContent.toLowerCase()}, service: ${$('#o4').textContent.toLowerCase()}.`});
+ib();
+})();
+</script>
+</body>
+</html>

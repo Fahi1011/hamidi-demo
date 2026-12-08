@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senter Mur AS – Murer i Alver og Nordhordland (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Senter Mur AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#1c1a17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b4532a'/%3E%3Cpath d='M6 12h20M6 20h20M13 6v6M19 12v8M13 20v6' stroke='%23f3eee6' stroke-width='2.2'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bone:#f3eee6; --bone2:#e9e1d3; --ink:#1c1a17; --ink2:#4a453e; --mute:#8a8276;
+  --tegl:#b4532a; --tegl2:#d9744a; --line:rgba(28,26,23,.12);
+  --serif:'Fraunces',Georgia,serif; --sans:'Inter Tight',system-ui,sans-serif;
+  --r:22px; --ease:cubic-bezier(.2,.7,.1,1); --ease2:cubic-bezier(.76,0,.24,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{background:var(--bone);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body.laster{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+em{font-style:italic;font-family:var(--serif);font-weight:300;color:var(--tegl)}
+::selection{background:var(--tegl);color:#fff}
+
+/* korn */
+body::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:300;opacity:.055;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ===== preloader ===== */
+#laster{position:fixed;inset:0;z-index:500;background:var(--ink);color:var(--bone);display:grid;place-items:center;transition:transform 1s var(--ease2) .1s}
+#laster.ut{transform:translateY(-100%)}
+#laster .stabel{display:grid;gap:5px;justify-items:center}
+#laster .rad{display:flex;gap:5px}
+#laster .s{width:46px;height:20px;background:var(--tegl);border-radius:2px;opacity:0;transform:translateY(-40px);animation:fall .5s var(--ease) forwards}
+#laster .s.h{width:20px}
+@keyframes fall{to{opacity:1;transform:none}}
+#laster .navn{font-family:var(--serif);font-size:20px;margin-top:26px;letter-spacing:.02em;opacity:0;animation:fade .6s ease .9s forwards;text-align:center}
+#laster .navn small{display:block;font:500 10px var(--sans);letter-spacing:.3em;color:var(--mute);margin-top:6px}
+#laster .pst{position:absolute;right:5vw;bottom:5vh;font-family:var(--serif);font-weight:300;font-size:min(18vw,180px);line-height:.8;color:#2c2925}
+@keyframes fade{to{opacity:1}}
+
+/* ===== cursor ===== */
+.cur,.cur2{position:fixed;left:0;top:0;pointer-events:none;z-index:400;border-radius:50%;transform:translate(-50%,-50%)}
+.cur{width:8px;height:8px;background:var(--tegl)}
+.cur2{width:40px;height:40px;border:1px solid rgba(180,83,42,.5);transition:width .35s var(--ease),height .35s var(--ease),background .35s,border-color .35s;display:grid;place-items:center;font:600 11px var(--sans);letter-spacing:.12em;color:#fff;text-transform:uppercase}
+.cur2 span{opacity:0;transition:opacity .2s}
+.cur2.stor{width:92px;height:92px;background:var(--tegl);border-color:var(--tegl)}
+.cur2.stor span{opacity:1}
+.cur2.lenke{width:60px;height:60px;border-color:var(--tegl)}
+@media (hover:none),(pointer:coarse){.cur,.cur2{display:none}}
+
+/* forslagsbanner */
+.forslag{background:var(--ink);color:#d9d2c5;font-size:13px;text-align:center;padding:9px 16px}
+.forslag b{color:#fff;font-weight:600}
+.forslag a{color:var(--tegl2);text-decoration:underline;text-underline-offset:3px}
+
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--tegl);width:100%;transform-origin:left;transform:scaleX(0);z-index:220}
+
+/* nav */
+nav{position:sticky;top:0;z-index:200;transition:transform .6s var(--ease),background .3s}
+nav.skjul{transform:translateY(-100%)}
+nav .in{display:flex;align-items:center;justify-content:space-between;height:78px}
+nav.fast.mork{background:rgba(28,26,23,.78);border-color:#2e2b27;color:var(--bone)}
+nav.mork .logo small{color:#8a8276}
+nav.mork .menu{background:rgba(255,255,255,.07);color:#cfc7b9}
+nav.mork .menu a:hover{background:var(--bone);color:var(--ink)}
+nav.mork .btn-ink{background:var(--tegl)}
+nav{transition:transform .6s var(--ease),background .4s,color .4s}
+nav.fast{background:rgba(243,238,230,.84);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:-.01em;line-height:1.1}
+.logo svg{width:36px;height:36px;flex:none}
+.logo small{display:block;font:500 10px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-top:4px}
+.menu{display:flex;gap:6px;font-size:15px;color:var(--ink2);background:rgba(28,26,23,.05);padding:5px;border-radius:100px}
+.menu a{padding:9px 18px;border-radius:100px;transition:all .3s}
+.menu a:hover,.menu a.aktiv{background:var(--ink);color:var(--bone)}
+.navh{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:100px;padding:15px 26px;font-weight:500;font-size:15px;transition:background .35s var(--ease),color .35s,border-color .35s;cursor:pointer;border:0;font-family:var(--sans);position:relative;will-change:transform}
+.btn svg{width:18px;height:18px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn-tegl{background:var(--tegl);color:#fff}
+.btn-tegl:hover{background:var(--ink)}
+.btn-ink{background:var(--ink);color:var(--bone)}
+.btn-ink:hover{background:var(--tegl)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink)}
+.burger{display:none;width:48px;height:48px;border-radius:50%;background:var(--ink);position:relative}
+.burger i{position:absolute;left:15px;right:15px;height:1.6px;background:var(--bone);transition:transform .4s var(--ease)}
+.burger i:first-child{top:20px}.burger i:last-child{top:27px}
+.mopen .burger i:first-child{transform:translateY(3.5px) rotate(45deg)}
+.mopen .burger i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+#mmeny{position:fixed;inset:0;z-index:190;background:var(--ink);color:var(--bone);padding:190px 7vw 40px;display:flex;flex-direction:column;justify-content:space-between;clip-path:circle(0 at calc(100% - 50px) 50px);transition:clip-path .8s var(--ease2)}
+.mopen #mmeny{clip-path:circle(150% at calc(100% - 50px) 50px)}
+#mmeny a.st{display:block;font-family:var(--serif);font-weight:300;font-size:46px;line-height:1.25;border-bottom:1px solid #2e2b27;padding:8px 0}
+#mmeny a.st span{font:500 12px var(--sans);color:var(--tegl2);margin-right:14px;vertical-align:middle}
+.mopen nav{background:transparent!important;border-color:transparent!important}
+.mopen nav .logo{color:var(--bone)}
+
+/* hero */
+.hero{padding:50px 0 80px;position:relative}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);font-weight:500}
+.kicker .puls{width:8px;height:8px;border-radius:50%;background:var(--tegl);box-shadow:0 0 0 0 rgba(180,83,42,.6);animation:puls 2.2s infinite}
+@keyframes puls{70%{box-shadow:0 0 0 12px rgba(180,83,42,0)}100%{box-shadow:0 0 0 0 rgba(180,83,42,0)}}
+h1{font-family:var(--serif);font-weight:300;font-size:clamp(54px,8.4vw,128px);line-height:.92;letter-spacing:-.04em;margin:26px 0 30px}
+.l{display:block;overflow:hidden;padding:.06em 0 .12em;margin:-.06em 0 -.12em}
+.l>span{display:inline-block;transform:translateY(110%) rotate(4deg);transform-origin:left bottom;transition:transform 1.2s var(--ease)}
+.klar .l>span{transform:none}
+.klar .l:nth-child(2)>span{transition-delay:.1s}
+.klar .l:nth-child(3)>span{transition-delay:.2s}
+.hero p.lead{font-size:20px;line-height:1.55;color:var(--ink2);max-width:500px}
+.hero .cta{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+.bilde{position:relative}
+.bue{position:relative;border-radius:999px 999px var(--r) var(--r);overflow:hidden;aspect-ratio:.76;box-shadow:0 50px 90px -35px rgba(60,30,10,.5);clip-path:inset(100% 0 0 0 round 999px 999px var(--r) var(--r));transition:clip-path 1.6s var(--ease2) .25s}
+.klar .bue{clip-path:inset(0 0 0 0 round 999px 999px var(--r) var(--r))}
+.bue img{width:100%;height:118%;object-fit:cover;transform:scale(1.25);transition:transform 2.2s var(--ease) .25s}
+.klar .bue img{transform:scale(1.04)}
+.stempel{position:absolute;left:-50px;bottom:70px;width:132px;height:132px;border-radius:50%;background:var(--bone);display:grid;place-items:center;box-shadow:0 20px 40px -15px rgba(0,0,0,.3);z-index:2}
+.stempel svg{position:absolute;inset:8px;animation:spin 24s linear infinite}
+.stempel b{font-family:var(--serif);font-size:30px;font-weight:400;line-height:1;text-align:center}
+.stempel b small{display:block;font:500 9px var(--sans);letter-spacing:.2em;color:var(--mute);margin-top:5px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flyt{position:absolute;right:-18px;top:16%;background:rgba(28,26,23,.86);backdrop-filter:blur(10px);color:var(--bone);border-radius:16px;padding:14px 18px;display:flex;gap:12px;align-items:center;font-size:14px;z-index:2;box-shadow:0 20px 40px -10px rgba(0,0,0,.4)}
+.flyt i{width:38px;height:38px;border-radius:50%;background:var(--tegl);display:grid;place-items:center}
+.flyt i svg{width:17px}
+.flyt b{display:block;font-family:var(--serif);font-weight:400;font-size:18px}
+.flyt small{color:#a89f90}
+.fakta{display:grid;grid-template-columns:repeat(4,1fr);margin-top:70px;border-top:1px solid var(--line)}
+.fakta div{padding:22px 20px 0 0}
+.fakta div+div{padding-left:22px;border-left:1px solid var(--line)}
+.fakta dt{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.fakta dd{font-family:var(--serif);font-size:24px;margin-top:4px}
+.scrollhint{position:absolute;left:50%;bottom:18px;width:1px;height:46px;background:var(--line);overflow:hidden}
+.scrollhint::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:var(--tegl);animation:drypp 2s var(--ease) infinite}
+@keyframes drypp{to{top:110%}}
+
+/* ticker */
+.ticker{background:var(--tegl);color:var(--bone);overflow:hidden;padding:22px 0;transform:rotate(-1.2deg);margin-left:-2vw;width:104vw;position:relative;z-index:2}
+.ticker .rull{display:flex;white-space:nowrap;width:max-content;will-change:transform}
+.ticker span{font-family:var(--serif);font-size:34px;font-weight:300;display:flex;align-items:center;gap:48px;padding-right:48px}
+.ticker span::after{content:"";width:14px;height:14px;background:var(--bone);transform:rotate(45deg);opacity:.7}
+.ticker.to{background:var(--ink);transform:rotate(1.4deg);margin-top:-30px;z-index:1}
+.ticker.to span{color:#a89f90;font-style:italic}
+
+/* felles */
+.seksjon{padding:150px 0}
+.etikett{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--tegl);font-weight:600;display:flex;gap:10px;align-items:baseline}
+.etikett b{font-family:var(--serif);font-weight:400;font-size:15px;color:var(--mute);letter-spacing:0}
+h2{font-family:var(--serif);font-weight:300;font-size:clamp(42px,5.6vw,80px);line-height:1;letter-spacing:-.035em}
+.hode{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:60px}
+.hode p{max-width:380px;color:var(--ink2)}
+
+/* intro */
+.intro{display:grid;grid-template-columns:.42fr 1fr;gap:60px}
+.stor{font-family:var(--serif);font-weight:300;font-size:clamp(30px,3.6vw,52px);line-height:1.15;letter-spacing:-.02em}
+.stor .ord{opacity:.14;transition:opacity .4s}
+.stor .ord.lys{opacity:1}
+.teller{margin-top:40px}
+.teller .tall{font-family:var(--serif);font-weight:300;font-size:clamp(90px,11vw,170px);line-height:.85;letter-spacing:-.05em;color:var(--tegl)}
+.teller p{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:12px}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:280px;gap:16px}
+.kort{position:relative;border-radius:var(--r);overflow:hidden;background:var(--ink);color:#fff;isolation:isolate;transform-style:preserve-3d;transition:transform .5s var(--ease)}
+.kort img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease)}
+.kort::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,15,10,0) 30%,rgba(20,15,10,.85) 100%)}
+.kort::after{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),rgba(255,220,190,.18),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none}
+.kort:hover::after{opacity:1}
+.kort:hover img{transform:scale(1.07)}
+.kort .txt{position:absolute;left:28px;right:28px;bottom:26px}
+.kort .nr{position:absolute;top:22px;left:28px;font:500 12px var(--sans);letter-spacing:.2em;opacity:.8}
+.kort h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1;letter-spacing:-.01em}
+.kort p{font-size:15px;color:#e8e1d6;display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease),opacity .6s,margin .6s;opacity:0}
+.kort p span{overflow:hidden}
+.kort:hover p{grid-template-rows:1fr;opacity:1;margin-top:8px}
+.kort .pil{position:absolute;top:20px;right:20px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;transition:all .45s var(--ease)}
+.kort:hover .pil{background:var(--tegl);border-color:var(--tegl);transform:rotate(-45deg)}
+.kort .pil svg{width:18px}
+.k1{grid-column:span 4;grid-row:span 2}.k2{grid-column:span 2;grid-row:span 2}
+.k3,.k4,.k5{grid-column:span 2}
+
+/* horisontal galleri */
+.hgal{position:relative;height:340vh;background:var(--ink);color:var(--bone)}
+.hgal .sticky{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.hgal .topp{display:flex;justify-content:space-between;align-items:end;margin-bottom:46px}
+.hgal h2 em{color:var(--tegl2)}
+.hgal .teller2{font-family:var(--serif);font-size:20px;color:#a89f90}
+.hgal .teller2 b{color:var(--bone);font-weight:400}
+.spor{display:flex;gap:28px;padding-left:4vw;will-change:transform}
+.ramme{flex:none;width:min(560px,78vw);position:relative}
+.ramme .fig{height:min(54vh,470px);border-radius:var(--r);overflow:hidden;position:relative}
+.ramme img{width:120%;height:100%;object-fit:cover;max-width:none;margin-left:-10%;will-change:transform}
+.ramme.hoy{width:min(400px,62vw)}
+.ramme .cap{display:flex;justify-content:space-between;margin-top:18px;gap:20px}
+.ramme .cap b{font-family:var(--serif);font-weight:400;font-size:24px}
+.ramme .cap span{color:#8a8276;font-size:14px;text-align:right}
+.ramme .tag{position:absolute;top:16px;left:16px;background:rgba(243,238,230,.92);color:var(--ink);font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;border-radius:100px;font-weight:600}
+.hgal .bar{height:2px;background:#2e2b27;margin-top:50px;position:relative}
+.hgal .bar i{position:absolute;inset:0;background:var(--tegl);transform-origin:left;transform:scaleX(0)}
+
+/* forband-utforsker */
+.forband{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.fvalg{display:grid;gap:10px;margin-top:40px}
+.fvalg button{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:20px 24px;border:1px solid var(--line);border-radius:16px;transition:all .4s var(--ease);font-family:var(--serif);font-size:22px}
+.fvalg button small{font:500 12px var(--sans);letter-spacing:.14em;color:var(--mute);text-transform:uppercase}
+.fvalg button:hover{border-color:var(--ink)}
+.fvalg button.p{background:var(--ink);color:var(--bone);border-color:var(--ink)}
+.fvalg button.p small{color:var(--tegl2)}
+.vegg{background:#2a2622;border-radius:calc(var(--r) * 1.4);padding:34px;position:relative;overflow:hidden;box-shadow:inset 0 0 80px rgba(0,0,0,.5)}
+.vegg svg{width:100%;height:auto;display:block}
+.vegg rect{transition:transform .6s var(--ease),opacity .6s}
+.vegg .beskr{color:#d9d2c5;margin-top:26px;display:flex;justify-content:space-between;gap:30px;align-items:end}
+.vegg .beskr p{max-width:46ch;font-size:15px;color:#a89f90}
+.vegg .beskr b{font-family:var(--serif);font-weight:400;font-size:26px;color:var(--bone);display:block;margin-bottom:6px}
+.vegg .merke{font:600 11px var(--sans);letter-spacing:.16em;color:var(--tegl2);text-transform:uppercase;white-space:nowrap}
+
+/* sitat */
+.sitat{position:relative;height:115vh;min-height:660px;overflow:hidden;color:var(--bone);display:grid;place-items:center;text-align:center;isolation:isolate}
+.sitat img{position:absolute;left:0;top:-15%;width:100%;height:130%;object-fit:cover;z-index:-2;will-change:transform}
+.sitat::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(15,12,8,.4),rgba(15,12,8,.82));z-index:-1}
+.sitat blockquote{font-family:var(--serif);font-weight:300;font-size:clamp(36px,5.2vw,78px);line-height:1.06;letter-spacing:-.03em;max-width:15ch;margin:0 auto}
+.sitat blockquote em{color:#f0a57d}
+
+/* prosess */
+.steg{display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.steg::before{content:"";position:absolute;top:27px;left:0;right:0;height:1px;background:var(--line)}
+.steg .linje{position:absolute;top:27px;left:0;height:1px;background:var(--tegl);width:100%;transform-origin:left;transform:scaleX(0)}
+.steg>div{padding-right:30px;position:relative}
+.steg .dot{width:55px;height:55px;border-radius:50%;background:var(--bone);border:1px solid var(--ink);display:grid;place-items:center;font-family:var(--serif);font-size:20px;position:relative;z-index:1;transition:all .5s var(--ease)}
+.steg>div.på .dot{background:var(--tegl);color:#fff;border-color:var(--tegl)}
+.steg h4{font-family:var(--serif);font-weight:400;font-size:26px;margin:26px 0 10px}
+.steg p{color:var(--ink2);font-size:16px}
+
+/* område */
+.omrade{position:relative;border-radius:calc(var(--r) * 1.5);overflow:hidden;color:#fff;padding:90px 70px;min-height:600px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.omrade img{position:absolute;inset:0;width:100%;height:120%;object-fit:cover;z-index:-2;will-change:transform}
+.omrade::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,24,18,.88) 0%,rgba(20,24,18,.35) 65%,rgba(20,24,18,.1))}
+.omrade h2{max-width:12ch}
+.omrade p{max-width:460px;margin:20px 0 34px;color:#e5e7df}
+.steder{display:flex;flex-wrap:wrap;gap:10px;max-width:640px}
+.steder span{border:1px solid rgba(255,255,255,.35);border-radius:100px;padding:9px 18px;font-size:14px;backdrop-filter:blur(6px);background:rgba(255,255,255,.06);transition:all .3s}
+.steder span:hover{background:var(--bone);color:var(--ink)}
+.steder span.her{background:var(--tegl);border-color:var(--tegl)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
+.sp{border-top:1px solid var(--line)}
+.sp:last-child{border-bottom:1px solid var(--line)}
+.sp button{width:100%;display:flex;justify-content:space-between;gap:20px;font-family:var(--serif);font-size:24px;text-align:left;padding:26px 0}
+.sp button i{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);position:relative;transition:all .4s var(--ease)}
+.sp button i::before,.sp button i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--ink);transform:translate(-50%,-50%);transition:transform .4s var(--ease),background .3s}
+.sp button i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.sp.åpen button i{background:var(--tegl);border-color:var(--tegl)}
+.sp.åpen button i::before,.sp.åpen button i::after{background:#fff}
+.sp.åpen button i::after{transform:translate(-50%,-50%) rotate(0)}
+.sp .svar{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.sp.åpen .svar{grid-template-rows:1fr}
+.sp .svar>div{overflow:hidden}
+.sp .svar p{color:var(--ink2);max-width:60ch;padding-bottom:26px}
+
+/* kontakt + planlegger */
+.kontakt{background:var(--ink);color:var(--bone);border-radius:calc(var(--r) * 1.6) calc(var(--r) * 1.6) 0 0;padding:130px 0 0;position:relative;overflow:hidden}
+.kontakt .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}
+.kontakt h2 em{color:var(--tegl2)}
+.tlf{display:inline-block;font-family:var(--serif);font-weight:300;font-size:clamp(46px,6vw,90px);letter-spacing:-.035em;line-height:1;margin:40px 0 10px;transition:color .3s}
+.tlf:hover{color:var(--tegl2)}
+.kinfo{display:grid;gap:18px;margin-top:40px;color:#bdb5a7}
+.kinfo a,.kinfo div{display:flex;gap:14px;align-items:center}
+.kinfo svg{width:20px;color:var(--tegl2);flex:none}
+.kinfo a:hover{color:#fff}
+.plan{background:#25221f;border:1px solid #33302b;border-radius:calc(var(--r) * 1.2);padding:40px;position:relative;min-height:560px;display:flex;flex-direction:column}
+.plan .ptopp{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.plan .ptopp b{font-family:var(--serif);font-weight:400;font-size:26px}
+.plan .ptopp span{font-size:13px;color:#8a8276;letter-spacing:.1em}
+.pbar{height:3px;background:#33302b;border-radius:3px;margin:16px 0 34px;overflow:hidden}
+.pbar i{display:block;height:100%;width:25%;background:var(--tegl);transition:width .7s var(--ease)}
+.trinn{display:none;flex:1;flex-direction:column}
+.trinn.vis{display:flex;animation:inn .6s var(--ease)}
+@keyframes inn{from{opacity:0;transform:translateX(30px)}}
+.trinn h4{font-family:var(--serif);font-weight:300;font-size:32px;line-height:1.15;margin-bottom:22px}
+.ruter{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rute{border:1px solid #3a3631;border-radius:14px;padding:18px;text-align:left;transition:all .3s var(--ease);display:flex;flex-direction:column;gap:8px}
+.rute svg{width:26px;color:var(--tegl2)}
+.rute b{font-weight:500;font-size:16px}
+.rute small{color:#8a8276;font-size:13px;line-height:1.4}
+.rute:hover{border-color:#6a645b;transform:translateY(-2px)}
+.rute.valgt{border-color:var(--tegl);background:rgba(180,83,42,.14)}
+.ruter.en{grid-template-columns:1fr}
+.felt{position:relative;margin-bottom:8px}
+.felt input,.felt textarea{width:100%;background:transparent;border:0;border-bottom:1px solid #4a453e;color:var(--bone);font:16px var(--sans);padding:24px 0 10px;outline:none;transition:border-color .3s}
+.felt textarea{resize:none;height:80px}
+.felt label{position:absolute;left:0;top:22px;color:#8a8276;font-size:15px;transition:all .3s var(--ease);pointer-events:none}
+.felt input:focus,.felt textarea:focus{border-color:var(--tegl2)}
+.felt input:focus+label,.felt input:not(:placeholder-shown)+label,.felt textarea:focus+label,.felt textarea:not(:placeholder-shown)+label{top:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--tegl2)}
+.pnav{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:28px}
+.pnav .tilbake{color:#8a8276;font-size:15px;display:flex;gap:8px;align-items:center}
+.pnav .tilbake:hover{color:var(--bone)}
+.pnav .tilbake[hidden]{visibility:hidden;display:flex}
+.oppsum{background:#1c1a17;border-radius:14px;padding:18px 20px;font-size:14px;color:#bdb5a7;margin-bottom:18px;display:grid;gap:6px}
+.oppsum b{color:var(--bone);font-weight:500}
+.ferdig{flex:1;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:16px}
+.ferdig.vis{display:flex;animation:inn .6s var(--ease)}
+.ferdig .hake{width:84px;height:84px;border-radius:50%;background:var(--tegl);display:grid;place-items:center}
+.ferdig .hake svg{width:38px;stroke-dasharray:40;stroke-dashoffset:40;animation:tegn .8s var(--ease) .3s forwards}
+@keyframes tegn{to{stroke-dashoffset:0}}
+.ferdig h4{font-family:var(--serif);font-weight:300;font-size:34px}
+.ferdig p{color:#8a8276;max-width:34ch}
+.kart{margin-top:110px;height:420px;position:relative;border-radius:var(--r);overflow:hidden}
+.kart iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.9) sepia(.25)}
+.kart .nal{position:absolute;left:28px;bottom:28px;background:var(--bone);color:var(--ink);border-radius:16px;padding:18px 22px;box-shadow:0 20px 40px rgba(0,0,0,.35);display:flex;gap:16px;align-items:center}
+.kart .nal b{font-family:var(--serif);font-weight:600;font-size:18px;display:block}
+.kart .nal span{font-size:14px;color:var(--ink2)}
+.kart .nal a{width:44px;height:44px;border-radius:50%;background:var(--tegl);color:#fff;display:grid;place-items:center;flex:none}
+.kart .nal a svg{width:18px}
+
+footer{background:var(--ink);color:#8a8276;padding:0 0 40px;overflow:hidden}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding:90px 0 20px;border-top:1px solid #2e2b27;margin-top:110px}
+.fgrid h5{font:600 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--bone);margin-bottom:16px}
+.fgrid a,.fgrid p{display:block;color:#8a8276;font-size:15px;margin-bottom:8px;transition:color .3s}
+.fgrid a:hover{color:var(--tegl2)}
+.fgrid a.logo{display:flex;color:var(--bone);margin-bottom:18px}
+.gigant{font-family:var(--serif);font-weight:300;font-size:21.5vw;line-height:.8;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px #4a453e;white-space:nowrap;margin:40px 0 30px;text-align:center;transition:color 1s}
+.gigant:hover{color:#2a2622}
+footer .rad{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px;border-top:1px solid #2e2b27;padding-top:26px}
+footer .rad a{color:#bdb5a7}
+.opp{width:52px;height:52px;border-radius:50%;border:1px solid #3a3631;display:grid;place-items:center;transition:all .3s}
+.opp:hover{background:var(--tegl);border-color:var(--tegl);color:#fff}
+.opp svg{width:18px}
+
+.ringbar{display:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(46px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.rv.vis{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+.maske{clip-path:inset(12% 12% 12% 12% round var(--r));transition:clip-path 1.4s var(--ease2)}
+.maske.vis{clip-path:inset(0 0 0 0 round calc(var(--r) * 1.5))}
+
+@media (max-width:980px){
+  body{font-size:16px}
+  .menu,.navh .btn{display:none}
+  .burger{display:block}
+  .hero{padding:24px 0 60px}
+  .hero .grid,.intro,.faq,.kontakt .grid,.forband{grid-template-columns:1fr;gap:44px}
+  .bue{aspect-ratio:.92}
+  .stempel{left:-6px;bottom:-34px;width:112px;height:112px}
+  .flyt{right:8px;top:auto;bottom:24px}
+  .fakta{grid-template-columns:1fr 1fr;margin-top:56px}
+  .fakta div:nth-child(3){padding-left:0;border-left:0}
+  .fakta dd{font-size:20px}
+  .scrollhint{display:none}
+  .ticker span{font-size:24px;gap:30px;padding-right:30px}
+  .seksjon{padding:96px 0}
+  .hode{flex-direction:column;align-items:start;gap:16px;margin-bottom:40px}
+  .bento{grid-template-columns:1fr;grid-auto-rows:300px}
+  .k1,.k2,.k3,.k4,.k5{grid-column:auto;grid-row:auto}
+  .k1{height:380px}
+  .kort p{grid-template-rows:1fr;opacity:1;margin-top:6px}
+  .hgal{height:auto}
+  .hgal .sticky{position:static;height:auto;padding:96px 0}
+  .spor{overflow-x:auto;scroll-snap-type:x mandatory;padding:0 4vw 10px;transform:none!important;scrollbar-width:none}
+  .ramme{scroll-snap-align:center}
+  .hgal .bar{display:none}
+  .hgal .topp{flex-direction:column;align-items:start;gap:14px}
+  .steg{grid-template-columns:1fr;gap:34px;padding-left:20px}
+  .steg::before,.steg .linje{top:0;bottom:0;left:27px;width:1px;height:auto;right:auto}
+  .steg .linje{transform-origin:top;transform:scaleY(0)}
+  .steg>div{display:grid;grid-template-columns:55px 1fr;gap:0 20px;margin-left:-20px;padding:0}
+  .steg h4{margin:10px 0 6px}
+  .steg .dot{grid-row:span 2}
+  .omrade{padding:50px 26px;min-height:640px}
+  .omrade::before{background:linear-gradient(0deg,rgba(20,24,18,.92) 25%,rgba(20,24,18,.25))}
+  .vegg{padding:20px}
+  .vegg .beskr{flex-direction:column;align-items:start;gap:10px}
+  .plan{padding:28px 22px;min-height:600px}
+  .ruter{grid-template-columns:1fr 1fr}.ruter.en{grid-template-columns:1fr}.rute{padding:14px}.rute small{font-size:12px}
+  .plan .ptopp{flex-direction:column;align-items:start;gap:4px}
+  .kicker{font-size:11px;letter-spacing:.14em}
+  .kart .nal{left:14px;right:14px;bottom:14px}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .fgrid>div:first-child{grid-column:span 2}
+  .ringbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:150;gap:8px;transition:transform .5s var(--ease)}
+  .ringbar.skjult{transform:translateY(140%)}
+  .ringbar a{flex:1;justify-content:center;box-shadow:0 14px 30px -8px rgba(0,0,0,.45)}
+  footer{padding-bottom:100px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.l>span{transform:none}.bue,.maske{clip-path:none}}
+</style>
+</head>
+<body class="laster">
+
+<div id="laster" aria-hidden="true">
+  <div>
+    <div class="stabel">
+      <div class="rad"><span class="s" style="animation-delay:.45s"></span><span class="s" style="animation-delay:.5s"></span></div>
+      <div class="rad"><span class="s h" style="animation-delay:.25s"></span><span class="s" style="animation-delay:.3s"></span><span class="s h" style="animation-delay:.35s"></span></div>
+      <div class="rad"><span class="s" style="animation-delay:.05s"></span><span class="s" style="animation-delay:.1s"></span></div>
+    </div>
+    <div class="navn">Senter Mur<small>OSTEREIDET · ALVER</small></div>
+  </div>
+  <div class="pst" id="pst">0</div>
+</div>
+
+<div class="cur" id="cur"></div><div class="cur2" id="cur2"><span>Se</span></div>
+<div id="prog"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Senter Mur AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo">
+    <svg viewBox="0 0 34 34" fill="none"><rect x="1" y="1" width="32" height="32" rx="8" fill="#b4532a"/><path d="M6 12.5h22M6 21.5h22M14 6v6.5M20 12.5v9M14 21.5V28" stroke="#f3eee6" stroke-width="2"/></svg>
+    <span>Senter Mur<small>Murmester · Alver</small></span>
+  </a>
+  <div class="menu"><a href="#tjenester">Tjenester</a><a href="#arbeid">Arbeid</a><a href="#prosess">Prosess</a><a href="#omrade">Område</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh">
+    <a class="btn btn-ink mag" href="tel:+4790153533"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>901 53 533</a>
+    <button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button>
+  </div>
+</div></nav>
+
+<div id="mmeny">
+  <div>
+    <a class="st" href="#tjenester"><span>01</span>Tjenester</a>
+    <a class="st" href="#arbeid"><span>02</span>Arbeid</a>
+    <a class="st" href="#prosess"><span>03</span>Prosess</a>
+    <a class="st" href="#omrade"><span>04</span>Område</a>
+    <a class="st" href="#kontakt"><span>05</span>Kontakt</a>
+  </div>
+  <div style="color:#8a8276;font-size:15px;line-height:1.8">901 53 533<br>post@sentermur.no<br>Bjørsvikvegen 121, Ostereidet</div>
+</div>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="grid">
+    <div>
+      <span class="kicker"><span class="puls"></span>Murmester i Nordhordland siden 2014</span>
+      <h1><span class="l"><span>Mur som</span></span><span class="l"><span>står i</span></span><span class="l"><span><em>generasjoner.</em></span></span></h1>
+      <p class="lead rv">Tegl, flis, piper og naturstein, utført med håndverkerstolthet fra Ostereidet. Vi gjør jobben ordentlig første gang, så du slipper å tenke på den igjen.</p>
+      <div class="cta rv d1">
+        <a class="btn btn-tegl mag" href="#kontakt">Planlegg prosjektet ditt <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost mag" href="#arbeid">Se arbeid</a>
+      </div>
+    </div>
+    <div class="bilde">
+      <div class="bue" data-cur="lenke"><img id="heroimg" src="../assets/foto/mur-hand1.jpg" alt="Murer legger teglstein" fetchpriority="high"></div>
+      <div class="stempel">
+        <svg viewBox="0 0 100 100"><defs><path id="c" d="M50 50m-40 0a40 40 0 1 1 80 0a40 40 0 1 1-80 0"/></defs><text font-size="9.5" letter-spacing="3.2" fill="#8a8276" font-family="Inter Tight"><textPath href="#c">SENTER MUR · SIDEN 2014 · </textPath></text></svg>
+        <b>2014<small>ETABLERT</small></b>
+      </div>
+      <a class="flyt" href="tel:+4790153533"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></i><span><small>Ring direkte</small><b>901 53 533</b></span></a>
+    </div>
+  </div>
+  <dl class="fakta rv">
+    <div><dt>Etablert</dt><dd>2014</dd></div>
+    <div><dt>Base</dt><dd>Ostereidet</dd></div>
+    <div><dt>Kommune</dt><dd>Alver</dd></div>
+    <div><dt>Org.nr.</dt><dd>913 717 910</dd></div>
+  </dl>
+</div><span class="scrollhint"></span></header>
+
+<div class="ticker" id="t1"><div class="rull">
+  <span>Murarbeid</span><span>Flis og våtrom</span><span>Pipe og ildsted</span><span>Naturstein</span><span>Grunnmur</span><span>Puss og rehabilitering</span>
+  <span>Murarbeid</span><span>Flis og våtrom</span><span>Pipe og ildsted</span><span>Naturstein</span><span>Grunnmur</span><span>Puss og rehabilitering</span>
+</div></div>
+<div class="ticker to" id="t2"><div class="rull">
+  <span>Knarvik</span><span>Lindås</span><span>Manger</span><span>Frekhaug</span><span>Isdalstø</span><span>Masfjorden</span><span>Austrheim</span><span>Seim</span>
+  <span>Knarvik</span><span>Lindås</span><span>Manger</span><span>Frekhaug</span><span>Isdalstø</span><span>Masfjorden</span><span>Austrheim</span><span>Seim</span>
+</div></div>
+
+<section class="seksjon"><div class="wrap intro">
+  <div>
+    <div class="etikett rv"><b>01</b>Om oss</div>
+    <div class="teller rv d1"><div class="tall"><span id="ar">0</span></div><p>År med murarbeid<br>i Nordhordland</p></div>
+  </div>
+  <p class="stor" id="les">Et godt murarbeid ser du ikke den første dagen. Du ser det etter tjue vintre med vestlandsvær, når fugene fortsatt er tette og pipen fortsatt trekker. Det er den standarden vi jobber etter, på hver eneste jobb, stor eller liten.</p>
+</div></section>
+
+<section class="seksjon" id="tjenester" style="padding-top:0"><div class="wrap">
+  <div class="hode">
+    <div><div class="etikett rv" style="margin-bottom:20px"><b>02</b>Tjenester</div><h2 class="rv">Alt i mur,<br><em>fra grunnen og opp.</em></h2></div>
+    <p class="rv d1">Fra et nytt bad til en hel grunnmur. Vi tar små og store jobber for privatpersoner, borettslag og entreprenører.</p>
+  </div>
+  <div class="bento">
+    <a href="#kontakt" class="kort k1 rv" data-cur="stor" data-t="murarbeid"><img src="../assets/foto/mur-murskje.jpg" alt="" loading="lazy"><span class="nr">01</span><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="txt"><h3>Murarbeid og tegl</h3><p><span>Fasader, vegger, påbygg og reparasjoner i tegl, blokk og leca, utført etter gjeldende krav.</span></p></div></a>
+    <a href="#kontakt" class="kort k2 rv d1" data-cur="stor" data-t="bad"><img src="../assets/foto/bad-2.jpg" alt="" loading="lazy"><span class="nr">02</span><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="txt"><h3>Flis og våtrom</h3><p><span>Membran, fall og flis lagt med presisjon, så badet holder seg tett i mange år.</span></p></div></a>
+    <a href="#kontakt" class="kort k3 rv" data-cur="stor" data-t="pipe"><img src="../assets/foto/pipe.jpg" alt="" loading="lazy"><span class="nr">03</span><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="txt"><h3>Pipe og ildsted</h3><p><span>Nye piper, pipehatter og rehabilitering, pluss montering av peis og ovn.</span></p></div></a>
+    <a href="#kontakt" class="kort k4 rv d1" data-cur="stor" data-t="stein"><img src="../assets/foto/stein-trapp.jpg" alt="" loading="lazy"><span class="nr">04</span><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="txt"><h3>Naturstein</h3><p><span>Trapper, murer og uteområder i stein som tåler klimaet her vest.</span></p></div></a>
+    <a href="#kontakt" class="kort k5 rv d2" data-cur="stor" data-t="grunnmur"><img src="../assets/foto/mur-blokk.jpg" alt="" loading="lazy"><span class="nr">05</span><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="txt"><h3>Grunnmur og puss</h3><p><span>Grunnmurer, pussing og fuktsikring, både i nybygg og gamle hus.</span></p></div></a>
+  </div>
+</div></section>
+
+<section class="hgal" id="arbeid"><div class="sticky">
+  <div class="wrap topp">
+    <div><div class="etikett" style="margin-bottom:20px;color:var(--tegl2)"><b>03</b>Utvalgt arbeid</div><h2>Håndverk du<br><em>kan ta på.</em></h2></div>
+    <div class="teller2"><b id="gnr">01</b> / 06</div>
+  </div>
+  <div class="spor" id="spor">
+    <div class="ramme"><div class="fig" data-cur="stor"><span class="tag">Tegl</span><img src="../assets/foto/mur-hand2.jpg" alt="" loading="lazy"></div><div class="cap"><b>Teglvegg, enebolig</b><span>Knarvik<br>Eksempelbilde</span></div></div>
+    <div class="ramme hoy"><div class="fig" data-cur="stor"><span class="tag">Våtrom</span><img src="../assets/foto/bad-3.jpg" alt="" loading="lazy"><!-- --></div><div class="cap"><b>Bad med storformat flis</b><span>Frekhaug<br>Eksempelbilde</span></div></div>
+    <div class="ramme"><div class="fig" data-cur="stor"><span class="tag">Naturstein</span><img src="../assets/foto/stein-mur.jpg" alt="" loading="lazy"></div><div class="cap"><b>Steintrapp i hage</b><span>Lindås<br>Eksempelbilde</span></div></div>
+    <div class="ramme hoy"><div class="fig" data-cur="stor"><span class="tag">Fasade</span><img src="../assets/foto/teglvegg.jpg" alt="" loading="lazy"></div><div class="cap"><b>Fasade i rød tegl</b><span>Manger<br>Eksempelbilde</span></div></div>
+    <div class="ramme"><div class="fig" data-cur="stor"><span class="tag">Våtrom</span><img src="../assets/foto/bad-1.jpg" alt="" loading="lazy"></div><div class="cap"><b>Dusjnisje og benk</b><span>Isdalstø<br>Eksempelbilde</span></div></div>
+    <div class="ramme hoy"><div class="fig" data-cur="stor"><span class="tag">Grunnmur</span><img src="../assets/foto/fjord-hus.jpg" alt="" loading="lazy"></div><div class="cap"><b>Grunnmur, fritidsbolig</b><span>Masfjorden<br>Eksempelbilde</span></div></div>
+    <div style="flex:none;width:4vw"></div>
+  </div>
+  <div class="wrap"><div class="bar"><i id="gbar"></i></div></div>
+</div></section>
+
+<section class="seksjon"><div class="wrap forband">
+  <div>
+    <div class="etikett rv" style="margin-bottom:20px"><b>04</b>Fagkunnskap</div>
+    <h2 class="rv">Ikke all mur<br><em>er like.</em></h2>
+    <p class="rv d1" style="color:var(--ink2);margin-top:22px;max-width:420px">Måten steinene legges på, forbandet, avgjør både styrke og uttrykk. Trykk på et forband og se hvordan veggen bygges.</p>
+    <div class="fvalg rv d2" id="fvalg">
+      <button class="p" data-f="lope">Løpeforband <small>Mest brukt</small></button>
+      <button data-f="blokk">Blokkforband <small>Kraftig</small></button>
+      <button data-f="kryss">Kryssforband <small>Klassisk</small></button>
+      <button data-f="flamsk">Flamsk forband <small>Dekorativt</small></button>
+    </div>
+  </div>
+  <div class="vegg rv d1">
+    <svg id="veggsvg" viewBox="0 0 640 420" aria-label="Illustrasjon av murforband"></svg>
+    <div class="beskr"><div><b id="fnavn">Løpeforband</b><p id="ftekst"></p></div><span class="merke">Interaktiv</span></div>
+  </div>
+</div></section>
+
+<section class="sitat">
+  <img id="sitatimg" src="../assets/foto/stein-trapp2.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <blockquote><span class="l"><span>«Vi bygger ikke</span></span><span class="l"><span>for neste sesong.</span></span><span class="l"><span>Vi bygger for</span></span><span class="l"><span><em>neste generasjon.»</em></span></span></blockquote>
+  </div>
+</section>
+
+<section class="seksjon" id="prosess"><div class="wrap">
+  <div class="hode">
+    <div><div class="etikett rv" style="margin-bottom:20px"><b>05</b>Slik jobber vi</div><h2 class="rv">Ryddig fra første<br><em>telefon til siste fuge.</em></h2></div>
+    <p class="rv d1">Ingen overraskelser underveis. Du vet hva som skjer, når det skjer og hva det koster.</p>
+  </div>
+  <div class="steg" id="steg"><span class="linje" id="slinje"></span>
+    <div><span class="dot">1</span><h4>Du tar kontakt</h4><p>Ring eller bruk planleggeren under, gjerne med et bilde av jobben.</p></div>
+    <div><span class="dot">2</span><h4>Befaring</h4><p>Vi kommer ut, ser på forholdene og gir deg ærlige råd om løsning.</p></div>
+    <div><span class="dot">3</span><h4>Skriftlig tilbud</h4><p>Du får et tydelig tilbud med pris og tidsplan før noe settes i gang.</p></div>
+    <div><span class="dot">4</span><h4>Utførelse</h4><p>Vi gjør jobben, rydder etter oss og går gjennom resultatet med deg.</p></div>
+  </div>
+</div></section>
+
+<section id="omrade" style="padding-bottom:150px"><div class="wrap">
+  <div class="omrade maske" id="omr">
+    <img id="omrimg" src="../assets/foto/fjord-1.jpg" alt="" loading="lazy">
+    <div class="etikett" style="color:#f0a57d;margin-bottom:18px"><b style="color:#cfd3c6">06</b>Område</div>
+    <h2>Hjemme i <em style="color:#f0a57d">Nordhordland.</em></h2>
+    <p>Vi har base på Ostereidet og tar oppdrag i hele Alver og nabokommunene. Usikker på om vi dekker ditt område? Bare spør.</p>
+    <div class="steder"><span class="her">Ostereidet</span><span>Knarvik</span><span>Isdalstø</span><span>Lindås</span><span>Manger</span><span>Frekhaug</span><span>Seim</span><span>Masfjorden</span><span>Austrheim</span><span>Bergen nord</span></div>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div>
+    <div class="etikett rv" style="margin-bottom:20px"><b>07</b>Spørsmål</div>
+    <h2 class="rv">Lurer du<br><em>på noe?</em></h2>
+    <p class="rv d1" style="color:var(--ink2);margin-top:24px;max-width:340px">Finner du ikke svaret her, er det bare å ringe. Vi svarer gjerne.</p>
+  </div>
+  <div class="rv d1" id="faq">
+    <div class="sp åpen"><button>Tar dere på dere små jobber også?<i></i></button><div class="svar"><div><p>Ja. Alt fra å fikse en sprukken pipe eller legge flis i en gang, til hele bad og grunnmurer.</p></div></div></div>
+    <div class="sp"><button>Hvordan får jeg en pris?<i></i></button><div class="svar"><div><p>Ta kontakt, så avtaler vi befaring. Du får alltid et skriftlig tilbud før arbeidet starter.</p></div></div></div>
+    <div class="sp"><button>Jobber dere med våtrom?<i></i></button><div class="svar"><div><p>Ja, vi legger membran og flis på bad og vaskerom, og jobber etter bransjens krav til våtrom.</p></div></div></div>
+    <div class="sp"><button>Kan dere hjelpe med gamle murhus?<i></i></button><div class="svar"><div><p>Gjerne. Eldre mur krever riktig mørtel og riktige metoder, og vi tar hensyn til husets alder.</p></div></div></div>
+    <div class="sp"><button>Hvor langt reiser dere?<i></i></button><div class="svar"><div><p>Vi dekker hele Nordhordland og nordlige deler av Bergen. Er du lenger unna, spør likevel.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div>
+      <div class="etikett rv" style="margin-bottom:20px;color:var(--tegl2)"><b>08</b>Kontakt</div>
+      <h2 class="rv">Klar for å<br><em>sette i gang?</em></h2>
+      <a class="tlf rv d1" href="tel:+4790153533">901 53 533</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@sentermur.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@sentermur.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Bjørsvikvegen 121, 5993 Ostereidet</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 913 717 910</div>
+      </div>
+    </div>
+
+    <div class="plan rv d1" id="plan">
+      <div class="ptopp"><b>Prosjektplanlegger</b><span id="pteller">STEG 1 AV 4</span></div>
+      <div class="pbar"><i id="pbar"></i></div>
+
+      <div class="trinn vis" data-s="1">
+        <h4>Hva skal gjøres?</h4>
+        <div class="ruter" data-k="Jobb">
+          <button type="button" class="rute" data-v="Murarbeid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h18M3 16h18M9 3v5M15 8v8M9 16v5M3 3h18v18H3z"/></svg><b>Murarbeid</b><small>Vegger, fasade, påbygg</small></button>
+          <button type="button" class="rute" data-v="Flis og våtrom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM6 12V5a2 2 0 0 1 4 0"/></svg><b>Flis og våtrom</b><small>Bad, vaskerom, gulv</small></button>
+          <button type="button" class="rute" data-v="Pipe og ildsted"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 21V9h8v12M6 9h12M10 9V5h4v4M12 2v1"/></svg><b>Pipe og ildsted</b><small>Ny pipe, rehab, peis</small></button>
+          <button type="button" class="rute" data-v="Naturstein"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 20h18M5 20l2-6h5l1 6M12 14l2-5h5l2 11"/></svg><b>Naturstein</b><small>Trapper, murer, uteområde</small></button>
+          <button type="button" class="rute" data-v="Grunnmur og puss"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg><b>Grunnmur og puss</b><small>Nybygg og rehabilitering</small></button>
+          <button type="button" class="rute" data-v="Noe annet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><b>Noe annet</b><small>Fortell oss mer</small></button>
+        </div>
+      </div>
+
+      <div class="trinn" data-s="2">
+        <h4>Hvor stort er prosjektet?</h4>
+        <div class="ruter en" data-k="Omfang">
+          <button type="button" class="rute" data-v="Lite"><b>Lite</b><small>En reparasjon eller mindre jobb, typisk noen dager.</small></button>
+          <button type="button" class="rute" data-v="Middels"><b>Middels</b><small>For eksempel et bad, en pipe eller en trapp.</small></button>
+          <button type="button" class="rute" data-v="Stort"><b>Stort</b><small>Grunnmur, fasade eller nybygg.</small></button>
+          <button type="button" class="rute" data-v="Usikker"><b>Usikker</b><small>Vi hjelper deg å finne ut av det på befaring.</small></button>
+        </div>
+      </div>
+
+      <div class="trinn" data-s="3">
+        <h4>Når ønsker du å starte?</h4>
+        <div class="ruter en" data-k="Oppstart">
+          <button type="button" class="rute" data-v="Så snart som mulig"><b>Så snart som mulig</b><small>Det haster litt.</small></button>
+          <button type="button" class="rute" data-v="Innen 1–3 måneder"><b>Innen 1–3 måneder</b><small>Vi planlegger fremover.</small></button>
+          <button type="button" class="rute" data-v="Senere i år"><b>Senere i år</b><small>Bare sjekker muligheter.</small></button>
+        </div>
+      </div>
+
+      <div class="trinn" data-s="4">
+        <h4>Hvem skal vi kontakte?</h4>
+        <div class="oppsum" id="oppsum"></div>
+        <div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div>
+        <div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div>
+        <div class="felt"><input id="f3" placeholder=" " autocomplete="off"><label for="f3">Sted (f.eks. Knarvik)</label></div>
+      </div>
+
+      <div class="ferdig" id="ferdig">
+        <div class="hake"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h4>Takk, det var alt!</h4>
+        <p>Dette er en demo, så ingenting ble sendt. På den ekte siden går forespørselen rett til post@sentermur.no.</p>
+        <button type="button" class="btn btn-ghost" style="color:var(--bone);border-color:#3a3631;margin-top:10px" id="pnytt">Start på nytt</button>
+      </div>
+
+      <div class="pnav" id="pnav">
+        <button type="button" class="tilbake" id="ptilb" hidden>← Tilbake</button>
+        <button type="button" class="btn btn-tegl" id="pneste">Neste <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="kart rv">
+    <iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Bj%C3%B8rsvikvegen+121,+5993+Ostereidet&z=11&output=embed"></iframe>
+    <div class="nal"><div><b>Senter Mur AS</b><span>Bjørsvikvegen 121, Ostereidet</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Bj%C3%B8rsvikvegen+121,+5993+Ostereidet" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap fgrid">
+    <div>
+      <a href="#top" class="logo"><svg viewBox="0 0 34 34" fill="none"><rect x="1" y="1" width="32" height="32" rx="8" fill="#b4532a"/><path d="M6 12.5h22M6 21.5h22M14 6v6.5M20 12.5v9M14 21.5V28" stroke="#f3eee6" stroke-width="2"/></svg><span>Senter Mur<small>Murmester · Alver</small></span></a>
+      <p style="max-width:34ch">Murarbeid, flis, piper og naturstein i Nordhordland siden 2014.</p>
+    </div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Murarbeid</a><a href="#tjenester">Flis og våtrom</a><a href="#tjenester">Pipe og ildsted</a><a href="#tjenester">Naturstein</a></div>
+    <div><h5>Selskap</h5><a href="#arbeid">Utvalgt arbeid</a><a href="#prosess">Slik jobber vi</a><a href="#omrade">Område</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4790153533">901 53 533</a><a href="mailto:post@sentermur.no">post@sentermur.no</a><p>Bjørsvikvegen 121<br>5993 Ostereidet</p></div>
+  </div>
+  <div class="gigant">Senter Mur</div>
+  <div class="wrap rad" style="align-items:center">
+    <span>© <span id="yr">2026</span> Senter Mur AS · Org.nr. 913 717 910</span>
+    <span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span>
+    <a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+  </div>
+</footer>
+</section>
+
+<div class="ringbar" id="ringbar">
+  <a class="btn btn-tegl" href="tel:+4790153533">Ring 901 53 533</a>
+  <a class="btn btn-ink" href="#kontakt">Planlegg jobb</a>
+</div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const redusert=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mobil=()=>innerWidth<=980;
+
+/* preloader */
+const laster=$('#laster'),pst=$('#pst');
+const sett=sessionStorage.getItem('sm-sett');
+function start(){document.body.classList.remove('laster');$('.hero').classList.add('klar')}
+if(sett||redusert){laster.remove();start()}else{
+  let p=0;const t0=performance.now();
+  (function tikk(n){p=Math.min(100,Math.round((n-t0)/14));pst.textContent=p;if(p<100)requestAnimationFrame(tikk);else{laster.classList.add('ut');setTimeout(start,350);setTimeout(()=>laster.remove(),1300);sessionStorage.setItem('sm-sett',1)}})(t0);
+}
+
+/* smooth scroll */
+let lenis=null;
+if(window.Lenis&&!redusert){lenis=new Lenis({lerp:.09,smoothWheel:true});(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(0)}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');const el=id==='#top'?document.body:$(id);if(!el)return;e.preventDefault();document.documentElement.classList.remove('mopen');lenis?lenis.scrollTo(el,{offset:id==='#top'?0:-10,duration:1.6}):el.scrollIntoView({behavior:'smooth'})}));
+
+/* meny */
+$('#burger').onclick=()=>document.documentElement.classList.toggle('mopen');
+
+/* cursor */
+const c1=$('#cur'),c2=$('#cur2');let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my;
+addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;c1.style.transform=`translate(${mx-4}px,${my-4}px)`});
+(function loop(){cx+=(mx-cx)*.18;cy+=(my-cy)*.18;c2.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;requestAnimationFrame(loop)})();
+c1.style.transform='translate(-100px,-100px)';
+document.addEventListener('mouseover',e=>{const t=e.target.closest('[data-cur],a,button');c2.classList.remove('stor','lenke');if(!t)return;c2.classList.add(t.dataset.cur==='stor'?'stor':'lenke')});
+
+/* magnetiske knapper */
+if(!matchMedia('(pointer:coarse)').matches)$$('.mag').forEach(b=>{
+  b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});
+  b.addEventListener('mouseleave',()=>{b.style.transition='transform .6s cubic-bezier(.2,.7,.1,1)';b.style.transform='';setTimeout(()=>b.style.transition='',600)});
+});
+
+/* kort: lys + tilt */
+$$('.kort').forEach(k=>{
+  k.addEventListener('mousemove',e=>{const r=k.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;k.style.setProperty('--mx',x*100+'%');k.style.setProperty('--my',y*100+'%');k.style.transform=`perspective(1000px) rotateY(${(x-.5)*5}deg) rotateX(${(.5-y)*5}deg)`});
+  k.addEventListener('mouseleave',()=>k.style.transform='');
+});
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.14});
+$$('.rv,.maske').forEach(el=>io.observe(el));
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('klar');io2.unobserve(e.target)}}),{threshold:.3});
+io2.observe($('.sitat'));
+
+/* teller */
+const ar=$('#ar'),antall=new Date().getFullYear()-2014;$('#yr').textContent=new Date().getFullYear();
+new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return;o.disconnect();const t0=performance.now();(function f(n){const p=Math.min(1,(n-t0)/1800),e=1-Math.pow(1-p,4);ar.textContent=Math.round(e*antall);if(p<1)requestAnimationFrame(f)})(t0)}).observe(ar);
+
+/* ord-for-ord */
+const les=$('#les');les.innerHTML=les.textContent.split(' ').map(w=>'<span class="ord">'+w+'</span>').join(' ');const ord=$$('#les .ord');
+
+/* faq */
+$$('.sp button').forEach(b=>b.onclick=()=>{const s=b.parentElement,var_=s.classList.contains('åpen');$$('.sp').forEach(x=>x.classList.remove('åpen'));if(!var_)s.classList.add('åpen')});
+
+/* murforband */
+const F={
+  lope:{n:'Løpeforband',t:'Alle steinene ligger på langs, forskjøvet en halv stein per skift. Det vanligste forbandet i moderne fasader og skallmurer.'},
+  blokk:{n:'Blokkforband',t:'Annethvert skift med løpere og koppere (stein på tvers). Gir en svært sterk, massiv mur.'},
+  kryss:{n:'Kryssforband',t:'Som blokkforband, men løperskiftene forskyves en halv stein. Gir et rolig, klassisk kryssmønster.'},
+  flamsk:{n:'Flamsk forband',t:'Løper og kopper veksler i hvert skift. Et dekorativt forband kjent fra eldre bygårder.'}
+};
+const svg=$('#veggsvg'),U=44,J=5,H=30,RAD=12,B=640;
+function rader(f,r){
+  if(f==='lope')return{seq:[2],off:r%2?1:0};
+  if(f==='blokk')return r%2?{seq:[1],off:.5}:{seq:[2],off:0};
+  if(f==='kryss')return r%2?{seq:[1],off:.5}:{seq:[2],off:r%4===2?1:0};
+  return{seq:[2,1],off:r%2?1.5:0};
+}
+function bygg(f){
+  $('#fnavn').textContent=F[f].n;$('#ftekst').textContent=F[f].t;
+  let h='';let i=0;
+  for(let r=0;r<RAD;r++){
+    const {seq,off}=rader(f,r);const y=420-(r+1)*(H+J);let x=-off*U,k=0;
+    while(x<B){const len=seq[k%seq.length];const w=len*U-J;
+      const l=40+((r*7+k*13)%9)*2.4,s=48+((r*3+k*5)%7)*3;
+      const col=`hsl(${16+((r+k)%5)},${s}%,${l}%)`;
+      h+=`<rect x="${x.toFixed(1)}" y="${y}" width="${w}" height="${H}" rx="2" fill="${col}" style="opacity:0;transform:translateY(-30px);transition-delay:${(r*40+k*12)}ms"/>`;
+      x+=len*U;k++;i++}
+  }
+  svg.innerHTML=h;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>svg.querySelectorAll('rect').forEach(b=>{b.style.opacity=1;b.style.transform='none'})));
+}
+$$('#fvalg button').forEach(b=>b.onclick=()=>{$$('#fvalg button').forEach(x=>x.classList.remove('p'));b.classList.add('p');bygg(b.dataset.f)});
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();bygg('lope')}},{threshold:.3}).observe(svg);
+
+/* planlegger */
+let steg=1;const valg={};
+const plan=$('#plan'),neste=$('#pneste'),tilb=$('#ptilb');
+function vis(){
+  $$('.trinn').forEach(t=>t.classList.toggle('vis',+t.dataset.s===steg));
+  $('#pbar').style.width=steg*25+'%';$('#pteller').textContent='STEG '+steg+' AV 4';
+  tilb.hidden=steg===1;
+  const t=$(`.trinn[data-s="${steg}"] .ruter`);neste.disabled=t?!valg[t.dataset.k]:false;neste.style.opacity=neste.disabled?.4:1;
+  neste.firstChild.textContent=steg===4?'Send forespørsel ':'Neste ';
+  if(steg===4)$('#oppsum').innerHTML=Object.entries(valg).map(([k,v])=>`<div>${k}: <b>${v}</b></div>`).join('');
+}
+$$('.ruter').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('.rute');if(!b)return;g.querySelectorAll('.rute').forEach(x=>x.classList.remove('valgt'));b.classList.add('valgt');valg[g.dataset.k]=b.dataset.v;vis();if(steg<4)setTimeout(()=>{steg++;vis()},380)}));
+neste.onclick=()=>{if(neste.disabled)return;if(steg<4){steg++;vis()}else{$$('.trinn').forEach(t=>t.classList.remove('vis'));$('#pnav').style.display='none';$('#ferdig').classList.add('vis');$('#pbar').style.width='100%';$('#pteller').textContent='FERDIG'}};
+tilb.onclick=()=>{if(steg>1){steg--;vis()}};
+$('#pnytt').onclick=()=>{steg=1;for(const k in valg)delete valg[k];$$('.rute').forEach(x=>x.classList.remove('valgt'));$$('.felt input').forEach(i=>i.value='');$('#ferdig').classList.remove('vis');$('#pnav').style.display='';vis()};
+vis();
+/* klikk på tjenestekort forhåndsvelger */
+const map={murarbeid:'Murarbeid',bad:'Flis og våtrom',pipe:'Pipe og ildsted',stein:'Naturstein',grunnmur:'Grunnmur og puss'};
+$$('.kort').forEach(k=>k.addEventListener('click',()=>{const v=map[k.dataset.t];const b=$(`.ruter[data-k="Jobb"] .rute[data-v="${v}"]`);if(b&&steg===1)b.click()}));
+
+/* scroll-drevet */
+const nav=$('#nav'),prog=$('#prog'),hi=$('#heroimg'),si=$('#sitatimg'),oi=$('#omrimg'),hg=$('.hgal'),spor=$('#spor'),gbar=$('#gbar'),gnr=$('#gnr'),sl=$('#slinje'),steg_=$$('#steg>div'),rb=$('#ringbar'),t1=$('#t1 .rull'),t2=$('#t2 .rull');
+const morke=$$('.hgal,.sitat,.kontakt');let sist=0,tx1=0,tx2=0,fart=0,forrigeY=scrollY;
+function ramme(){
+  const y=scrollY,vh=innerHeight,h=document.documentElement.scrollHeight-vh;
+  prog.style.transform=`scaleX(${y/h})`;
+  nav.classList.toggle('fast',y>40);
+  {let m=false;for(const d of morke){const b=d.getBoundingClientRect();if(b.top<40&&b.bottom>40){m=true;break}}nav.classList.toggle('mork',m)}
+  if(!document.documentElement.classList.contains('mopen'))nav.classList.toggle('skjul',y>sist+2&&y>500);
+  if(y<sist-2)nav.classList.remove('skjul');
+  sist=y;
+  fart=fart*.9+(y-forrigeY)*.1;forrigeY=y;
+  // tickere med fartsfølelse
+  tx1-=.6+Math.abs(fart)*.25;tx2+=.5+Math.abs(fart)*.2;
+  const w1=t1.scrollWidth/2,w2=t2.scrollWidth/2;
+  if(-tx1>w1)tx1+=w1; if(tx2>0)tx2-=w2;
+  t1.style.transform=`translateX(${tx1}px)`;t2.style.transform=`translateX(${tx2}px)`;
+  // parallax
+  hi.style.transform=`translateY(${y*-.07}px) scale(1.04)`;
+  const sr=si.parentElement.getBoundingClientRect();if(sr.top<vh&&sr.bottom>0)si.style.transform=`translateY(${sr.top*.18}px)`;
+  const or=oi.parentElement.getBoundingClientRect();if(or.top<vh&&or.bottom>0)oi.style.transform=`translateY(${(or.top-vh)*.1}px)`;
+  // lesetekst
+  const lr=les.getBoundingClientRect(),p=Math.min(1,Math.max(0,(vh*.85-lr.top)/(lr.height+vh*.3)));const n=Math.round(p*ord.length);ord.forEach((o,i)=>o.classList.toggle('lys',i<n));
+  // horisontalt galleri
+  if(!mobil()){
+    const r=hg.getBoundingClientRect(),tot=hg.offsetHeight-vh,pp=Math.min(1,Math.max(0,-r.top/tot));
+    const maks=spor.scrollWidth-innerWidth;spor.style.transform=`translateX(${-pp*maks}px)`;
+    gbar.style.transform=`scaleX(${pp})`;gnr.textContent=String(Math.min(6,1+Math.floor(pp*6))).padStart(2,'0');
+    spor.querySelectorAll('.fig img').forEach(im=>{const b=im.getBoundingClientRect();im.style.transform=`translateX(${(b.left+b.width/2-innerWidth/2)*-.06}px)`});
+  }
+  // prosesslinje
+  const st=$('#steg').getBoundingClientRect(),ps=Math.min(1,Math.max(0,(vh*.75-st.top)/(st.height+vh*.2)));
+  sl.style.transform=mobil()?`scaleY(${ps})`:`scaleX(${ps})`;
+  steg_.forEach((d,i)=>d.classList.toggle('på',ps>i/4+.02));
+  // ringbar skjules ved kontakt
+  if(rb){const k=$('#kontakt').getBoundingClientRect();rb.classList.toggle('skjult',k.top<vh*.6||y<vh*.5)}
+  requestAnimationFrame(ramme);
+}
+requestAnimationFrame(ramme);
+})();
+</script>
+</body>
+</html>
