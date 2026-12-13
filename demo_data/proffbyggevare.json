@@ -1,0 +1,106 @@
+{
+ "slug": "proffbyggevare",
+ "navn": "Byggfag Proff AS",
+ "kort": "Byggfag Proff",
+ "bransje": "handverk",
+ "yrke": "Byggevarer",
+ "sted": "Larvik",
+ "region": "Larvik og Vestfold",
+ "adresse": "Gamle Ravei 93",
+ "postnr": "3270",
+ "poststed": "Larvik",
+ "epost": "post@proffbyggevare.no",
+ "orgnr": "921418698",
+ "etablert": 2018,
+ "ansatte": 6,
+ "modul": "",
+ "farge": {
+  "acc": "#d6402b",
+  "acc2": "#f07a66",
+  "dark": "#15171a"
+ },
+ "font": "barlow",
+ "h1": [
+  "Alt til",
+  "<s>byggeplassen.</s>"
+ ],
+ "lead": "Byggevarer for håndverkere og privatkunder på Gamle Ravei i Larvik. Kom innom, eller ring og bestill.",
+ "cta": "Spør om en vare",
+ "skjema": "Spør om en vare",
+ "hero_foto": "bygg-7",
+ "galleri": [
+  "bygg-5",
+  "glass-6",
+  "bygg-6",
+  "glass-8",
+  "bygg-4"
+ ],
+ "tj_tittel": "Byggevarer<br><span class=\"s\">til jobben.</span>",
+ "tj_ingress": "For proffe håndverkere og for deg som pusser opp selv.",
+ "tjenester": [
+  [
+   "Trelast",
+   "Konstruksjonsvirke, kledning og panel.",
+   "bygg-5"
+  ],
+  [
+   "Plater og isolasjon",
+   "Det du trenger til vegger, tak og gulv.",
+   "bygg-4"
+  ],
+  [
+   "Verktøy og festemidler",
+   "Skruer, spiker og verktøy til jobben.",
+   "glass-6"
+  ],
+  [
+   "Bestilling",
+   "Ring eller send skjemaet, så har vi varene klare.",
+   "bygg-7"
+  ]
+ ],
+ "faq": [
+  [
+   "Selger dere til privatpersoner?",
+   "Ja, både til håndverkere og privatkunder."
+  ],
+  [
+   "Kan jeg bestille på forhånd?",
+   "Ja. Send skjemaet eller ring, så setter vi av varene."
+  ],
+  [
+   "Hvor ligger dere?",
+   "På Gamle Ravei 93 i Larvik."
+  ],
+  [
+   "Hva hvis dere ikke har varen?",
+   "Spør oss, så sjekker vi om vi kan skaffe den."
+  ]
+ ],
+ "steg": [
+  [
+   "Spør oss",
+   "Send skjemaet eller ring med det du trenger."
+  ],
+  [
+   "Vi sjekker",
+   "Du får svar på pris og om varen er på lager."
+  ],
+  [
+   "Klart til henting",
+   "Vi setter av varene til deg."
+  ],
+  [
+   "Hent i Larvik",
+   "Kom innom Gamle Ravei 93."
+  ]
+ ],
+ "steder": [
+  "Larvik",
+  "Sandefjord",
+  "Porsgrunn",
+  "Stavern",
+  "Tjølling",
+  "Kvelde"
+ ]
+}

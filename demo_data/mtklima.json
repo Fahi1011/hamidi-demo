@@ -1,0 +1,113 @@
+{
+ "slug": "mtklima",
+ "navn": "MT Klima AS",
+ "kort": "MT Klima",
+ "bransje": "handverk",
+ "yrke": "Klima og ventilasjon",
+ "sted": "Hønefoss",
+ "region": "Buskerud, Innlandet og Oslo",
+ "adresse": "Tyrimyrveien 10",
+ "postnr": "3515",
+ "poststed": "Hønefoss",
+ "epost": "post@mt-klima.no",
+ "orgnr": "820739582",
+ "etablert": 2018,
+ "ansatte": 28,
+ "farge": {
+  "acc": "#2bb3e0",
+  "acc2": "#7fd6f2",
+  "dark": "#0a1620",
+  "bg": "#eef2f4"
+ },
+ "font": "inter",
+ "h1": [
+  "Riktig luft.",
+  "<s>Hele året.</s>"
+ ],
+ "lead": "Montering og service av klima- og ventilasjonsanlegg for bedrifter, borettslag og offentlige bygg.",
+ "cta": "Be om befaring",
+ "skjema": "Be om befaring",
+ "merker": [
+  "Godkjent lærebedrift"
+ ],
+ "hero_foto": "varmepumpe",
+ "galleri": [
+  "termo-1",
+  "termo-4",
+  "termo-3",
+  "ror-kobber",
+  "termo-2"
+ ],
+ "tj_tittel": "Klima og<br><span class=\"s\">ventilasjon.</span>",
+ "tj_ingress": "Fra prosjektering og montering til fast service, i Buskerud, Innlandet og Oslo.",
+ "tjenester": [
+  [
+   "Ventilasjon",
+   "Nye anlegg og ombygging, prosjektert og montert av egne folk.",
+   "bygg-1"
+  ],
+  [
+   "Klimaanlegg og kjøling",
+   "Kjøling og klimaanlegg til næringsbygg og fellesarealer.",
+   "ror-kobber-mork"
+  ],
+  [
+   "Service og vedlikehold",
+   "Faste serviceavtaler, filterbytte og feilsøking.",
+   "termo-1"
+  ],
+  [
+   "Innregulering",
+   "Vi måler og justerer, så anlegget gir riktig luftmengde.",
+   "termo-3"
+  ]
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på bygget, behovet og det som finnes fra før.",
+   "termo-4"
+  ],
+  [
+   "Prosjektering",
+   "Anlegget tegnes og dimensjoneres før vi gir pris.",
+   "bygg-2"
+  ],
+  [
+   "Montering",
+   "Egne montører gjør jobben, med fast prosjektleder.",
+   "bygg-6"
+  ],
+  [
+   "Service",
+   "Etter overlevering tar vi vare på anlegget med fast service.",
+   "termo-1"
+  ]
+ ],
+ "faq": [
+  [
+   "Tar dere serviceavtaler?",
+   "Ja, både på anlegg vi har montert og på anlegg fra andre."
+  ],
+  [
+   "Hvilke områder dekker dere?",
+   "Buskerud, Oppland, Hallingdal, Valdres og Oslo."
+  ],
+  [
+   "Jobber dere for private?",
+   "Ta kontakt, så finner vi ut om vi er riktig firma for jobben."
+  ],
+  [
+   "Hvor ofte bør ventilasjonsanlegget ha service?",
+   "Det kommer an på anlegget, men filtre bør som regel byttes minst én gang i året."
+  ]
+ ],
+ "steder": [
+  "Hønefoss",
+  "Ringerike",
+  "Hallingdal",
+  "Valdres",
+  "Oppland",
+  "Oslo"
+ ]
+}

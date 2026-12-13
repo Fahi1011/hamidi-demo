@@ -1,0 +1,54 @@
+{
+ "slug": "kongsberganlegg",
+ "navn": "Kongsberg Anlegg AS",
+ "kort": "Kongsberg Anlegg",
+ "bransje": "anlegg",
+ "yrke": "Grunnarbeid",
+ "sted": "Kongsberg",
+ "region": "Kongsberg og Numedal",
+ "adresse": "Sportsveien 14",
+ "postnr": "3615",
+ "poststed": "Kongsberg",
+ "epost": "post@kongsberganlegg.no",
+ "orgnr": "931940244",
+ "tlf": "94094000",
+ "etablert": 2023,
+ "ansatte": 9,
+ "farge": {
+  "acc": "#ff8a00",
+  "acc2": "#ffb04d",
+  "dark": "#121417",
+  "accink": "#121417"
+ },
+ "lead": "Grunnarbeid, rørlegging på anlegg og utemiljø. Vi leier også ut maskiner med fører.",
+ "tjenester": [
+  [
+   "Grunnarbeid",
+   "Graving, drenering og masseutskifting.",
+   "grav-2"
+  ],
+  [
+   "Rør på anlegg",
+   "Vann og avløp lagt riktig før vi fyller igjen.",
+   "grav-6"
+  ],
+  [
+   "Utemiljø",
+   "Planering, plen og beplantning når grunnarbeidet er ferdig.",
+   "stein-mur"
+  ],
+  [
+   "Maskinutleie",
+   "Maskin og fører når du trenger ekstra kapasitet.",
+   "grav-3"
+  ]
+ ],
+ "steder": [
+  "Kongsberg",
+  "Hokksund",
+  "Notodden",
+  "Flesberg",
+  "Saggrenda",
+  "Darbu"
+ ]
+}

@@ -1,0 +1,8 @@
+{"slug":"autocarkjeller","navn":"Autocar Kjeller AS","kort":"Autocar Kjeller","bransje":"bruktbil","yrke":"Bruktbil","sted":"Kjeller","region":"Lillestrøm og Romerike","adresse":"Fetveien 35","postnr":"2007","poststed":"Kjeller","epost":"post@autocarkjeller.no","orgnr":"935721334",
+ "farge":{"acc":"#14b87a","acc2":"#5fe0ad","dark":"#0b1210"},"font":"grotesk",
+ "lead":"Bruktbiler på Kjeller, med finansiering fra 0 kr kontant, innbytte og omregistrering på stedet.",
+ "aapningstider":["10-17","10-17","10-17","10-19",  "10-17",null,null],"aapningstider_kilde":"hentet fra FINN (helg ikke oppgitt)",
+ "merker":["Finansiering fra 0 kr kontant","Godkjent av Statens vegvesen"],
+ "tjenester":[["Bruktbil","Utvalget ligger på FINN, og vi viser gjerne bilene på Fetveien.","bil-2"],["Finansiering","Kjøp bilen med 0 kr kontant. Vi hjelper deg med søknaden.","bil-6"],["Innbytte","Ta med bilen din, så får du et tilbud.","bil-4"],["Omregistrering","Vi ordner registreringen selv, så du slipper papirarbeidet.","bil-7"]],
+ "faq":[["Må jeg ha egenkapital?","Nei, vi tilbyr finansiering fra 0 kr kontant, etter vanlig kredittvurdering."],["Tar dere innbytte?","Ja. Ta med bilen, så får du et tilbud."],["Hvem ordner omregistreringen?","Vi gjør det, fordi vi er godkjent av Statens vegvesen."],["Er det åpent i helgene?","Ring oss for å avtale visning i helgen."]],
+ "steder":["Kjeller","Lillestrøm","Skedsmokorset","Strømmen","Lørenskog","Oslo"]}

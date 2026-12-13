@@ -1,0 +1,90 @@
+{
+ "slug": "bkbd",
+ "navn": "Bad-Kjøkken og Bolig Design AS",
+ "kort": "BKBD",
+ "bransje": "handverk",
+ "yrke": "Rørlegger, bad og kjøkken",
+ "sted": "Rælingen",
+ "region": "Rælingen og Romerike",
+ "adresse": "Strandvegen 3C",
+ "postnr": "2005",
+ "poststed": "Rælingen",
+ "epost": "post@bkbd.no",
+ "orgnr": "914791480",
+ "etablert": 2015,
+ "farge": {
+  "acc": "#1fa3a3",
+  "acc2": "#6fd1d1",
+  "dark": "#0e1718",
+  "bg": "#f0f3f2"
+ },
+ "font": "fraunces",
+ "h1": [
+  "Badet du",
+  "<s>har drømt om.</s>"
+ ],
+ "lead": "Rørlegger, bad og kjøkken i Rælingen. Fra første skisse til ferdig bad, med sentral godkjenning.",
+ "merker": [
+  "Sentral godkjenning"
+ ],
+ "hero_foto": "bad-4",
+ "galleri": [
+  "bad-1",
+  "bad-3",
+  "kjokken-mork",
+  "bad-5",
+  "messingkran"
+ ],
+ "tjenester": [
+  [
+   "Bad",
+   "Komplette bad, fra membran og rør til fliser og innredning.",
+   "bad-2"
+  ],
+  [
+   "Kjøkken",
+   "Rørarbeid og montering når kjøkkenet skal byttes.",
+   "kjokken-mork"
+  ],
+  [
+   "Rørlegger",
+   "Varmtvann, lekkasjer, nye rør og vannstopper.",
+   "ror-arbeid"
+  ],
+  [
+   "Vedlikehold",
+   "Vedlikehold av bolig og eiendom.",
+   "bygg-8"
+  ]
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på rommet og hører hva du ønsker.",
+   "bad-5"
+  ],
+  [
+   "Tilbud",
+   "Du får fast pris og forslag til løsning.",
+   "bad-1"
+  ],
+  [
+   "Arbeid",
+   "Rør, membran og fliser i riktig rekkefølge.",
+   "ror-arbeid"
+  ],
+  [
+   "Ferdig bad",
+   "Vi rydder og leverer dokumentasjon.",
+   "bad-3"
+  ]
+ ],
+ "steder": [
+  "Rælingen",
+  "Fjerdingby",
+  "Lillestrøm",
+  "Lørenskog",
+  "Strømmen",
+  "Oslo øst"
+ ]
+}

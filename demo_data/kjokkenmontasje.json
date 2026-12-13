@@ -1,0 +1,89 @@
+{
+ "slug": "kjokkenmontasje",
+ "navn": "Kjøkkenmontasje AS",
+ "kort": "Kjøkkenmontasje",
+ "bransje": "handverk",
+ "yrke": "Kjøkkenmontering",
+ "sted": "Drammen",
+ "region": "Drammen og Buskerud",
+ "adresse": "Nedre Eikervei 14",
+ "postnr": "3045",
+ "poststed": "Drammen",
+ "epost": "post@kjokkenmontasje.no",
+ "orgnr": "930345628",
+ "tlf": "40604394",
+ "etablert": 2022,
+ "farge": {
+  "acc": "#b08d57",
+  "acc2": "#d6b884",
+  "dark": "#141210",
+  "bg": "#f3efe9",
+  "accink": "#141210"
+ },
+ "font": "fraunces",
+ "h1": [
+  "Kjøkkenet,",
+  "<s>riktig montert.</s>"
+ ],
+ "lead": "Montering av kjøkken, dører og vinduer i Drammen. Vi monterer, justerer og rydder etter oss.",
+ "hero_foto": "kjokken-mork",
+ "galleri": [
+  "bygg-7",
+  "bad-1",
+  "bygg-6",
+  "glass-6",
+  "messingkran"
+ ],
+ "tjenester": [
+  [
+   "Kjøkkenmontering",
+   "Skap, benkeplate og fronter, montert og justert.",
+   "kjokken-mork"
+  ],
+  [
+   "Dører",
+   "Innerdører og ytterdører som lukker som de skal.",
+   "bygg-8"
+  ],
+  [
+   "Vinduer",
+   "Bytte av vinduer, med riktig tetting.",
+   "bygg-3"
+  ],
+  [
+   "Snekkerarbeid",
+   "Listverk og det andre som skal på plass.",
+   "bygg-7"
+  ]
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på rommet og tegningene.",
+   "bygg-7"
+  ],
+  [
+   "Avtale",
+   "Du får pris og dato.",
+   "bygg-6"
+  ],
+  [
+   "Montering",
+   "Skap, benk og fronter på plass.",
+   "kjokken-mork"
+  ],
+  [
+   "Justering",
+   "Dører og skuffer justeres, og vi rydder.",
+   "glass-6"
+  ]
+ ],
+ "steder": [
+  "Drammen",
+  "Lier",
+  "Mjøndalen",
+  "Svelvik",
+  "Sande",
+  "Hokksund"
+ ]
+}

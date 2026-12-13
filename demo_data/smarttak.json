@@ -1,0 +1,91 @@
+{
+ "slug": "smarttak",
+ "navn": "Smart Tak AS",
+ "kort": "Smart Tak",
+ "bransje": "handverk",
+ "yrke": "Taktekker",
+ "sted": "Sandefjord",
+ "region": "Vestfold",
+ "adresse": "Peder Bogens gate 6",
+ "postnr": "3238",
+ "poststed": "Sandefjord",
+ "epost": "post@smarttak.as",
+ "orgnr": "929150953",
+ "tlf": "96652989",
+ "etablert": 2022,
+ "ansatte": 6,
+ "farge": {
+  "acc": "#c0392b",
+  "acc2": "#e57366",
+  "dark": "#141313"
+ },
+ "font": "unbounded",
+ "h1": [
+  "Et tak",
+  "<s>du stoler på.</s>"
+ ],
+ "lead": "Nye tak på nybygg og rehabilitering av gamle tak i Vestfold. Sentralt godkjent for taktekking.",
+ "merker": [
+  "Sentral godkjenning"
+ ],
+ "hero_foto": "fjord-hus",
+ "galleri": [
+  "pipe",
+  "teglvegg",
+  "termo-4",
+  "bygg-5",
+  "innsjo"
+ ],
+ "tjenester": [
+  [
+   "Nytt tak",
+   "Komplett tak på nybygg.",
+   "bygg-5"
+  ],
+  [
+   "Rehabilitering av tak",
+   "Når det gamle taket har gjort jobben sin.",
+   "fjord-hus"
+  ],
+  [
+   "Takrenner og beslag",
+   "Det som leder vannet bort fra huset.",
+   "pipe"
+  ],
+  [
+   "Befaring og tilstand",
+   "Vi sjekker taket og sier ærlig hva som må gjøres.",
+   "termo-4"
+  ]
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi går opp på taket og ser på tilstanden.",
+   "termo-4"
+  ],
+  [
+   "Tilbud",
+   "Du får fast pris og et forslag til løsning.",
+   "fjord-hus"
+  ],
+  [
+   "Arbeid",
+   "Gammelt ut, nytt på, tett hver dag.",
+   "bygg-5"
+  ],
+  [
+   "Ferdig",
+   "Vi rydder og går gjennom jobben med deg.",
+   "pipe"
+  ]
+ ],
+ "steder": [
+  "Sandefjord",
+  "Tønsberg",
+  "Larvik",
+  "Stokke",
+  "Horten",
+  "Holmestrand"
+ ]
+}

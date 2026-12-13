@@ -1,0 +1,80 @@
+{
+ "slug": "flinkehender",
+ "navn": "Flinke Hender AS",
+ "kort": "Flinke Hender",
+ "bransje": "handverk",
+ "yrke": "Vaktmester og handyman",
+ "sted": "Haslum",
+ "region": "Bærum",
+ "adresse": "Kirkeveien 92",
+ "postnr": "1344",
+ "poststed": "Haslum",
+ "epost": "post@flinkehender.no",
+ "orgnr": "911708515",
+ "etablert": 2013,
+ "ansatte": 7,
+ "farge": {
+  "acc": "#ff7a45",
+  "acc2": "#ffa883",
+  "dark": "#16181d",
+  "bg": "#f4f1ec"
+ },
+ "font": "bricolage",
+ "h1": [
+  "Vi fikser",
+  "<s>det.</s>"
+ ],
+ "lead": "Vaktmestertjenester, montering og småreparasjoner for private og bedrifter i Bærum. Ett nummer å ringe.",
+ "cta": "Fortell hva som skal gjøres",
+ "skjema": "Hva skal fikses?",
+ "tj_tittel": "Små jobber,<br><span class=\"s\">gjort skikkelig.</span>",
+ "tjenester": [
+  [
+   "Vaktmester",
+   "Fast vaktmester for borettslag, sameier og bedrifter.",
+   "bygg-8"
+  ],
+  [
+   "Montering",
+   "Møbler, kjøkken, hyller, lamper og TV på veggen.",
+   "bygg-6"
+  ],
+  [
+   "Småreparasjoner",
+   "Dører som henger, lister som har løsnet og alt det andre.",
+   "glass-6"
+  ],
+  [
+   "Formidling av håndverkere",
+   "Trenger jobben fagfolk, finner vi riktig håndverker for deg.",
+   "bygg-7"
+  ]
+ ],
+ "faq": [
+  [
+   "Er jobben for liten?",
+   "Sjelden. Ring eller send en melding, så finner vi ut av det."
+  ],
+  [
+   "Tar dere oppdrag for bedrifter?",
+   "Ja, både faste vaktmesteravtaler og enkeltoppdrag."
+  ],
+  [
+   "Hva med jobber som krever fagbrev?",
+   "Da formidler vi en håndverker med riktig fagbrev."
+  ],
+  [
+   "Hvor raskt kan dere komme?",
+   "Ta kontakt, så får du en ærlig beskjed om når vi kan komme."
+  ]
+ ],
+ "steder": [
+  "Haslum",
+  "Bekkestua",
+  "Sandvika",
+  "Stabekk",
+  "Høvik",
+  "Lysaker"
+ ],
+ "hero_foto": "glass-6"
+}

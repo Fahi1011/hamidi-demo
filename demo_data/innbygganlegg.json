@@ -1,0 +1,55 @@
+{
+ "slug": "innbygganlegg",
+ "navn": "Inn Bygg og Anlegg AS",
+ "kort": "Inn Bygg og Anlegg",
+ "bransje": "anlegg",
+ "yrke": "Bygg og anlegg",
+ "sted": "Hamar",
+ "region": "Hamar og Innlandet",
+ "adresse": "Torggata 82",
+ "postnr": "2317",
+ "poststed": "Hamar",
+ "epost": "post@innproffsenter.no",
+ "orgnr": "924780479",
+ "tlf": "48883323",
+ "etablert": 2020,
+ "ansatte": 9,
+ "h1": [
+  "Fra grøft",
+  "<s>til gavl.</s>"
+ ],
+ "lead": "Graving, drenering og sprengning, og tømrerarbeid etterpå. Ett firma for hele jobben i Hamar-regionen.",
+ "merker": [
+  "Godkjent lærebedrift"
+ ],
+ "tjenester": [
+  [
+   "Graving og planering",
+   "Tomter, grøfter og masseutskifting.",
+   "grav-2"
+  ],
+  [
+   "Drenering",
+   "Ny drenering rundt huset, gjort grundig én gang.",
+   "grav-4"
+  ],
+  [
+   "Sprengning",
+   "Når fjellet er i veien.",
+   "grav-6"
+  ],
+  [
+   "Tømrerarbeid",
+   "Når grunnen er klar, bygger vi videre.",
+   "bygg-1"
+  ]
+ ],
+ "steder": [
+  "Hamar",
+  "Stange",
+  "Løten",
+  "Ringsaker",
+  "Brumunddal",
+  "Elverum"
+ ]
+}

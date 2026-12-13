@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Byggfag Proff AS – Byggevarer i Larvik (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Byggfag Proff AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#15171a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#f1ede6;--bg2:color-mix(in srgb,var(--bg) 88%,#000);--ink:#15171a;--mut:#5a6068;--mut2:#959ba3;--dark:#15171a;--dark2:color-mix(in srgb,#15171a 88%,#fff);--dark3:color-mix(in srgb,#15171a 78%,#fff);
+--acc:#d6402b;--acc2:#f07a66;--accink:#fff;--line:rgba(0,0,0,.12);--lined:rgba(255,255,255,.1);
+--disp:'Barlow Condensed',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--sans:'Inter Tight',system-ui,sans-serif;--mono:'JetBrains Mono',monospace}
+.logo{font-weight:800;letter-spacing:-.03em;font-size:21px}
+h2{font-weight:600;letter-spacing:-.05em;font-size:clamp(44px,5.8vw,90px)}
+#laster .ring{width:76px;height:76px;border-radius:50%;border:3px solid rgba(255,255,255,.12);border-top-color:var(--acc);animation:snu 1s linear infinite}
+@keyframes snu{to{transform:rotate(360deg)}}
+.hero{position:relative;min-height:100vh;color:#fff;background:var(--dark);overflow:hidden;isolation:isolate;display:grid;grid-template-columns:1.05fr .95fr}
+.hero .tekst{padding:200px 0 70px 4vw;display:flex;flex-direction:column;justify-content:flex-end;position:relative;z-index:2}
+.hero .foto{position:relative;margin:130px 2vw 30px 0;border-radius:calc(var(--r)*1.6);overflow:hidden;clip-path:inset(100% 0 0 0 round 40px);transition:clip-path 1.6s var(--ease2) .2s}
+.klar .foto{clip-path:inset(0 0 0 0 round 40px)}
+.hero .foto img{width:100%;height:100%;object-fit:cover;transform:scale(1.2);transition:transform 2.4s var(--ease) .2s}
+.klar .foto img{transform:scale(1)}
+.kicker{color:var(--acc2)}
+.hero .kicker{text-shadow:0 1px 12px rgba(0,0,0,.5)}
+h1{font-family:var(--disp);font-weight:600;font-size:clamp(54px,7.4vw,124px);line-height:.92;letter-spacing:-.05em;margin:22px 0 28px}
+h1 .s{color:var(--acc2)}
+.hero .lead{font-size:19px;color:#c3ccd6;max-width:470px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.glod{position:absolute;width:60vw;height:60vw;left:-20vw;bottom:-30vw;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--acc) 30%,transparent),transparent 65%);z-index:-1;filter:blur(20px)}
+.merker{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px}
+.merker span{display:inline-flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:100px;background:rgba(255,255,255,.06);border:1px solid var(--lined);font-size:14px}
+.merker span i{width:28px;height:28px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+.merker svg{width:15px;height:15px}
+.stripe dd .s{color:var(--acc2)}
+.gal{display:grid;grid-template-columns:1fr 1.3fr 1fr;grid-template-rows:280px 280px;gap:14px}
+.gal figure{position:relative;border-radius:18px;overflow:hidden}
+.gal figure:nth-child(2){grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+.rad2>*{min-width:0}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero .tekst{padding:150px 5vw 30px}
+  .hero .foto{margin:0 4vw 30px;height:340px}
+  .hero .lead{font-size:17px}
+  .gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}
+  .gal figure:nth-child(2){grid-row:auto;grid-column:span 2}
+  .rad2 h3{overflow-wrap:anywhere}
+}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="ring"></div><div class="navn">BYGGFAG PROFF</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Byggfag Proff AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#d6402b"/><text x="19" y="26" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">B</text></svg><span>Byggfag Proff<small>Byggevarer i Larvik</small></span></a>
+  <div class="menu"><a href="#tjenester">Tjenester</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="#kontakt">Spør om en vare</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#tjenester"><span>01</span>Tjenester</a><a class="st" href="#kontakt"><span>02</span>Kontakt</a></div><div class="bunn">post@proffbyggevare.no<br>Gamle Ravei 93, Larvik</div></div>
+
+<header class="hero" id="top">
+  <div class="glod"></div>
+  <div class="tekst">
+    <span class="kicker fade"><i></i>Byggevarer i Larvik og Vestfold</span>
+    <h1><span class="l"><span>Alt til</span></span><span class="l"><span><span class="s">byggeplassen.</span></span></span></h1>
+    <p class="lead fade">Byggevarer for håndverkere og privatkunder på Gamle Ravei i Larvik. Kom innom, eller ring og bestill.</p>
+    <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Spør om en vare <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    
+  </div>
+  <div class="foto"><img src="../assets/foto/bygg-7.jpg" alt="" fetchpriority="high"><span class="eks">Eksempelbilde</span></div>
+</header>
+<div class="stripe"><div class="wrap rad"><div><dt>Etablert</dt><dd>2018</dd></div><div><dt>Base</dt><dd>Larvik</dd></div><div><dt>Ansatte</dt><dd><span data-til="6">6</span> <span class="s">ansatte</span></dd></div><div><dt>Org.nr.</dt><dd>921 418 698</dd></div></div></div>
+
+<section class="seksjon" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Tjenester</span><h2 class="rv">Byggevarer<br><span class="s">til jobben.</span></h2></div><p class="rv d1">For proffe håndverkere og for deg som pusser opp selv.</p></div>
+  <div class="liste" id="liste"><a href="#kontakt" class="rad2 rv" data-img="bygg-5" data-v="Trelast"><span class="nr">01</span><h3>Trelast</h3><p>Konstruksjonsvirke, kledning og panel.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/bygg-5.jpg" alt="" loading="lazy"></div></a><a href="#kontakt" class="rad2 rv" data-img="bygg-4" data-v="Plater og isolasjon"><span class="nr">02</span><h3>Plater og isolasjon</h3><p>Det du trenger til vegger, tak og gulv.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/bygg-4.jpg" alt="" loading="lazy"></div></a><a href="#kontakt" class="rad2 rv" data-img="glass-6" data-v="Verktøy og festemidler"><span class="nr">03</span><h3>Verktøy og festemidler</h3><p>Skruer, spiker og verktøy til jobben.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/glass-6.jpg" alt="" loading="lazy"></div></a><a href="#kontakt" class="rad2 rv" data-img="bygg-7" data-v="Bestilling"><span class="nr">04</span><h3>Bestilling</h3><p>Ring eller send skjemaet, så har vi varene klare.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/bygg-7.jpg" alt="" loading="lazy"></div></a></div>
+  
+</div></section>
+
+
+
+<section class="seksjon"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Bilder</span><h2 class="rv">Fra<br><span class="s">hverdagen.</span></h2></div><p class="rv d1">Her kommer egne bilder. Bildene under er eksempler.</p></div>
+  <div class="gal"><figure class="rv" data-cur="stor"><img src="../assets/foto/bygg-5.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure><figure class="rv d1" data-cur="stor"><img src="../assets/foto/glass-6.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure><figure class="rv d2" data-cur="stor"><img src="../assets/foto/bygg-6.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure><figure class="rv" data-cur="stor"><img src="../assets/foto/glass-8.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure><figure class="rv d1" data-cur="stor"><img src="../assets/foto/bygg-4.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure></div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Slik gjør vi det</span><h2 class="rv">Enkelt fra<br><span class="s">start til slutt.</span></h2></div></div>
+  <div class="steg4"><div><span class="n">01</span><h4>Spør oss</h4><p>Send skjemaet eller ring med det du trenger.</p></div><div><span class="n">02</span><h4>Vi sjekker</h4><p>Du får svar på pris og om varen er på lager.</p></div><div><span class="n">03</span><h4>Klart til henting</h4><p>Vi setter av varene til deg.</p></div><div><span class="n">04</span><h4>Hent i Larvik</h4><p>Kom innom Gamle Ravei 93.</p></div></div>
+</div></section>
+
+<section style="padding-bottom:150px"><div class="wrap">
+  <div class="omr rv"><img src="../assets/foto/fjord-hus.jpg" alt="" loading="lazy">
+    <div class="t"><span class="etikett" style="color:var(--acc2)">Område</span><h2>Her finner du oss.</h2><p>Vi holder til i Gamle Ravei 93 i Larvik.</p>
+      <div class="steder"><span class="her">Larvik</span><span>Sandefjord</span><span>Porsgrunn</span><span>Stavern</span><span>Tjølling</span><span>Kvelde</span></div></div>
+    <div class="radar"><i></i><i></i><i></i><b></b><span>Larvik</span></div>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:24px;max-width:340px">Finner du ikke svaret, er det bare å ta kontakt.</p></div>
+  <div class="rv d1"><div class="sp åpen"><button>Selger dere til privatpersoner?<i></i></button><div class="svar"><div><p>Ja, både til håndverkere og privatkunder.</p></div></div></div><div class="sp"><button>Kan jeg bestille på forhånd?<i></i></button><div class="svar"><div><p>Ja. Send skjemaet eller ring, så setter vi av varene.</p></div></div></div><div class="sp"><button>Hvor ligger dere?<i></i></button><div class="svar"><div><p>På Gamle Ravei 93 i Larvik.</p></div></div></div><div class="sp"><button>Hva hvis dere ikke har varen?<i></i></button><div class="svar"><div><p>Spør oss, så sjekker vi om vi kan skaffe den.</p></div></div></div></div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Kontakt</span><h2 class="rv">Hva kan<br><span class="s">vi hjelpe med?</span></h2>
+      <a class="tlf rv d1" href="mailto:post@proffbyggevare.no" style="font-size:clamp(26px,3.4vw,44px)">post@proffbyggevare.no</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@proffbyggevare.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@proffbyggevare.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Gamle Ravei 93, 3270 Larvik</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 921 418 698</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Spør om en vare</h3><p>Tar under ett minutt. Vi tar kontakt så fort vi kan.</p>
+      <span class="lbl">Hva gjelder det?</span>
+      <div class="chips" id="chips"><button type="button" class="p">Trelast</button><button type="button">Plater og isolasjon</button><button type="button">Verktøy og festemidler</button><button type="button">Bestilling</button><button type="button">Annet</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Kort om hva du trenger</label></div>
+      <button type="submit" class="btn btn-a send">Send forespørsel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Gamle+Ravei+93%2C+3270+Larvik&z=13&output=embed"></iframe>
+    <div class="nal"><div><b>Byggfag Proff AS</b><span>Gamle Ravei 93, Larvik</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Gamle+Ravei+93%2C+3270+Larvik" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#d6402b"/><text x="19" y="26" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">B</text></svg><span>Byggfag Proff<small>Byggevarer i Larvik</small></span></a><p style="max-width:34ch">Byggevarer i Larvik.</p></div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Trelast</a><a href="#tjenester">Plater og isolasjon</a><a href="#tjenester">Verktøy og festemidler</a><a href="#tjenester">Bestilling</a></div>
+    <div><h5>Snarveier</h5><a href="#tjenester">Tjenester</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="mailto:post@proffbyggevare.no">E-post</a><p>Gamle Ravei 93<br>3270 Larvik</p></div>
+  </div>
+  <div class="gigant" style="--gs:11vw">Byggfag Proff</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Byggfag Proff AS · Org.nr. 921 418 698</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="mailto:post@proffbyggevare.no">Send e-post</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Send melding</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+Kjerne({nokkel:'proffb-sett',loader:1300});
+
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

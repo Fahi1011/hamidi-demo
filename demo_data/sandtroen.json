@@ -1,0 +1,46 @@
+{
+ "slug": "sandtroen",
+ "navn": "Karl Inge Sandtrøen AS",
+ "kort": "Sandtrøen",
+ "bransje": "anlegg",
+ "yrke": "Maskinentreprenør",
+ "sted": "Stokke",
+ "region": "Sandefjord og Vestfold",
+ "adresse": "Feenveien 184",
+ "postnr": "3160",
+ "poststed": "Stokke",
+ "epost": "post@sandtroen.no",
+ "orgnr": "912128938",
+ "etablert": 2013,
+ "lead": "Graving, transport, rørlegging og steinlegging fra Stokke. For huseiere, hytteeiere og byggefirmaer i Vestfold.",
+ "tjenester": [
+  [
+   "Graving",
+   "Tomter, grøfter og drenering.",
+   "grav-1"
+  ],
+  [
+   "Transport",
+   "Masser inn og ut, levert der du trenger det.",
+   "grav-5"
+  ],
+  [
+   "Rørlegging",
+   "Vann og avløp i grøft, tilknyttet riktig.",
+   "grav-6"
+  ],
+  [
+   "Steinlegging",
+   "Innkjørsel, terrasse og murer i stein.",
+   "stein-trapp"
+  ]
+ ],
+ "steder": [
+  "Stokke",
+  "Sandefjord",
+  "Tønsberg",
+  "Andebu",
+  "Larvik",
+  "Melsomvik"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "3sbygg",
+ "navn": "3S Bygg AS",
+ "kort": "3S Bygg",
+ "bransje": "handverk",
+ "yrke": "Tømrer og byggmester",
+ "sted": "Oslo",
+ "region": "Oslo",
+ "adresse": "Fredensborgveien 21B",
+ "postnr": "0177",
+ "poststed": "Oslo",
+ "epost": "post@3sbygg.no",
+ "orgnr": "923273891",
+ "etablert": 2019,
+ "farge": {
+  "acc": "#3d5afe",
+  "acc2": "#8c9eff",
+  "dark": "#0f1117"
+ },
+ "font": "inter",
+ "lead": "Tømrerarbeid, rehabilitering, nybygg og tak i Oslo. Også som totalentreprise, med én kontakt for hele jobben.",
+ "tjenester": [
+  [
+   "Rehabilitering",
+   "Oppussing av leiligheter og hus, med én kontakt for alle fag.",
+   "bygg-3"
+  ],
+  [
+   "Nybygg",
+   "Fra grunnmur til ferdig bygg.",
+   "bygg-1"
+  ],
+  [
+   "Tak",
+   "Nytt tak og rehabilitering av gamle tak.",
+   "bygg-5"
+  ],
+  [
+   "Totalentreprise",
+   "Vi tar ansvar for hele prosjektet.",
+   "bygg-4"
+  ]
+ ],
+ "steder": [
+  "Oslo sentrum",
+  "Grünerløkka",
+  "Frogner",
+  "Nordre Aker",
+  "Østensjø",
+  "Bærum"
+ ]
+}

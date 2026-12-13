@@ -1,0 +1,110 @@
+{
+ "slug": "blikkenslagereninnlandet",
+ "navn": "Blikkenslageren Innlandet AS",
+ "kort": "Blikkenslageren",
+ "bransje": "handverk",
+ "yrke": "Blikkenslager",
+ "sted": "Hunndalen",
+ "region": "Gjøvik og Toten",
+ "adresse": "Damsletta 23",
+ "postnr": "2827",
+ "poststed": "Hunndalen",
+ "epost": "post@gbss.no",
+ "orgnr": "935106869",
+ "tlf": "47621390",
+ "ansatte": 8,
+ "farge": {
+  "acc": "#9fb3c8",
+  "acc2": "#c9d6e3",
+  "dark": "#11161c",
+  "accink": "#11161c"
+ },
+ "font": "grotesk",
+ "h1": [
+  "Tett tak.",
+  "<s>Rene linjer.</s>"
+ ],
+ "lead": "Takrenner, beslag og blikkenslagerarbeid på tak, og kanaler til ventilasjon. Fra Hunndalen ved Gjøvik.",
+ "merker": [
+  "Sentral godkjenning",
+  "Godkjent lærebedrift"
+ ],
+ "hero_foto": "pipe",
+ "galleri": [
+  "fjord-hus",
+  "termo-4",
+  "teglvegg",
+  "bygg-3",
+  "innsjo"
+ ],
+ "tjenester": [
+  [
+   "Takrenner og nedløp",
+   "Nye renner som leder vannet dit det skal.",
+   "pipe"
+  ],
+  [
+   "Beslag",
+   "Beslag rundt pipe, vinduer og takkant.",
+   "bygg-3"
+  ],
+  [
+   "Metalltak",
+   "Tak i stål og andre metaller.",
+   "fjord-hus"
+  ],
+  [
+   "Ventilasjonskanaler",
+   "Kanaler og blikkenslagerarbeid til ventilasjon.",
+   "termo-4"
+  ]
+ ],
+ "faq": [
+  [
+   "Når bør takrennene byttes?",
+   "Lekker de i skjøtene, renner over eller har rustet, er det på tide å få dem sjekket."
+  ],
+  [
+   "Tar dere små jobber?",
+   "Ja. Et enkelt beslag er like velkomment som et helt tak."
+  ],
+  [
+   "Er dere godkjent?",
+   "Ja, vi har sentral godkjenning og er godkjent lærebedrift."
+  ],
+  [
+   "Får jeg fast pris?",
+   "Etter befaring får du et skriftlig tilbud."
+  ]
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på taket, rennene og beslagene.",
+   "pipe"
+  ],
+  [
+   "Tilbud",
+   "Du får skriftlig pris og forslag til løsning.",
+   "fjord-hus"
+  ],
+  [
+   "Montering",
+   "Vi monterer med riktig fall og tette skjøter.",
+   "bygg-3"
+  ],
+  [
+   "Ferdig",
+   "Vi rydder og går gjennom jobben med deg.",
+   "termo-4"
+  ]
+ ],
+ "steder": [
+  "Gjøvik",
+  "Hunndalen",
+  "Raufoss",
+  "Toten",
+  "Biri",
+  "Lillehammer"
+ ]
+}

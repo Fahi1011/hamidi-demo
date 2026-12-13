@@ -1,0 +1,66 @@
+{
+ "slug": "altimal",
+ "navn": "Altimal AS",
+ "kort": "Altimal",
+ "bransje": "handverk",
+ "yrke": "Maler og gulvlegger",
+ "sted": "Søgne",
+ "region": "Søgne og Kristiansand",
+ "adresse": "Vedderheia 184",
+ "postnr": "4642",
+ "poststed": "Søgne",
+ "epost": "post@altimal.no",
+ "orgnr": "828349562",
+ "etablert": 2021,
+ "ansatte": 5,
+ "farge": {
+  "acc": "#e85d75",
+  "acc2": "#f59aaa",
+  "dark": "#1a1416",
+  "bg": "#f5f0ee"
+ },
+ "font": "bricolage",
+ "h1": [
+  "Vegger og gulv.",
+  "<s>Ett firma.</s>"
+ ],
+ "lead": "Maling og gulvlegging i Søgne og Kristiansand. Ett firma for både vegger og gulv, så du slipper å koordinere to.",
+ "hero_foto": "bygg-6",
+ "galleri": [
+  "glass-8",
+  "bad-1",
+  "teglvegg",
+  "bygg-7",
+  "kjokken-mork"
+ ],
+ "tjenester": [
+  [
+   "Innvendig maling",
+   "Vegger, tak og listverk, med skikkelig forarbeid.",
+   "bad-1"
+  ],
+  [
+   "Utvendig maling",
+   "Kledning og vinduer som tåler sørlandsværet.",
+   "fjord-hus"
+  ],
+  [
+   "Gulvlegging",
+   "Parkett, laminat og vinyl.",
+   "glass-8"
+  ],
+  [
+   "Vegger og gulv samlet",
+   "Når begge deler skal gjøres, gjør vi det i én jobb.",
+   "bygg-6"
+  ]
+ ],
+ "steder": [
+  "Søgne",
+  "Kristiansand",
+  "Vågsbygd",
+  "Songdalen",
+  "Mandal",
+  "Lillesand"
+ ]
+}

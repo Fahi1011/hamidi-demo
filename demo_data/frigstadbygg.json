@@ -1,0 +1,30 @@
+{
+ "slug": "frigstadbygg",
+ "navn": "Frigstad Bygg AS",
+ "kort": "Frigstad Bygg",
+ "bransje": "handverk",
+ "yrke": "Tømrer",
+ "sted": "Tveit",
+ "region": "Kristiansand",
+ "adresse": "Dønnestadveien 30",
+ "postnr": "4658",
+ "poststed": "Tveit",
+ "epost": "post@frigstadbygg.no",
+ "orgnr": "912668010",
+ "etablert": 2013,
+ "farge": {
+  "acc": "#4caf6e",
+  "acc2": "#86d6a0",
+  "dark": "#111612"
+ },
+ "font": "manrope",
+ "lead": "Tømrerarbeid i Kristiansand. Tilbygg, rehabilitering og nybygg, gjort ordentlig.",
+ "steder": [
+  "Tveit",
+  "Kristiansand",
+  "Vennesla",
+  "Lillesand",
+  "Birkeland",
+  "Søgne"
+ ]
+}
