@@ -1,0 +1,25 @@
+{
+ "slug": "borgenbil",
+ "navn": "Borgen Bil AS",
+ "kort": "Borgen Bil",
+ "bransje": "bruktbil",
+ "yrke": "Bilforhandler",
+ "sted": "Auli",
+ "region": "Nes og Romerike",
+ "adresse": "Hagavegen 735",
+ "postnr": "1929",
+ "poststed": "Auli",
+ "epost": "post@borgenbil.no",
+ "orgnr": "920271030",
+ "etablert": 2017,
+ "modul": "",
+ "lead": "Kjøp og salg av bil på Auli. Se bilene, spør om en bil og avtal visning når det passer deg.",
+ "steder": [
+  "Auli",
+  "Årnes",
+  "Sørumsand",
+  "Lillestrøm",
+  "Jessheim",
+  "Kongsvinger"
+ ]
+}

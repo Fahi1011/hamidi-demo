@@ -1,0 +1,25 @@
+{
+ "slug": "vikenbil",
+ "navn": "Viken Bil & Mek AS",
+ "kort": "Viken Bil & Mek",
+ "bransje": "bruktbil",
+ "yrke": "Bilforhandler",
+ "sted": "Skjetten",
+ "region": "Lillestrøm og Romerike",
+ "adresse": "Kragerudveien 140",
+ "postnr": "2013",
+ "poststed": "Skjetten",
+ "epost": "post@vikenbil.net",
+ "orgnr": "919362189",
+ "etablert": 2017,
+ "modul": "",
+ "lead": "Bruktbiler på Skjetten. Se bilene, spør om en bil og avtal visning når det passer deg.",
+ "steder": [
+  "Skjetten",
+  "Lillestrøm",
+  "Strømmen",
+  "Lørenskog",
+  "Oslo",
+  "Kjeller"
+ ]
+}

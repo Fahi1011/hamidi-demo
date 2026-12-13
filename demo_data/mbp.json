@@ -1,0 +1,24 @@
+{
+ "slug": "mbp",
+ "navn": "Multi Bygg Partner AS",
+ "kort": "Multi Bygg Partner",
+ "bransje": "handverk",
+ "yrke": "Byggmester",
+ "sted": "Lierstranda",
+ "region": "Lier og Drammen",
+ "adresse": "Lille Frydenlund 2",
+ "postnr": "3414",
+ "poststed": "Lierstranda",
+ "epost": "post@m-bp.no",
+ "orgnr": "918588930",
+ "etablert": 2017,
+ "lead": "Nybygg, rehabilitering og vedlikehold fra Lierstranda. For huseiere og eiendomsbesittere i Lier og Drammen.",
+ "steder": [
+  "Lier",
+  "Drammen",
+  "Asker",
+  "Røyken",
+  "Mjøndalen",
+  "Hurum"
+ ]
+}

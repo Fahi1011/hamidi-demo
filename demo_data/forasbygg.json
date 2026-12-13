@@ -1,0 +1,47 @@
+{
+ "slug": "forasbygg",
+ "navn": "Foras Bygg AS",
+ "kort": "Foras Bygg",
+ "bransje": "handverk",
+ "yrke": "Tømrer og vaktmester",
+ "sted": "Nyborg",
+ "region": "Bergen",
+ "adresse": "Myrdalsvegen 95",
+ "postnr": "5130",
+ "poststed": "Nyborg",
+ "epost": "post@forasbygg.no",
+ "orgnr": "931043021",
+ "etablert": 2023,
+ "ansatte": 9,
+ "lead": "Tømrerarbeid og vaktmestertjenester i Bergen. For huseiere, borettslag og eiendomsbesittere.",
+ "tjenester": [
+  [
+   "Tømrerarbeid",
+   "Kledning, vinduer, dører og terrasser.",
+   "bygg-3"
+  ],
+  [
+   "Rehabilitering",
+   "Oppussing av rom og hele boliger.",
+   "bygg-5"
+  ],
+  [
+   "Vaktmester",
+   "Fast hjelp med drift og vedlikehold av bygget.",
+   "bygg-8"
+  ],
+  [
+   "Små jobber",
+   "Det som skal fikses, uten lang ventetid.",
+   "bygg-1"
+  ]
+ ],
+ "steder": [
+  "Nyborg",
+  "Åsane",
+  "Bergen sentrum",
+  "Arna",
+  "Fyllingsdalen",
+  "Laksevåg"
+ ]
+}

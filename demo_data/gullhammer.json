@@ -1,0 +1,46 @@
+{
+ "slug": "gullhammer",
+ "navn": "Gullhammer AS",
+ "kort": "Gullhammer",
+ "bransje": "handverk",
+ "yrke": "Byggtjenester",
+ "sted": "Bekkestua",
+ "region": "Bærum",
+ "adresse": "Hans Haslums vei 41",
+ "postnr": "1356",
+ "poststed": "Bekkestua",
+ "epost": "post@gullhammeras.no",
+ "orgnr": "929073770",
+ "etablert": 2022,
+ "lead": "Renovering, maling, flislegging og snekkerarbeid i Bærum. Ett firma for hele oppussingen.",
+ "tjenester": [
+  [
+   "Renovering",
+   "Oppussing av rom og hele boliger.",
+   "bygg-3"
+  ],
+  [
+   "Maling",
+   "Vegger, tak og fasader, ute og inne.",
+   "bygg-5"
+  ],
+  [
+   "Flislegging",
+   "Bad, kjøkken og gang.",
+   "bad-2"
+  ],
+  [
+   "Snekkerarbeid",
+   "Listverk, dører, kledning og terrasse.",
+   "bygg-8"
+  ]
+ ],
+ "steder": [
+  "Bekkestua",
+  "Stabekk",
+  "Bærums Verk",
+  "Sandvika",
+  "Asker",
+  "Oslo vest"
+ ]
+}

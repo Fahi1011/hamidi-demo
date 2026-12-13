@@ -1,0 +1,87 @@
+{
+ "slug": "mullelektro",
+ "navn": "Mull-Elektro AS",
+ "kort": "Mull-Elektro",
+ "bransje": "handverk",
+ "yrke": "Elektriker",
+ "sted": "Paradis",
+ "region": "Bergen",
+ "adresse": "Wernersholmvegen 37A",
+ "postnr": "5232",
+ "poststed": "Paradis",
+ "epost": "info@mull-elektro.com",
+ "orgnr": "932603691",
+ "etablert": 2023,
+ "ansatte": 12,
+ "farge": {
+  "acc": "#2f7df6",
+  "acc2": "#7fb0ff",
+  "dark": "#0d1420",
+  "bg": "#eef1f5"
+ },
+ "h1": [
+  "Strøm du kan",
+  "<s>stole på.</s>"
+ ],
+ "lead": "Elektrisk installasjon, service og rådgivning i Bergen. For boliger, hytter og bedrifter.",
+ "tjenester": [
+  [
+   "Installasjon",
+   "Nye kurser, stikkontakter og lys, gjort etter forskriftene.",
+   "auto-2"
+  ],
+  [
+   "Service",
+   "Feilsøking og utbedring når noe ikke virker.",
+   "auto-4"
+  ],
+  [
+   "Sikringsskap",
+   "Oppgradering av gamle skap med jordfeilbrytere.",
+   "auto-6"
+  ],
+  [
+   "Rådgivning",
+   "Hjelp til å planlegge strøm, lys og lading.",
+   "auto-5"
+  ]
+ ],
+ "steder": [
+  "Paradis",
+  "Fana",
+  "Nesttun",
+  "Fyllingsdalen",
+  "Åsane",
+  "Bergen sentrum"
+ ],
+ "hero_foto": "auto-1",
+ "galleri": [
+  "auto-3",
+  "auto-5",
+  "auto-7",
+  "auto-1",
+  "auto-8"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på anlegget og hører hva du trenger.",
+   "auto-2"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud med pris og tidsplan.",
+   "auto-4"
+  ],
+  [
+   "Installasjon",
+   "Arbeidet gjøres etter gjeldende forskrifter.",
+   "auto-6"
+  ],
+  [
+   "Ferdig",
+   "Du får samsvarserklæring og dokumentasjon.",
+   "auto-8"
+  ]
+ ]
+}

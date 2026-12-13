@@ -1,0 +1,74 @@
+{
+ "slug": "moreent",
+ "navn": "Møre Entreprenør AS",
+ "kort": "Møre Entreprenør",
+ "bransje": "anlegg",
+ "yrke": "Betongentreprenør",
+ "sted": "Ålesund",
+ "region": "Ålesund og Sunnmøre",
+ "adresse": "Borgundfjordvegen 108",
+ "postnr": "6017",
+ "poststed": "Ålesund",
+ "epost": "post@moreent.no",
+ "orgnr": "911727285",
+ "etablert": 2013,
+ "ansatte": 16,
+ "lead": "Betongarbeid og entreprenørtjenester fra Ålesund, for byggherrer, entreprenører og private på Sunnmøre.",
+ "tjenester": [
+  [
+   "Støp",
+   "Plater, vegger og fundamenter, forskalt og støpt riktig.",
+   "bygg-1"
+  ],
+  [
+   "Grunnmur",
+   "Fundament og grunnmur som tåler norsk vær.",
+   "mur-blokk"
+  ],
+  [
+   "Betongarbeid",
+   "Trapper, støttemurer og dekker ute og inne.",
+   "stein-trapp"
+  ],
+  [
+   "Grunnarbeid",
+   "Klargjøring av tomten før støpen.",
+   "grav-2"
+  ]
+ ],
+ "steder": [
+  "Ålesund",
+  "Sula",
+  "Giske",
+  "Ørskog",
+  "Hareid",
+  "Ulstein"
+ ],
+ "hero_foto": "bygg-1",
+ "h1": [
+  "Betong som",
+  "<s>bærer.</s>"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på tomten og tegningene, og avklarer omfanget.",
+   "grav-1"
+  ],
+  [
+   "Forskaling",
+   "Forskalingen settes opp etter målene.",
+   "bygg-6"
+  ],
+  [
+   "Støp",
+   "Betongen støpes, vibreres og herdes riktig.",
+   "bygg-1"
+  ],
+  [
+   "Ferdig",
+   "Vi rydder og overleverer til neste fag.",
+   "bygg-7"
+  ]
+ ]
+}

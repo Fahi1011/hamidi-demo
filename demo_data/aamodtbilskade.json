@@ -1,0 +1,61 @@
+{
+ "slug": "aamodtbilskade",
+ "navn": "Åmodt Bilskade Eft. AS",
+ "kort": "Åmodt Bilskade",
+ "bransje": "bilverksted",
+ "yrke": "Bilskadeverksted",
+ "sted": "Rælingen",
+ "region": "Rælingen og Romerike",
+ "adresse": "Stallbakken 9",
+ "postnr": "2005",
+ "poststed": "Rælingen",
+ "epost": "post@aamodtbilskade.no",
+ "orgnr": "919546727",
+ "etablert": 2017,
+ "modul": "",
+ "h1": [
+  "Skade på bilen?",
+  "<s>Vi fikser den.</s>"
+ ],
+ "lead": "Bilreparasjoner i Rælingen. Skader, oppretting og lakk, og hjelp med forsikringen.",
+ "cta": "Be om takst",
+ "skjema": "Be om takst",
+ "tjenester": [
+  [
+   "Skadereparasjon",
+   "Bulker og skader etter uhell, reparert riktig.",
+   "skade-1"
+  ],
+  [
+   "Oppretting",
+   "Karosseriet rettes og måles opp.",
+   "skade-2"
+  ],
+  [
+   "Lakk",
+   "Lakk som matcher resten av bilen.",
+   "skade-4"
+  ],
+  [
+   "Forsikring",
+   "Vi hjelper deg med skademeldingen.",
+   "skade-6"
+  ]
+ ],
+ "steder": [
+  "Rælingen",
+  "Lillestrøm",
+  "Lørenskog",
+  "Strømmen",
+  "Fjerdingby",
+  "Oslo"
+ ],
+ "hero_foto": "skade-1",
+ "galleri": [
+  "skade-2",
+  "skade-4",
+  "skade-6",
+  "pleie-3",
+  "skade-5"
+ ]
+}

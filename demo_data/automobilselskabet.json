@@ -1,0 +1,47 @@
+{
+ "slug": "automobilselskabet",
+ "navn": "Automobilselskabet AS",
+ "kort": "Automobilselskabet",
+ "bransje": "bruktbil",
+ "yrke": "Bilforhandler og verksted",
+ "sted": "Skogsvåg",
+ "region": "Sotra og Bergen",
+ "adresse": "Grønebakksvegen 1B",
+ "postnr": "5382",
+ "poststed": "Skogsvåg",
+ "epost": "post@automobilselskabet.no",
+ "orgnr": "916765371",
+ "etablert": 2015,
+ "modul": "",
+ "lead": "Kjøp, salg og service av bil på Sotra. Se bilene, spør om en bil eller bestill verkstedtime.",
+ "tjenester": [
+  [
+   "Bruktbil",
+   "Spør om bilene vi har inne, og avtal visning.",
+   "bil-1"
+  ],
+  [
+   "Innbytte",
+   "Ta med bilen din, så gir vi deg et tilbud.",
+   "bil-4"
+  ],
+  [
+   "Service",
+   "Service og verkstedtjenester på bilen din.",
+   "skade-5"
+  ],
+  [
+   "Bildeler",
+   "Deler til bilen, skaffet raskt.",
+   "skade-3"
+  ]
+ ],
+ "steder": [
+  "Skogsvåg",
+  "Straume",
+  "Ågotnes",
+  "Bergen",
+  "Fjell",
+  "Austevoll"
+ ]
+}

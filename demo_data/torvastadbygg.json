@@ -1,0 +1,24 @@
+{
+ "slug": "torvastadbygg",
+ "navn": "Torvastad Bygg AS",
+ "kort": "Torvastad Bygg",
+ "bransje": "handverk",
+ "yrke": "Tømrer",
+ "sted": "Torvastad",
+ "region": "Karmøy og Haugesund",
+ "adresse": "Kvednahaugvegen 15",
+ "postnr": "4260",
+ "poststed": "Torvastad",
+ "epost": "post@torvastadbygg.no",
+ "orgnr": "813207222",
+ "etablert": 2014,
+ "lead": "Tømrerarbeid fra Torvastad. Nybygg og trekonstruksjoner for huseiere og byggherrer på Karmøy og i Haugesund.",
+ "steder": [
+  "Torvastad",
+  "Kopervik",
+  "Åkrehamn",
+  "Haugesund",
+  "Avaldsnes",
+  "Tysvær"
+ ]
+}

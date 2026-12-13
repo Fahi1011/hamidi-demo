@@ -1,0 +1,25 @@
+{
+ "slug": "sunnfjordba",
+ "navn": "Sunnfjord Byggallians AS",
+ "kort": "Sunnfjord Byggallians",
+ "bransje": "handverk",
+ "yrke": "Byggefirma",
+ "sted": "Førde",
+ "region": "Sunnfjord",
+ "adresse": "Einevegen 40",
+ "postnr": "6819",
+ "poststed": "Førde",
+ "epost": "post@sunnfjordba.no",
+ "orgnr": "928952274",
+ "etablert": 2022,
+ "lead": "Nybygg, påbygg og rehabilitering i Sunnfjord. Ett firma å forholde seg til fra plan til ferdig bygg.",
+ "steder": [
+  "Førde",
+  "Florø",
+  "Naustdal",
+  "Askvoll",
+  "Jølster",
+  "Gaular"
+ ],
+ "hero_foto": "fjord-hus"
+}

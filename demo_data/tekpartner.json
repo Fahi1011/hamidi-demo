@@ -1,0 +1,86 @@
+{
+ "slug": "tekpartner",
+ "navn": "Teknisk Servicepartner AS",
+ "kort": "Teknisk Servicepartner",
+ "bransje": "handverk",
+ "yrke": "Ventilasjon, varme og kjøling",
+ "sted": "Fjerdingby",
+ "region": "Rælingen og Romerike",
+ "adresse": "Nedre Rælingsveg 261",
+ "postnr": "2008",
+ "poststed": "Fjerdingby",
+ "epost": "service@tekpartner.no",
+ "orgnr": "834135612",
+ "etablert": 2024,
+ "farge": {
+  "acc": "#2f7df6",
+  "acc2": "#7fb0ff",
+  "dark": "#0d1420",
+  "bg": "#eef1f5"
+ },
+ "h1": [
+  "Riktig inneklima,",
+  "<s>hele året.</s>"
+ ],
+ "lead": "Installasjon og service på ventilasjon, varme, kjøling og automasjon. For boliger, borettslag og næringsbygg.",
+ "tjenester": [
+  [
+   "Ventilasjon",
+   "Installasjon og service på ventilasjonsanlegg.",
+   "termo-2"
+  ],
+  [
+   "Varme",
+   "Varmeanlegg som gir jevn varme og lavere strømregning.",
+   "varmepumpe"
+  ],
+  [
+   "Kjøling",
+   "Kjøleanlegg som holder temperaturen nede.",
+   "termo-4"
+  ],
+  [
+   "Automasjon",
+   "Styring som får anleggene til å jobbe sammen.",
+   "auto-3"
+  ]
+ ],
+ "steder": [
+  "Fjerdingby",
+  "Lillestrøm",
+  "Lørenskog",
+  "Strømmen",
+  "Skjetten",
+  "Oslo"
+ ],
+ "hero_foto": "termo-1",
+ "galleri": [
+  "termo-3",
+  "termo-5",
+  "auto-5",
+  "termo-6",
+  "varmepumpe"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på anlegget og hører hva du trenger.",
+   "termo-1"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud med pris og tidsplan.",
+   "termo-3"
+  ],
+  [
+   "Installasjon",
+   "Anlegget monteres og innreguleres.",
+   "termo-5"
+  ],
+  [
+   "Service",
+   "Fast service holder anlegget i gang.",
+   "termo-6"
+  ]
+ ]
+}

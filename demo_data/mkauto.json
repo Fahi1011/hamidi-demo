@@ -1,0 +1,46 @@
+{
+ "slug": "mkauto",
+ "navn": "M&K Auto AS",
+ "kort": "M&K Auto",
+ "bransje": "bilverksted",
+ "yrke": "Bilverksted",
+ "sted": "Oppaker",
+ "region": "Nes og Romerike",
+ "adresse": "Industrivegen 28",
+ "postnr": "2166",
+ "poststed": "Oppaker",
+ "epost": "post@mkauto.no",
+ "orgnr": "925559865",
+ "etablert": 2020,
+ "lead": "Bilverksted på Oppaker. Reparasjon, bildeler og bruktbil, samlet på ett sted.",
+ "tjenester": [
+  [
+   "Reparasjon",
+   "Bremser, clutch, eksos og feilsøking.",
+   "skade-3"
+  ],
+  [
+   "Service",
+   "Service etter fabrikkens program.",
+   "skade-5"
+  ],
+  [
+   "EU-kontroll",
+   "Vi retter feilene, så bilen går gjennom.",
+   "pleie-8"
+  ],
+  [
+   "Bruktbil",
+   "Spør oss om bilene vi har til salgs.",
+   "bil-1"
+  ]
+ ],
+ "steder": [
+  "Oppaker",
+  "Årnes",
+  "Kongsvinger",
+  "Jessheim",
+  "Sørumsand",
+  "Eidsvoll"
+ ]
+}

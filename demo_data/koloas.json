@@ -1,0 +1,81 @@
+{
+ "slug": "koloas",
+ "navn": "Kolo AS",
+ "kort": "Kolo",
+ "bransje": "handverk",
+ "yrke": "Flis, mur og mikrosement",
+ "sted": "Moss",
+ "region": "Moss og Østfold",
+ "adresse": "Værlebakken 14B",
+ "postnr": "1525",
+ "poststed": "Moss",
+ "epost": "post@koloas.no",
+ "orgnr": "919290994",
+ "etablert": 2017,
+ "ansatte": 6,
+ "h1": [
+  "Flis og mur,",
+  "<s>lagt riktig.</s>"
+ ],
+ "lead": "Muring, flislegging og mikrosement i Moss. For bad, kjøkken og andre rom som skal pusses opp.",
+ "tjenester": [
+  [
+   "Flislegging",
+   "Gulv og vegger på bad, kjøkken og gang.",
+   "bad-2"
+  ],
+  [
+   "Mikrosement",
+   "Sømløse flater uten fuger på gulv og vegg.",
+   "bad-4"
+  ],
+  [
+   "Muring",
+   "Murarbeid inne og ute.",
+   "mur-hand1"
+  ],
+  [
+   "Oppussing",
+   "Hjelp med resten av oppussingen også.",
+   "bad-5"
+  ]
+ ],
+ "steder": [
+  "Moss",
+  "Rygge",
+  "Råde",
+  "Vestby",
+  "Son",
+  "Fredrikstad"
+ ],
+ "hero_foto": "bad-1",
+ "galleri": [
+  "bad-3",
+  "mur-hand2",
+  "bad-5",
+  "teglvegg",
+  "bad-2"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på jobben og avklarer underlag og materialer.",
+   "mur-hand1"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud med pris og tidsplan.",
+   "mur-blokk"
+  ],
+  [
+   "Arbeid",
+   "Muring og flis gjøres i riktig rekkefølge.",
+   "mur-hand2"
+  ],
+  [
+   "Ferdig",
+   "Vi går gjennom jobben med deg og rydder etter oss.",
+   "stein-mur"
+  ]
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "spyle",
+ "navn": "Agder Rørspyling AS",
+ "kort": "Agder Rørspyling",
+ "bransje": "handverk",
+ "yrke": "Rørspyling og rørinspeksjon",
+ "sted": "Søgne",
+ "region": "Kristiansand og Agder",
+ "adresse": "Lonelia 70",
+ "postnr": "4642",
+ "poststed": "Søgne",
+ "epost": "post@spyle.no",
+ "orgnr": "913245822",
+ "etablert": 2014,
+ "farge": {
+  "acc": "#1f9e8f",
+  "acc2": "#5fd0c2",
+  "dark": "#0e1a1c",
+  "bg": "#edf2f1"
+ },
+ "h1": [
+  "Tette rør?",
+  "<s>Vi spyler.</s>"
+ ],
+ "lead": "Rørspyling, rørinspeksjon og rørfornying i Agder. For huseiere, borettslag og bedrifter.",
+ "cta": "Bestill spyling",
+ "skjema": "Bestill spyling",
+ "tjenester": [
+  [
+   "Rørspyling",
+   "Tette avløp og sluk åpnes med høytrykk.",
+   "vannsprut"
+  ],
+  [
+   "Rørinspeksjon",
+   "Kamera i røret viser hva som er galt.",
+   "ror-arbeid"
+  ],
+  [
+   "Rørfornying",
+   "Gamle rør fornyes uten å grave opp.",
+   "ror-vegg"
+  ],
+  [
+   "Forebygging",
+   "Jevnlig spyling hindrer nye stopp.",
+   "vanndrape"
+  ]
+ ],
+ "steder": [
+  "Søgne",
+  "Kristiansand",
+  "Vennesla",
+  "Lillesand",
+  "Songdalen",
+  "Mandal"
+ ],
+ "hero_foto": "vannsprut",
+ "galleri": [
+  "ror-kobber-mork",
+  "vanndrape2",
+  "ror-ventil",
+  "dusj-vann",
+  "ror-vegg"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på jobben og hører hva du trenger.",
+   "ror-arbeid"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud før vi starter.",
+   "ror-fordeler"
+  ],
+  [
+   "Arbeid",
+   "Rørene legges og tettes riktig fra start.",
+   "ror-kobber"
+  ],
+  [
+   "Ferdig",
+   "Vi tester, rydder og leverer dokumentasjon.",
+   "ror-kran"
+  ]
+ ]
+}

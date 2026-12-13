@@ -1,0 +1,24 @@
+{
+ "slug": "megafix",
+ "navn": "Megafix Bilverksted AS",
+ "kort": "Megafix",
+ "bransje": "bilverksted",
+ "yrke": "Bilverksted",
+ "sted": "Sandnes",
+ "region": "Sandnes og Jæren",
+ "adresse": "Håholen 7",
+ "postnr": "4313",
+ "poststed": "Sandnes",
+ "epost": "post@megafix.as",
+ "orgnr": "920411053",
+ "etablert": 2018,
+ "lead": "Bilverksted i Sandnes. Service, reparasjon og EU-kontroll, og du får vite hva det koster før vi starter.",
+ "steder": [
+  "Sandnes",
+  "Stavanger",
+  "Sola",
+  "Klepp",
+  "Gjesdal",
+  "Bryne"
+ ]
+}

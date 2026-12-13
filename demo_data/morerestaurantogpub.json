@@ -1,0 +1,26 @@
+{
+ "slug": "morerestaurantogpub",
+ "navn": "Møre Restaurant & Pub AS",
+ "kort": "Møre Restaurant & Pub",
+ "bransje": "servering",
+ "yrke": "Restaurant og pub",
+ "sted": "Ålesund",
+ "region": "Ålesund sentrum",
+ "adresse": "Kirkegata 1",
+ "postnr": "6004",
+ "poststed": "Ålesund",
+ "epost": "post@morerestaurantogpub.no",
+ "orgnr": "920713475",
+ "etablert": 2018,
+ "ansatte": 29,
+ "modul": "",
+ "lead": "Restaurant og pub i Kirkegata i Ålesund sentrum. Mat, øl og vin, enten du kommer for middag eller en kveld med venner.",
+ "steder": [
+  "Ålesund sentrum",
+  "Kirkegata",
+  "Brosundet",
+  "Aspøya",
+  "Nørvøya",
+  "Hessa"
+ ]
+}

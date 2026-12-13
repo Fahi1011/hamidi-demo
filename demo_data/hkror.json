@@ -1,0 +1,86 @@
+{
+ "slug": "hkror",
+ "navn": "HK Rør AS",
+ "kort": "HK Rør",
+ "bransje": "handverk",
+ "yrke": "Rørlegger",
+ "sted": "Kristiansand",
+ "region": "Kristiansand og Agder",
+ "adresse": "Fjellroveien 3B",
+ "postnr": "4628",
+ "poststed": "Kristiansand",
+ "epost": "post@hkror.no",
+ "orgnr": "921064039",
+ "etablert": 2018,
+ "farge": {
+  "acc": "#1f9e8f",
+  "acc2": "#5fd0c2",
+  "dark": "#0e1a1c",
+  "bg": "#edf2f1"
+ },
+ "h1": [
+  "Rørlegger",
+  "<s>som kommer.</s>"
+ ],
+ "lead": "Rørleggerarbeid i Kristiansand. Bolig og industri, service og vedlikehold av VVS.",
+ "tjenester": [
+  [
+   "Bad",
+   "Rør til nytt bad, sluk og blandebatterier.",
+   "dusj-straale"
+  ],
+  [
+   "Bolig",
+   "Vann og avløp i nye og gamle boliger.",
+   "ror-vegg"
+  ],
+  [
+   "Industri",
+   "Rørlegging i næringsbygg og industri.",
+   "ror-sveis"
+  ],
+  [
+   "Service",
+   "Lekkasjer, tette avløp og vedlikehold.",
+   "ror-kran"
+  ]
+ ],
+ "steder": [
+  "Kristiansand",
+  "Vennesla",
+  "Søgne",
+  "Lillesand",
+  "Birkeland",
+  "Songdalen"
+ ],
+ "hero_foto": "ror-kobber-mork",
+ "galleri": [
+  "ror-kobber-mork",
+  "ror-ventil",
+  "ror-vegg",
+  "ror-sveis",
+  "messingkran"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på jobben og hører hva du trenger.",
+   "ror-arbeid"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud før vi starter.",
+   "ror-fordeler"
+  ],
+  [
+   "Arbeid",
+   "Rørene legges og tettes riktig fra start.",
+   "ror-kobber"
+  ],
+  [
+   "Ferdig",
+   "Vi tester, rydder og leverer dokumentasjon.",
+   "ror-kran"
+  ]
+ ]
+}

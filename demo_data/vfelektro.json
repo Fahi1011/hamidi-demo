@@ -1,0 +1,86 @@
+{
+ "slug": "vfelektro",
+ "navn": "VF Elektro AS",
+ "kort": "VF Elektro",
+ "bransje": "handverk",
+ "yrke": "Elektriker",
+ "sted": "Gan",
+ "region": "Lillestrøm og Romerike",
+ "adresse": "Dalheimveien 30",
+ "postnr": "1903",
+ "poststed": "Gan",
+ "epost": "post@vf-elektro.no",
+ "orgnr": "918424105",
+ "etablert": 2017,
+ "farge": {
+  "acc": "#2f7df6",
+  "acc2": "#7fb0ff",
+  "dark": "#0d1420",
+  "bg": "#eef1f5"
+ },
+ "h1": [
+  "Strøm du kan",
+  "<s>stole på.</s>"
+ ],
+ "lead": "Elektrisk installasjonsarbeid fra Gan. For boliger, hytter og bedrifter på Romerike.",
+ "tjenester": [
+  [
+   "Installasjon",
+   "Nye kurser, stikkontakter og lys etter forskriftene.",
+   "auto-2"
+  ],
+  [
+   "Feilsøking",
+   "Vi finner feilen og retter den.",
+   "auto-4"
+  ],
+  [
+   "Sikringsskap",
+   "Oppgradering med jordfeilbrytere og overspenningsvern.",
+   "auto-6"
+  ],
+  [
+   "Elbillader",
+   "Lader montert riktig og trygt hjemme.",
+   "auto-5"
+  ]
+ ],
+ "steder": [
+  "Gan",
+  "Fetsund",
+  "Lillestrøm",
+  "Sørumsand",
+  "Enebakk",
+  "Lørenskog"
+ ],
+ "hero_foto": "auto-1",
+ "galleri": [
+  "auto-3",
+  "auto-5",
+  "auto-7",
+  "auto-1",
+  "auto-8"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på anlegget og hører hva du trenger.",
+   "auto-2"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud med pris og tidsplan.",
+   "auto-4"
+  ],
+  [
+   "Installasjon",
+   "Arbeidet gjøres etter gjeldende forskrifter.",
+   "auto-6"
+  ],
+  [
+   "Ferdig",
+   "Du får samsvarserklæring og dokumentasjon.",
+   "auto-8"
+  ]
+ ]
+}

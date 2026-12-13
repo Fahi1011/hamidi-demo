@@ -1,0 +1,86 @@
+{
+ "slug": "mjelstadmur",
+ "navn": "Mjelstad Mur & Flis AS",
+ "kort": "Mjelstad Mur & Flis",
+ "bransje": "handverk",
+ "yrke": "Murer",
+ "sted": "Hylkje",
+ "region": "Bergen",
+ "adresse": "Hylkjeflaten 40",
+ "postnr": "5109",
+ "poststed": "Hylkje",
+ "epost": "post@mjelstadmur.no",
+ "orgnr": "923550127",
+ "etablert": 2019,
+ "farge": {
+  "acc": "#c2562d",
+  "acc2": "#e48a64",
+  "dark": "#1d1613",
+  "bg": "#f2ece6"
+ },
+ "h1": [
+  "Mur og stein",
+  "<s>som varer.</s>"
+ ],
+ "lead": "Mur, naturstein, piper og flis fra Hylkje. For huseiere og byggherrer i Bergen.",
+ "tjenester": [
+  [
+   "Mur",
+   "Grunnmur, vegger og murarbeid ute og inne.",
+   "mur-blokk"
+  ],
+  [
+   "Naturstein",
+   "Murer og trapper i stein.",
+   "stein-mur"
+  ],
+  [
+   "Piper",
+   "Pipe og ildsted, murt og rehabilitert.",
+   "pipe"
+  ],
+  [
+   "Flis",
+   "Flis på bad, kjøkken og gang.",
+   "bad-2"
+  ]
+ ],
+ "steder": [
+  "Hylkje",
+  "Åsane",
+  "Bergen sentrum",
+  "Arna",
+  "Osterøy",
+  "Fana"
+ ],
+ "hero_foto": "stein-mur",
+ "galleri": [
+  "mur-hand1",
+  "stein-trapp",
+  "pipe",
+  "teglvegg",
+  "bad-3"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på jobben og avklarer underlag og materialer.",
+   "mur-hand1"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud med pris og tidsplan.",
+   "mur-blokk"
+  ],
+  [
+   "Arbeid",
+   "Muring og flis gjøres i riktig rekkefølge.",
+   "mur-hand2"
+  ],
+  [
+   "Ferdig",
+   "Vi går gjennom jobben med deg og rydder etter oss.",
+   "stein-mur"
+  ]
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "byggmesterfonn",
+ "navn": "Byggmester Peter Meland Fonn AS",
+ "kort": "Byggmester Fonn",
+ "bransje": "handverk",
+ "yrke": "Tømrer",
+ "sted": "Saltnes",
+ "region": "Råde og Østfold",
+ "adresse": "Liljeveien 5",
+ "postnr": "1642",
+ "poststed": "Saltnes",
+ "epost": "post@byggmesterfonn.no",
+ "orgnr": "916016964",
+ "etablert": 2015,
+ "lead": "Tømrerarbeid fra Saltnes. Nybygg, tilbygg og oppussing for huseiere i Råde og Østfold.",
+ "steder": [
+  "Saltnes",
+  "Råde",
+  "Rygge",
+  "Moss",
+  "Fredrikstad",
+  "Sarpsborg"
+ ]
+}

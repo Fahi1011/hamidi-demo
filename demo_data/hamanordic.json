@@ -1,0 +1,47 @@
+{
+ "slug": "hamanordic",
+ "navn": "Hama Nordic AS",
+ "kort": "Hama Nordic",
+ "bransje": "handverk",
+ "yrke": "Vedlikehold og rehabilitering",
+ "sted": "Gardermoen",
+ "region": "Ullensaker og Romerike",
+ "adresse": "Sogndalsvegen 13",
+ "postnr": "2060",
+ "poststed": "Gardermoen",
+ "epost": "post@hamanordic.no",
+ "orgnr": "935539927",
+ "etablert": 2025,
+ "ansatte": 7,
+ "lead": "Vedlikehold og rehabilitering av bygninger på Romerike. For huseiere, borettslag og næringsbygg.",
+ "tjenester": [
+  [
+   "Rehabilitering",
+   "Oppussing av rom, fasader og hele bygg.",
+   "bygg-3"
+  ],
+  [
+   "Vedlikehold",
+   "Faste og enkeltstående jobber som holder bygget i stand.",
+   "bygg-8"
+  ],
+  [
+   "Fasade",
+   "Kledning, maling og utbedring av fasaden.",
+   "bygg-5"
+  ],
+  [
+   "Små jobber",
+   "Det som skal fikses, uten lang ventetid.",
+   "bygg-1"
+  ]
+ ],
+ "steder": [
+  "Gardermoen",
+  "Jessheim",
+  "Kløfta",
+  "Nannestad",
+  "Eidsvoll",
+  "Lillestrøm"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "lovbergbygg",
+ "navn": "Løvberg Bygg og Eiendom AS",
+ "kort": "Løvberg Bygg",
+ "bransje": "handverk",
+ "yrke": "Snekker",
+ "sted": "Gjerdrum",
+ "region": "Gjerdrum og Romerike",
+ "adresse": "Brådalsgutua 20",
+ "postnr": "2022",
+ "poststed": "Gjerdrum",
+ "epost": "firmapost@lovbergbyggeiendom.no",
+ "orgnr": "913307801",
+ "etablert": 2014,
+ "ansatte": 5,
+ "lead": "Snekkertjenester fra Gjerdrum. Oppussing, tilbygg og små jobber for huseiere på Romerike.",
+ "steder": [
+  "Gjerdrum",
+  "Jessheim",
+  "Kløfta",
+  "Nittedal",
+  "Lillestrøm",
+  "Nannestad"
+ ]
+}

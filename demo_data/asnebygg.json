@@ -1,0 +1,47 @@
+{
+ "slug": "asnebygg",
+ "navn": "Asne Bygg AS",
+ "kort": "Asne Bygg",
+ "bransje": "handverk",
+ "yrke": "Byggtjenester",
+ "sted": "Oslo",
+ "region": "Oslo",
+ "adresse": "Nyjordstubben 53",
+ "postnr": "1275",
+ "poststed": "Oslo",
+ "epost": "post@asnebyggas.no",
+ "orgnr": "920273572",
+ "etablert": 2018,
+ "ansatte": 9,
+ "lead": "Fasadeoppussing, flislegging og maling i Oslo. For huseiere og borettslag som skal pusse opp.",
+ "tjenester": [
+  [
+   "Fasade",
+   "Oppussing av fasaden, så huset holder seg.",
+   "bygg-5"
+  ],
+  [
+   "Flislegging",
+   "Bad, kjøkken og gang.",
+   "bad-2"
+  ],
+  [
+   "Maling",
+   "Inne og ute, gjort ordentlig.",
+   "bygg-3"
+  ],
+  [
+   "Små jobber",
+   "Det som skal fikses, uten lang ventetid.",
+   "bygg-8"
+  ]
+ ],
+ "steder": [
+  "Oslo",
+  "Holmlia",
+  "Mortensrud",
+  "Lambertseter",
+  "Nordstrand",
+  "Ski"
+ ]
+}
