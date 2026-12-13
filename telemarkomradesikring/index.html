@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telemark Områdesikring AS – Autovern, rekkverk og områdesikring i Skien (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Telemark Områdesikring AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#101418">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff5b14'/%3E%3Cpath d='M5 13h22v6H5z' fill='%23101418'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#eeede8;--bg2:#e2e0d8;--ink:#101418;--mut:#585c60;--mut2:#959a9f;--dark:#101418;--dark2:#191e23;--dark3:#242a30;
+--acc:#ff5b14;--acc2:#ff8a4d;--accink:#fff;--line:rgba(16,20,24,.13);
+--disp:'Barlow Condensed',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+.logo{font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:21px}
+h2{font-weight:700;text-transform:uppercase;letter-spacing:-.01em;font-size:clamp(44px,6vw,92px);line-height:.92}
+h2 .s{text-transform:none;font-weight:400;letter-spacing:-.01em}
+
+/* preloader: chevron-merker */
+#laster .chev{display:flex;gap:10px}
+#laster .chev i{width:34px;height:54px;background:var(--acc);clip-path:polygon(0 0,55% 0,100% 50%,55% 100%,0 100%,45% 50%);opacity:.15;animation:chv 1s ease-in-out infinite}
+#laster .chev i:nth-child(2){animation-delay:.15s}#laster .chev i:nth-child(3){animation-delay:.3s}#laster .chev i:nth-child(4){animation-delay:.45s}
+@keyframes chv{40%{opacity:1}}
+
+/* hero */
+.hero{position:relative;height:100vh;min-height:720px;max-height:1100px;color:#fff;overflow:hidden;background:var(--dark);isolation:isolate}
+.hero .bg{position:absolute;inset:-4% 0 0;z-index:-2;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 2.6s var(--ease)}
+.klar .bg img{transform:scale(1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(16,20,24,.65),rgba(16,20,24,.1) 35%,rgba(16,20,24,.4) 62%,rgba(16,20,24,.97)),linear-gradient(90deg,rgba(16,20,24,.6),transparent 60%)}
+.hero .inn{position:absolute;left:0;right:0;bottom:0;padding-bottom:90px}
+.kicker{color:var(--acc2)}
+h1{font-family:var(--disp);font-weight:800;font-size:clamp(60px,11vw,180px);line-height:.84;letter-spacing:-.01em;text-transform:uppercase;margin:20px 0 26px}
+h1 .s{text-transform:none;font-weight:400;color:var(--acc);letter-spacing:-.02em}
+.hero .nede{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.hero .lead{font-size:19px;color:#d9dcdf;max-width:480px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+/* autovern som tegnes over hero-bunnen */
+.vern{position:absolute;left:0;right:0;bottom:0;height:60px;z-index:1;pointer-events:none}
+.vern .bjelke{position:absolute;left:0;bottom:24px;height:20px;width:100%;background:linear-gradient(180deg,#d8dde2,#8a939b 45%,#c7cdd3 55%,#6f7880);clip-path:inset(0 100% 0 0);transition:clip-path 2.2s var(--ease2) .4s;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.klar .vern .bjelke{clip-path:inset(0 0 0 0)}
+.vern .stolper{position:absolute;left:0;right:0;bottom:0;height:44px;background:repeating-linear-gradient(90deg,transparent 0 118px,#5d656c 118px 126px);clip-path:inset(0 100% 0 0);transition:clip-path 2.2s var(--ease2) .2s}
+.klar .vern .stolper{clip-path:inset(0 0 0 0)}
+.stripe dd{font-weight:600;font-size:30px}
+.stripe dd .s{color:var(--acc2);font-size:26px}
+
+/* chevronband */
+.band{background:var(--acc);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0;font:700 26px var(--disp);text-transform:uppercase;letter-spacing:.04em}
+.band .spor{display:inline-flex;gap:40px;animation:rull 30s linear infinite}
+.band span{display:inline-flex;align-items:center;gap:40px}
+.band i{width:16px;height:22px;background:#fff;clip-path:polygon(0 0,55% 0,100% 50%,55% 100%,0 100%,45% 50%)}
+@keyframes rull{to{transform:translateX(-50%)}}
+
+/* tverrsnitt */
+.snittv{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+.tegning{position:relative;background:var(--dark2);border:1px solid var(--lined);border-radius:calc(var(--r)*1.3);padding:26px;overflow:hidden}
+.tegning svg{width:100%;height:auto;display:block}
+.hot{cursor:pointer}
+.hot circle.p1{fill:var(--acc);transition:r .3s}
+.hot circle.p2{fill:none;stroke:var(--acc);stroke-width:2;animation:puls 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.hot.aktiv circle.p1{fill:#fff}
+.hot text{font:700 13px var(--disp);letter-spacing:.06em;fill:#101418}
+@keyframes puls{0%{transform:scale(.6);opacity:1}100%{transform:scale(2.2);opacity:0}}
+.del{opacity:.55;transition:opacity .4s}
+.del.aktiv{opacity:1}
+.info{min-height:300px}
+.info .n{font:700 15px var(--disp);color:var(--acc2);letter-spacing:.12em}
+.info h3{font:700 46px/1 var(--disp);text-transform:uppercase;margin:10px 0 16px}
+.info p{color:var(--mut2);max-width:44ch}
+.info ul{list-style:none;margin-top:20px;display:grid;gap:8px}
+.info li{display:flex;gap:12px;align-items:center;color:#dfe2e5}
+.info li::before{content:"";width:10px;height:14px;background:var(--acc);clip-path:polygon(0 0,55% 0,100% 50%,55% 100%,0 100%,45% 50%);flex:none}
+.fade-inn{animation:fi .5s var(--ease)}
+@keyframes fi{from{opacity:0;transform:translateY(12px)}}
+.knapper{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.knapper button{padding:10px 16px;border-radius:100px;border:1px solid rgba(255,255,255,.18);font-size:14px;color:#ccc;transition:all .3s}
+.knapper button.p{background:var(--acc);border-color:var(--acc);color:#fff}
+
+/* galleri */
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:300px 300px;gap:14px}
+.gal figure{position:relative;border-radius:18px;overflow:hidden}
+.gal figure:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+
+/* HMS */
+.hms{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.hms>div{border:1px solid var(--line);border-radius:var(--r);padding:34px 30px;background:#fff;position:relative;overflow:hidden}
+.hms>div::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;background:repeating-linear-gradient(-45deg,var(--acc) 0 12px,transparent 12px 24px);opacity:.12;border-radius:50%}
+.hms b{font:700 54px/1 var(--disp);color:var(--acc)}
+.hms h4{font:700 26px var(--disp);text-transform:uppercase;margin:14px 0 8px}
+.hms p{color:var(--mut);font-size:16px}
+
+@media (max-width:980px){
+  .hero{min-height:680px;height:92vh}.hero .lead{font-size:17px}
+  .snittv{grid-template-columns:1fr;gap:34px}.info{min-height:auto}
+  .tegning{padding:12px}
+  .gal{grid-template-columns:1fr 1fr;grid-template-rows:220px 160px 160px}
+  .gal figure:first-child{grid-column:span 2;grid-row:auto}
+  .hms{grid-template-columns:1fr}
+  .info h3{font-size:38px}
+}
+.hero .kicker{text-shadow:0 1px 14px rgba(0,0,0,.75),0 0 2px rgba(0,0,0,.5)}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="chev"><i></i><i></i><i></i><i></i></div><div class="navn">TELEMARK OMRÅDESIKRING</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Telemark Områdesikring AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#ff5b14"/><path d="M6 15h26v8H6z" fill="#fff"/><path d="M10 23v8M28 23v8" stroke="#fff" stroke-width="3"/></svg><span>Telemark Områdesikring<small>Autovern · Rekkverk · Anlegg</small></span></a>
+  <div class="menu"><a href="#tjenester">Tjenester</a><a href="#snitt">Slik sikrer vi</a><a href="#hms">HMS</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="tel:+4795771851"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>957 71 851</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#tjenester"><span>01</span>Tjenester</a><a class="st" href="#snitt"><span>02</span>Slik sikrer vi</a><a class="st" href="#hms"><span>03</span>HMS</a><a class="st" href="#kontakt"><span>04</span>Kontakt</a></div><div class="bunn">957 71 851<br>post@telemarkomradesikring.no<br>Rødmyrjordet 6, Skien</div></div>
+
+<header class="hero" id="top">
+  <div class="bg"><img src="../assets/foto/vei-9.jpg" alt="" fetchpriority="high"></div>
+  <div class="inn"><div class="wrap">
+    <span class="kicker fade"><i></i>Entreprenør i Skien siden 2013</span>
+    <h1><span class="l"><span>Sikkert</span></span><span class="l"><span>langs <span class="s">veien.</span></span></span></h1>
+    <div class="nede">
+      <p class="lead fade">Autovern, brorekkverk, gjerder og betongservice for vegeiere, kommuner og entreprenører i Telemark. Montert etter krav, levert til avtalt tid.</p>
+      <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Be om tilbud <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#snitt">Se hva vi sikrer</a></div>
+    </div>
+  </div></div>
+  <div class="vern"><div class="stolper"></div><div class="bjelke"></div></div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Etablert</dt><dd>2013</dd></div><div><dt>Base</dt><dd>Skien, <span class="s">Telemark</span></dd></div><div><dt>Ansatte</dt><dd><span data-til="11">11</span></dd></div><div><dt>Org.nr.</dt><dd>911 874 725</dd></div>
+</div></div>
+<div class="band" aria-hidden="true"><div class="spor"><span>Autovern<i></i>Brorekkverk<i></i>Områdesikring<i></i>Gjerder<i></i>Betongservice<i></i>Mekanisk arbeid<i></i></span><span>Autovern<i></i>Brorekkverk<i></i>Områdesikring<i></i>Gjerder<i></i>Betongservice<i></i>Mekanisk arbeid<i></i></span></div></div>
+
+<section class="seksjon" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Tjenester</span><h2 class="rv">Det som holder<br><span class="s">folk trygge.</span></h2></div><p class="rv d1">Fra nytt autovern på riksvei til et sikringsgjerde rundt en byggeplass. Vi tar oppdraget fra befaring til ferdig montert.</p></div>
+  <div class="liste" id="liste">
+    <a href="#kontakt" class="rad2 rv" data-img="vei-3" data-v="Autovern"><span class="nr">01</span><h3>Autovernmontasje</h3><p>Nytt autovern, utskifting og reparasjon etter påkjørsel, langs vei og i kurver.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/vei-3.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="vei-4" data-v="Brorekkverk"><span class="nr">02</span><h3>Brorekkverk</h3><p>Rekkverk på bruer, kulverter og gangveier. Montering og utbedring av eksisterende.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/vei-4.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="vei-7" data-v="Områdesikring"><span class="nr">03</span><h3>Områdesikring og gjerder</h3><p>Sikringsgjerder, porter og avsperring rundt anlegg, tomter og industriområder.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/vei-7.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="vei-5" data-v="Betong"><span class="nr">04</span><h3>Betongservice</h3><p>Fundamenter, kantstein og mindre betongarbeid som hører med til sikringen.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/vei-5.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="vei-8" data-v="Grunnarbeid"><span class="nr">05</span><h3>Mekanisk arbeid</h3><p>Graving, grøfter og grunnarbeid før montering, med egne maskiner.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/vei-8.jpg" alt="" loading="lazy"></div></a>
+  </div>
+</div></section>
+
+<section class="seksjon mork" id="snitt"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Slik sikrer vi</span><h2 class="rv">Trykk på<br><span class="s">veien.</span></h2></div><p class="rv d1">Et tverrsnitt av en typisk veistrekning. Trykk på punktene og se hvilken del vi tar oss av.</p></div>
+  <div class="snittv">
+    <div class="tegning rv" data-cur="stor" data-curtekst="Trykk">
+      <svg viewBox="0 120 720 240" id="tsvg">
+        <defs><linearGradient id="him" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2830"/><stop offset="1" stop-color="#191e23"/></linearGradient>
+        <pattern id="stripe" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="14" fill="#ff5b14"/></pattern></defs>
+        <rect y="120" width="720" height="260" fill="url(#him)"/>
+        <!-- terreng -->
+        <path d="M0 250 L120 250 L160 290 L560 290 L600 250 L720 250 L720 380 L0 380Z" fill="#2b2620"/>
+        <path d="M0 250 L120 250 L160 290 L560 290 L600 250 L720 250" fill="none" stroke="#4a4136" stroke-width="2"/>
+        <!-- grøft / grunnarbeid -->
+        <g class="del" data-d="4"><path d="M40 250 L60 285 L90 285 L110 250Z" fill="#3c342b" stroke="#6b5d4c" stroke-dasharray="4 4"/><circle cx="75" cy="275" r="7" fill="none" stroke="#9aa3ab" stroke-width="3"/></g>
+        <!-- vei -->
+        <rect x="160" y="282" width="400" height="12" fill="#3a4047"/>
+        <g fill="#e9ecef"><rect x="190" y="286" width="40" height="3"/><rect x="270" y="286" width="40" height="3"/><rect x="350" y="286" width="40" height="3"/><rect x="430" y="286" width="40" height="3"/><rect x="510" y="286" width="40" height="3"/></g>
+        <!-- bil -->
+        <g transform="translate(300 252)"><rect x="0" y="10" width="92" height="22" rx="7" fill="#5c6670"/><path d="M16 10 L28 -4 L64 -4 L78 10Z" fill="#7b8691"/><circle cx="20" cy="32" r="8" fill="#101418"/><circle cx="72" cy="32" r="8" fill="#101418"/></g>
+        <!-- autovern høyre -->
+        <g class="del" data-d="0"><rect x="560" y="262" width="5" height="30" fill="#8a939b"/><rect x="600" y="262" width="5" height="30" fill="#8a939b"/><rect x="545" y="262" width="80" height="10" rx="2" fill="#c7cdd3"/></g>
+        <!-- bru med rekkverk venstre-->
+        <g class="del" data-d="1"><rect x="0" y="196" width="150" height="14" fill="#5d656c"/><rect x="30" y="210" width="16" height="40" fill="#4c535a"/><rect x="110" y="210" width="16" height="40" fill="#4c535a"/><g stroke="#c7cdd3" stroke-width="3"><line x1="6" y1="170" x2="144" y2="170"/><line x1="10" y1="170" x2="10" y2="196"/><line x1="40" y1="170" x2="40" y2="196"/><line x1="70" y1="170" x2="70" y2="196"/><line x1="100" y1="170" x2="100" y2="196"/><line x1="130" y1="170" x2="130" y2="196"/></g></g>
+        <!-- gjerde -->
+        <g class="del" data-d="2"><g stroke="#9aa3ab" stroke-width="2"><line x1="640" y1="180" x2="640" y2="250"/><line x1="700" y1="180" x2="700" y2="250"/></g><rect x="640" y="182" width="60" height="66" fill="none" stroke="#6f7880" stroke-width="1"/><path d="M640 182 l60 66 M700 182 l-60 66 M640 204 l40 44 M660 182 l40 44 M700 204 l-40 44 M680 182 l-40 44" stroke="#6f7880" stroke-width="1"/></g>
+        <!-- betong kantstein -->
+        <g class="del" data-d="3"><rect x="150" y="276" width="14" height="18" fill="#b8b4aa"/><rect x="556" y="276" width="14" height="18" fill="#b8b4aa"/><rect x="590" y="286" width="26" height="14" fill="#b8b4aa"/></g>
+        <!-- hotspots -->
+        <g class="hot" data-d="0" transform="translate(585 236)"><circle class="p2" r="12"/><circle class="p1" r="12"/><text x="0" y="5" text-anchor="middle">1</text></g>
+        <g class="hot" data-d="1" transform="translate(75 150)"><circle class="p2" r="12"/><circle class="p1" r="12"/><text x="0" y="5" text-anchor="middle">2</text></g>
+        <g class="hot" data-d="2" transform="translate(670 160)"><circle class="p2" r="12"/><circle class="p1" r="12"/><text x="0" y="5" text-anchor="middle">3</text></g>
+        <g class="hot" data-d="3" transform="translate(163 320)"><circle class="p2" r="12"/><circle class="p1" r="12"/><text x="0" y="5" text-anchor="middle">4</text></g>
+        <g class="hot" data-d="4" transform="translate(75 320)"><circle class="p2" r="12"/><circle class="p1" r="12"/><text x="0" y="5" text-anchor="middle">5</text></g>
+      </svg>
+    </div>
+    <div class="rv d1"><div class="info" id="info"></div>
+      <div class="knapper" id="knapper"><button data-d="0" class="p">Autovern</button><button data-d="1">Brorekkverk</button><button data-d="2">Gjerder</button><button data-d="3">Betong</button><button data-d="4">Grunnarbeid</button></div></div>
+  </div>
+</div></section>
+
+<section class="seksjon"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Fra oppdrag</span><h2 class="rv">Ute i all<br><span class="s">slags vær.</span></h2></div><p class="rv d1">Her kommer bilder fra egne jobber i Telemark. Bildene under er eksempler.</p></div>
+  <div class="gal">
+    <figure class="rv" data-cur="stor"><img src="../assets/foto/vei-2.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/vei-3.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/vei-4.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/vei-8.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/vei-6.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+  </div>
+</div></section>
+
+<section class="seksjon mork" id="hms"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">For oppdragsgivere</span><h2 class="rv">Ryddig fra<br><span class="s">første dag.</span></h2></div><p class="rv d1">Arbeid langs vei krever orden. Slik legger vi opp jobben for byggherre og hovedentreprenør.</p></div>
+  <div class="steg4">
+    <div><span class="n">01</span><h4>Befaring</h4><p>Vi ser på strekningen, grunnen og trafikken før vi priser.</p></div>
+    <div><span class="n">02</span><h4>Tilbud og plan</h4><p>Tydelig pris, fremdrift og plan for arbeidsvarsling.</p></div>
+    <div><span class="n">03</span><h4>Montering</h4><p>Egne folk og maskiner. Trafikken går så fritt som mulig.</p></div>
+    <div><span class="n">04</span><h4>Overlevering</h4><p>Kontroll av ferdig arbeid og dokumentasjon til oppdragsgiver.</p></div>
+  </div>
+</div></section>
+
+<section class="seksjon"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Hvorfor oss</span><h2 class="rv">Lokalt firma,<br><span class="s">egne folk.</span></h2></div></div>
+  <div class="hms">
+    <div class="rv"><b>2013</b><h4>Lang erfaring</h4><p>Over ti år med autovern og sikring på veiene i Telemark.</p></div>
+    <div class="rv d1"><b><span data-til="11">11</span></b><h4>Egne ansatte</h4><p>Faste montører som kjenner utstyret og kravene.</p></div>
+    <div class="rv d2"><b>Skien</b><h4>Kort vei</h4><p>Vi holder til på Rødmyr og er raskt ute i hele fylket.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-bottom:150px"><div class="wrap">
+  <div class="omr rv"><img src="../assets/foto/vei-1.jpg" alt="" loading="lazy">
+    <div class="t"><span class="etikett" style="color:var(--acc2)">Område</span><h2>Hele <span class="s">Telemark.</span></h2><p>Fra Grenland til fjellet. Vi tar oppdrag i hele Telemark og tilgrensende fylker.</p>
+      <div class="steder"><span class="her">Skien</span><span>Porsgrunn</span><span>Bamble</span><span>Notodden</span><span>Bø</span><span>Kragerø</span><span>Seljord</span><span>Vestfold</span></div></div>
+    <div class="radar"><i></i><i></i><i></i><b></b><span>Skien</span></div>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:24px;max-width:340px">Finner du ikke svaret, er det bare å ringe.</p></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Hvem jobber dere for?<i></i></button><div class="svar"><div><p>Vegeiere, kommuner, entreprenører og private bedrifter. Både store kontrakter og mindre jobber.</p></div></div></div>
+    <div class="sp"><button>Reparerer dere skadet autovern?<i></i></button><div class="svar"><div><p>Ja. Vi bytter skadde skinner og stolper etter påkjørsel, og kan rykke ut når det haster.</p></div></div></div>
+    <div class="sp"><button>Kan dere sikre en byggeplass?<i></i></button><div class="svar"><div><p>Ja. Vi setter opp gjerder, porter og avsperring rundt anlegg og tomter.</p></div></div></div>
+    <div class="sp"><button>Hvordan får vi pris?<i></i></button><div class="svar"><div><p>Send beskrivelse, tegninger eller mengdeliste via skjemaet, eller ring. Vi svarer raskt med pris eller forslag til befaring.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Kontakt</span><h2 class="rv">Hva skal<br><span class="s">sikres?</span></h2>
+      <a class="tlf rv d1" href="tel:+4795771851">957 71 851</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@telemarkomradesikring.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@telemarkomradesikring.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Rødmyrjordet 6, 3735 Skien</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 911 874 725</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Send forespørsel</h3><p>Legg ved det du har. Vi tar kontakt så fort vi kan.</p>
+      <span class="lbl">Hva gjelder det?</span>
+      <div class="chips" id="chips"><button type="button" class="p">Autovern</button><button type="button">Brorekkverk</button><button type="button">Områdesikring</button><button type="button">Betong</button><button type="button">Grunnarbeid</button><button type="button">Annet</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn / firma</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><input id="f4" placeholder=" " autocomplete="off"><label for="f4">Sted / strekning</label></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Kort om oppdraget</label></div>
+      <button type="submit" class="btn btn-a send">Send forespørsel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Rødmyrjordet+6,+3735+Skien&z=12&output=embed"></iframe>
+    <div class="nal"><div><b>Telemark Områdesikring AS</b><span>Rødmyrjordet 6, Skien</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Rødmyrjordet+6,+3735+Skien" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#ff5b14"/><path d="M6 15h26v8H6z" fill="#fff"/><path d="M10 23v8M28 23v8" stroke="#fff" stroke-width="3"/></svg><span>Telemark Områdesikring<small>Autovern · Rekkverk · Anlegg</small></span></a><p style="max-width:34ch">Autovern, brorekkverk, gjerder og betongservice i Telemark siden 2013.</p></div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Autovern</a><a href="#tjenester">Brorekkverk</a><a href="#tjenester">Områdesikring</a><a href="#tjenester">Betongservice</a></div>
+    <div><h5>Snarveier</h5><a href="#snitt">Slik sikrer vi</a><a href="#hms">For oppdragsgivere</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4795771851">957 71 851</a><a href="mailto:post@telemarkomradesikring.no">E-post</a><p>Rødmyrjordet 6<br>3735 Skien</p></div>
+  </div>
+  <div class="gigant" style="--gs:15vw">TELEMARK</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Telemark Områdesikring AS · Org.nr. 911 874 725</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="tel:+4795771851">Ring 957 71 851</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Send forespørsel</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+const bg=document.querySelector('.hero .bg');
+Kjerne({nokkel:'tos-sett',loader:1400,ramme:(y,vh)=>{if(y<vh)bg.style.transform=`translateY(${y*.25}px)`}});
+const D=[
+ {t:'Autovern',p:'Skinner og stolper langs veien som tar imot bilen og leder den tilbake, i stedet for ut i terrenget.',l:['Nytt autovern på vei og i kurver','Utskifting av gammelt vern','Reparasjon etter påkjørsel','Endeavslutninger og overganger']},
+ {t:'Brorekkverk',p:'Rekkverk på bruer og kulverter som skal tåle både bil og fotgjenger, festet trygt i konstruksjonen.',l:['Montering på nye bruer','Utbedring av eldre rekkverk','Rekkverk på gang- og sykkelvei']},
+ {t:'Gjerder',p:'Sikringsgjerder og porter som holder folk og dyr unna der de ikke skal være.',l:['Gjerder rundt anlegg og tomter','Porter og bommer','Viltgjerder og midlertidig avsperring']},
+ {t:'Betong',p:'Små betongjobber som gjør at sikringen står støtt i mange år.',l:['Fundamenter for stolper og porter','Kantstein','Mindre støp og reparasjoner']},
+ {t:'Grunnarbeid',p:'Graving og grøfter før montering, med egne maskiner, så vi slipper å vente på andre.',l:['Grøfter og kabeltraseer','Planering og masseutskifting','Klargjøring før montering']}
+];
+const info=document.getElementById('info');
+function vis(i){const d=D[i];info.innerHTML=`<div class="fade-inn"><span class="n">0${i+1} / 05</span><h3>${d.t}</h3><p>${d.p}</p><ul>${d.l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
+ document.querySelectorAll('.hot').forEach(h=>h.classList.toggle('aktiv',+h.dataset.d===i));
+ document.querySelectorAll('.del').forEach(h=>h.classList.toggle('aktiv',+h.dataset.d===i));
+ document.querySelectorAll('#knapper button').forEach(b=>b.classList.toggle('p',+b.dataset.d===i))}
+document.querySelectorAll('.hot,#knapper button').forEach(h=>h.addEventListener('click',()=>vis(+h.dataset.d)));
+vis(0);
+})();
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilpleiesenteret Larvik – Bilpleie, polering og lakkbeskyttelse (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Bilpleiesenteret Larvik AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#09090b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2309090b'/%3E%3Cpath d='M16 5l3 8 8 3-8 3-3 8-3-8-8-3 8-3z' fill='%2342d7ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#eef0f2;--bg2:#e1e4e8;--ink:#09090b;--mut:#5a5f66;--mut2:#8e949c;--dark:#09090b;--dark2:#121317;--dark3:#1c1e23;
+--acc:#42d7ff;--acc2:#9be9ff;--accink:#04141a;--line:rgba(9,9,11,.12);
+--disp:'Unbounded',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+.logo{font-weight:700;font-size:16px;letter-spacing:-.02em}
+h2{font-weight:500;letter-spacing:-.05em;font-size:clamp(38px,5vw,78px);line-height:1}
+h2 .s{font-size:1.1em}
+.etikett{color:#0a8fb3}.mork .etikett{color:var(--acc)}
+h2 .s{color:#0a8fb3}.mork h2 .s{color:var(--acc2)}
+
+/* preloader: glans */
+#laster .ord{font:800 56px var(--disp);letter-spacing:-.04em;position:relative;color:#26282d;overflow:hidden}
+#laster .ord::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#fff 50%,transparent 70%);mix-blend-mode:overlay;transform:translateX(-120%);animation:glans 1.2s var(--ease) .2s forwards}
+#laster .ord span{background:linear-gradient(100deg,#2a2d33 30%,#e8f9ff 50%,#2a2d33 70%);background-size:300% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;animation:glans2 1.3s var(--ease) .1s forwards}
+@keyframes glans2{to{background-position:0 0}}
+
+/* hero */
+.hero{position:relative;height:100vh;min-height:720px;max-height:1100px;color:#fff;overflow:hidden;background:#000;isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform:scale(1.1);transition:transform 2.8s var(--ease);filter:brightness(.9)}
+.klar .bg img{transform:scale(1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 70% 40%,transparent 20%,rgba(0,0,0,.6) 70%),linear-gradient(180deg,rgba(0,0,0,.5),transparent 30%,transparent 55%,rgba(0,0,0,.95))}
+.hero .sveip{position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 40%,rgba(155,233,255,.18) 50%,transparent 60%);background-size:250% 100%;animation:sveip 7s ease-in-out infinite}
+@keyframes sveip{0%{background-position:120% 0}60%,100%{background-position:-40% 0}}
+.hero .inn{position:absolute;left:0;right:0;bottom:0;padding-bottom:60px}
+.kicker{color:var(--acc2)}
+h1{font-family:var(--disp);font-weight:800;font-size:clamp(56px,10vw,168px);line-height:.88;letter-spacing:-.06em;margin:22px 0 28px}
+h1 .krom{background:linear-gradient(180deg,#fff 0%,#cfd6dc 40%,#7f8a94 52%,#e9eef2 64%,#fff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .s{font-weight:400;color:var(--acc);letter-spacing:-.02em}
+.hero .nede{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.hero .lead{font-size:19px;color:#cfd3d8;max-width:470px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.stripe dd{font-family:var(--disp);font-size:21px;font-weight:500;letter-spacing:-.03em}
+.stripe dd .s{color:var(--acc2);font-size:24px}
+
+/* før/etter */
+.fe{position:relative;border-radius:calc(var(--r)*1.4);overflow:hidden;aspect-ratio:16/8.5;cursor:ew-resize;user-select:none;touch-action:pan-y;background:#000}
+.fe img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.fe .for{filter:grayscale(.55) sepia(.35) brightness(.72) contrast(.78) blur(.6px);clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.fe .flekk{position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(120,100,70,.25),transparent 25%),radial-gradient(circle at 35% 70%,rgba(90,80,60,.3),transparent 20%),radial-gradient(circle at 12% 80%,rgba(120,110,90,.2),transparent 18%);clip-path:inset(0 calc(100% - var(--x,50%)) 0 0);pointer-events:none;mix-blend-mode:multiply}
+.fe .linje{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#fff;box-shadow:0 0 20px rgba(66,215,255,.9)}
+.fe .grep{position:absolute;top:50%;left:var(--x,50%);width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#fff;color:#09090b;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.fe .grep svg{width:28px}
+.fe .tag{position:absolute;top:20px;padding:8px 14px;border-radius:100px;font:600 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;background:rgba(0,0,0,.55);color:#fff;backdrop-filter:blur(6px)}
+.fe .tag.v{left:20px}.fe .tag.h{right:20px;background:var(--acc);color:var(--accink)}
+.feinfo{display:flex;justify-content:space-between;gap:20px;margin-top:16px;color:var(--mut2);font-size:14px;flex-wrap:wrap}
+
+/* pakkebygger */
+.bygg{display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:start}
+.kjt{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px 0 34px}
+.kjt button{border:1px solid var(--lined);border-radius:18px;padding:18px 10px 14px;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:14px;color:#cfd3d8;transition:all .3s}
+.kjt button svg{width:56px;height:30px}
+.kjt button.p{border-color:var(--acc);background:rgba(66,215,255,.08);color:#fff}
+.tj{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tj button{text-align:left;border:1px solid var(--lined);border-radius:18px;padding:20px 20px 18px;position:relative;transition:all .35s var(--ease)}
+.tj button b{display:block;font:500 17px var(--disp);letter-spacing:-.03em;color:#fff}
+.tj button span{display:block;color:var(--mut2);font-size:14px;margin-top:6px;line-height:1.45}
+.tj button::after{content:"";position:absolute;right:16px;top:18px;width:22px;height:22px;border-radius:7px;border:1.5px solid rgba(255,255,255,.3);transition:all .3s}
+.tj button.p{border-color:var(--acc);background:linear-gradient(160deg,rgba(66,215,255,.14),rgba(66,215,255,.02))}
+.tj button.p::after{background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2304141a' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat;border-color:var(--acc)}
+.kvit{position:sticky;top:110px;background:linear-gradient(180deg,#16181d,#0e0f12);border:1px solid var(--lined);border-radius:calc(var(--r)*1.2);padding:32px;overflow:hidden}
+.kvit::before{content:"";position:absolute;left:-40%;top:-60%;width:180%;height:100%;background:radial-gradient(ellipse,rgba(66,215,255,.18),transparent 60%);pointer-events:none}
+.kvit h3{font:500 24px var(--disp);letter-spacing:-.03em}
+.kvit .bil{display:flex;align-items:center;gap:12px;margin:18px 0 6px;color:var(--mut2);font-size:14px}
+.kvit .bil b{color:#fff;font-weight:600}
+.kvit ul{list-style:none;margin:16px 0;border-top:1px dashed rgba(255,255,255,.15);padding-top:12px;min-height:120px}
+.kvit li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.06);animation:li .4s var(--ease)}
+.kvit li span{color:var(--mut2);font-size:13px}
+@keyframes li{from{opacity:0;transform:translateX(-10px)}}
+.kvit .tom{color:var(--mut2);font-size:15px;padding:10px 0}
+.kvit .tid{display:flex;justify-content:space-between;align-items:baseline;margin-top:8px}
+.kvit .tid b{font:700 34px var(--disp);letter-spacing:-.04em;color:var(--acc)}
+.kvit small{display:block;color:var(--mut2);font-size:13px;margin-top:8px}
+.kvit .btn{width:100%;justify-content:center;margin-top:20px}
+
+/* galleri */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:260px;gap:14px}
+.gal figure{position:relative;border-radius:18px;overflow:hidden}
+.gal figure:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal figure:nth-child(4){grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+
+@media (max-width:980px){
+  .hero{min-height:680px;height:92vh}.hero .lead{font-size:17px}
+  .fe{aspect-ratio:4/4.2}
+  .bygg{grid-template-columns:1fr}
+  .kjt{grid-template-columns:repeat(2,1fr)}
+  .tj{grid-template-columns:1fr}.rad2>*{min-width:0}.rad2 h3{font-size:22px;overflow-wrap:anywhere}
+  .kvit{position:relative;top:0}
+  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+  .gal figure:nth-child(4){grid-column:auto}
+}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="ord"><span>BILPLEIE</span></div><div class="navn">BILPLEIESENTERET LARVIK</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Bilpleiesenteret Larvik AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#42d7ff"/><path d="M19 7l3.4 8.6L31 19l-8.6 3.4L19 31l-3.4-8.6L7 19l8.6-3.4z" fill="#04141a"/></svg><span>Bilpleiesenteret<small>Larvik</small></span></a>
+  <div class="menu"><a href="#tjenester">Tjenester</a><a href="#for-etter">Før og etter</a><a href="#bestill">Bygg pakken</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="tel:+4790841950"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>908 41 950</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#tjenester"><span>01</span>Tjenester</a><a class="st" href="#for-etter"><span>02</span>Før og etter</a><a class="st" href="#bestill"><span>03</span>Bygg pakken</a><a class="st" href="#kontakt"><span>04</span>Kontakt</a></div><div class="bunn">908 41 950<br>firmapost@tomegil.no<br>Løkka 17, Larvik</div></div>
+
+<header class="hero" id="top">
+  <div class="bg"><img src="../assets/foto/pleie-2.jpg" alt="" fetchpriority="high"></div>
+  <div class="sveip"></div>
+  <div class="inn"><div class="wrap">
+    <span class="kicker fade"><i></i>Bilpleie på Løkka i Larvik</span>
+    <h1><span class="l"><span><span class="krom">Som ny.</span></span></span><span class="l"><span><span class="s">Igjen.</span></span></span></h1>
+    <div class="nede">
+      <p class="lead fade">Vask, polering, lakkrens, lakkbeskyttelse og innvendig rens. For bil, bobil, caravan og båt. Lever bilen skitten, hent den skinnende.</p>
+      <div class="cta fade"><a class="btn btn-a mag" href="#bestill">Bygg din pakke <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#for-etter">Se før og etter</a></div>
+    </div>
+  </div></div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Siden</dt><dd>2014</dd></div><div><dt>Hos oss</dt><dd>Løkka 17, <span class="s">Larvik</span></dd></div><div><dt>Fagfolk</dt><dd><span data-til="9">9</span> ansatte</dd></div><div><dt>Vi tar</dt><dd>Bil · Bobil · Båt</dd></div>
+</div></div>
+
+<section class="seksjon" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Tjenester</span><h2 class="rv">Fra rask vask<br><span class="s">til full behandling.</span></h2></div><p class="rv d1">Velg det bilen trenger, enten det er en rask vask eller full behandling.</p></div>
+  <div class="liste" id="liste">
+    <a href="#bestill" class="rad2 rv" data-img="pleie-7" data-v="Vask"><span class="nr">01</span><h3>Utvendig vask</h3><p>Grundig håndvask med forvask, skum og felger. Tørket uten riper.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/pleie-7.jpg" alt="" loading="lazy"></div></a>
+    <a href="#bestill" class="rad2 rv" data-img="pleie-5" data-v="Interiør"><span class="nr">02</span><h3>Innvendig rens</h3><p>Støvsuging, seterens, dashbord og ruter. Lukt og flekker blir borte.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/pleie-5.jpg" alt="" loading="lazy"></div></a>
+    <a href="#bestill" class="rad2 rv" data-img="pleie-4" data-v="Polering"><span class="nr">03</span><h3>Polering og lakkrens</h3><p>Fjerner riper, matte flater og veisalt, og får glansen tilbake.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/pleie-4.jpg" alt="" loading="lazy"></div></a>
+    <a href="#bestill" class="rad2 rv" data-img="pleie-3" data-v="Beskyttelse"><span class="nr">04</span><h3>Lakkbeskyttelse</h3><p>Voks eller keramisk belegg som gjør bilen lettere å holde ren.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/pleie-3.jpg" alt="" loading="lazy"></div></a>
+    <a href="#bestill" class="rad2 rv" data-img="pleie-9" data-v="Bobil"><span class="nr">05</span><h3>Bobil, caravan og båt</h3><p>Vask, polering og beskyttelse før sesongen eller før vinterlagring.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/pleie-9.jpg" alt="" loading="lazy"></div></a>
+  </div>
+</div></section>
+
+<section class="seksjon mork" id="for-etter"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Før og etter</span><h2 class="rv">Dra og se<br><span class="s">forskjellen.</span></h2></div><p class="rv d1">Her kommer ekte før- og etterbilder fra deres egne jobber. Eksempelet under er en illustrasjon.</p></div>
+  <div class="fe rv" id="fe" data-cur="stor" data-curtekst="Dra">
+    <img src="../assets/foto/pleie-3.jpg" alt="">
+    <img class="for" src="../assets/foto/pleie-3.jpg" alt=""><div class="flekk"></div>
+    <span class="tag v">Før</span><span class="tag h">Etter</span>
+    <div class="linje"></div><div class="grep"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div>
+    <span class="eks">Illustrasjon</span>
+  </div>
+  <div class="feinfo"><span>← Dra i håndtaket</span><span>Polering og lakkrens</span></div>
+</div></section>
+
+<section class="seksjon mork" id="bestill" style="padding-top:0"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Bygg pakken</span><h2 class="rv">Hva trenger<br><span class="s">bilen din?</span></h2></div><p class="rv d1">Velg kjøretøy og behandling, så sender du bestillingen rett til oss. Pris avtales ut fra størrelse og stand.</p></div>
+  <div class="bygg">
+    <div class="rv">
+      <span class="lbl" style="margin-top:0">1. Kjøretøy</span>
+      <div class="kjt" id="kjt">
+        <button class="p" data-n="Personbil"><svg viewBox="0 0 60 30" fill="currentColor"><path d="M6 20 L10 12 Q12 9 16 9 L38 9 Q42 9 46 13 L52 16 Q56 17 56 21 L56 23 L4 23 L4 21 Z"/><circle cx="16" cy="24" r="4.5" fill="#121317" stroke="currentColor" stroke-width="2"/><circle cx="45" cy="24" r="4.5" fill="#121317" stroke="currentColor" stroke-width="2"/></svg>Personbil</button>
+        <button data-n="SUV / varebil"><svg viewBox="0 0 60 30" fill="currentColor"><path d="M4 22 L6 8 Q7 5 11 5 L40 5 Q43 5 46 9 L54 15 Q57 16 57 20 L57 23 L4 23 Z"/><circle cx="16" cy="24" r="5" fill="#121317" stroke="currentColor" stroke-width="2"/><circle cx="45" cy="24" r="5" fill="#121317" stroke="currentColor" stroke-width="2"/></svg>SUV / varebil</button>
+        <button data-n="Bobil / caravan"><svg viewBox="0 0 60 30" fill="currentColor"><path d="M2 23 L2 4 Q2 2 5 2 L44 2 Q47 2 48 5 L50 11 L56 15 Q58 16 58 19 L58 23 Z"/><circle cx="14" cy="24" r="4.5" fill="#121317" stroke="currentColor" stroke-width="2"/><circle cx="47" cy="24" r="4.5" fill="#121317" stroke="currentColor" stroke-width="2"/></svg>Bobil / caravan</button>
+        <button data-n="Båt"><svg viewBox="0 0 60 30" fill="currentColor"><path d="M4 16 L56 16 L48 26 L12 26 Z"/><path d="M20 16 L24 7 L40 7 L42 16 Z" opacity=".8"/></svg>Båt</button>
+      </div>
+      <span class="lbl">2. Behandling</span>
+      <div class="tj" id="tj">
+        <button class="p" data-t="1"><b>Utvendig vask</b><span>Forvask, skum, felger og tørk.</span></button>
+        <button data-t="2"><b>Innvendig rens</b><span>Støvsuging, plast, ruter og matter.</span></button>
+        <button data-t="3"><b>Seterens</b><span>Dyprens av tekstil eller skinn.</span></button>
+        <button data-t="5"><b>Polering</b><span>Fjerner riper og matthet.</span></button>
+        <button data-t="3"><b>Lakkrens</b><span>Fjerner flyrust, asfalt og kvae.</span></button>
+        <button data-t="4"><b>Lakkbeskyttelse</b><span>Voks eller keramisk belegg.</span></button>
+      </div>
+    </div>
+    <div class="kvit rv d1">
+      <h3>Din bestilling</h3>
+      <div class="bil"><svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 17h14M6 17l1.5-6h9L18 17M8 11l1-3h6l1 3"/></svg>Kjøretøy: <b id="kb">Personbil</b></div>
+      <ul id="kl"></ul>
+      <div class="tid"><span style="color:var(--mut2);font-size:14px">Valgte behandlinger</span><b id="kt">1</b></div>
+      <small>Endelig pris og tid avtales når vi har sett bilen.</small>
+      <a class="btn btn-a" href="#kontakt" id="kbtn">Send bestilling <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="seksjon"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Hos oss</span><h2 class="rv">Detaljene<br><span class="s">er jobben.</span></h2></div><p class="rv d1">Her kommer bilder fra lokalet og ferdige biler. Bildene under er eksempler.</p></div>
+  <div class="gal">
+    <figure class="rv" data-cur="stor"><img src="../assets/foto/pleie-8.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/pleie-6.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/pleie-4.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/pleie-1.jpg" alt="" loading="lazy" style="object-position:50% 70%"><span class="eks">Eksempelbilde</span></figure>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Slik går det</span><h2 class="rv">Lever. Vent.<br><span class="s">Skinn.</span></h2></div></div>
+  <div class="steg4">
+    <div><span class="n">01</span><h4>Bestill</h4><p>Bygg pakken over, ring eller send melding.</p></div>
+    <div><span class="n">02</span><h4>Lever bilen</h4><p>Vi ser over bilen sammen med deg og avtaler pris.</p></div>
+    <div><span class="n">03</span><h4>Vi jobber</h4><p>Bilen behandles med produkter som passer lakken og interiøret.</p></div>
+    <div><span class="n">04</span><h4>Hent</h4><p>Du får beskjed når bilen er klar til å hentes.</p></div>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:24px;max-width:340px">Finner du ikke svaret, er det bare å ringe.</p></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Hvor lang tid tar en polering?<i></i></button><div class="svar"><div><p>Det kommer an på størrelsen og hvordan lakken ser ut. Du får beskjed om tiden når vi har sett bilen.</p></div></div></div>
+    <div class="sp"><button>Hvor lenge varer lakkbeskyttelse?<i></i></button><div class="svar"><div><p>Voks holder noen måneder. Keramisk belegg varer mye lenger. Vi anbefaler det som passer bruken din.</p></div></div></div>
+    <div class="sp"><button>Tar dere bobil og båt?<i></i></button><div class="svar"><div><p>Ja. Vi vasker, polerer og beskytter bobil, caravan og båt, gjerne før sesongen eller før vinterlagring.</p></div></div></div>
+    <div class="sp"><button>Kan jeg få pris på forhånd?<i></i></button><div class="svar"><div><p>Send bestillingen med bilmodell, så får du et prisanslag. Endelig pris avtales når vi har sett bilen.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Kontakt</span><h2 class="rv">Klar for<br><span class="s">glans?</span></h2>
+      <a class="tlf rv d1" href="tel:+4790841950">908 41 950</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:firmapost@tomegil.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>firmapost@tomegil.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Løkka 17, 3271 Larvik</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 813 519 232</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Bestill time</h3><p>Vi tar kontakt og avtaler tidspunkt.</p>
+      <span class="lbl">Hva gjelder det?</span>
+      <div class="chips" id="chips" data-multi="1"><button type="button" class="p">Vask</button><button type="button">Interiør</button><button type="button">Polering</button><button type="button">Beskyttelse</button><button type="button">Bobil</button><button type="button">Båt</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><input id="f4" placeholder=" " autocomplete="off"><label for="f4">Bilmodell</label></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Ønsker og ønsket dato</label></div>
+      <button type="submit" class="btn btn-a send">Send bestilling <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Løkka+17,+3271+Larvik&z=13&output=embed"></iframe>
+    <div class="nal"><div><b>Bilpleiesenteret Larvik</b><span>Løkka 17, Larvik</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Løkka+17,+3271+Larvik" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#42d7ff"/><path d="M19 7l3.4 8.6L31 19l-8.6 3.4L19 31l-3.4-8.6L7 19l8.6-3.4z" fill="#04141a"/></svg><span>Bilpleiesenteret<small>Larvik</small></span></a><p style="max-width:34ch">Bilpleie, polering og lakkbeskyttelse på Løkka i Larvik.</p></div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Utvendig vask</a><a href="#tjenester">Innvendig rens</a><a href="#tjenester">Polering</a><a href="#tjenester">Lakkbeskyttelse</a></div>
+    <div><h5>Snarveier</h5><a href="#for-etter">Før og etter</a><a href="#bestill">Bygg pakken</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4790841950">908 41 950</a><a href="mailto:firmapost@tomegil.no">E-post</a><p>Løkka 17<br>3271 Larvik</p></div>
+  </div>
+  <div class="gigant" style="--gs:16vw">LARVIK</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Bilpleiesenteret Larvik AS · Org.nr. 813 519 232</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="tel:+4790841950">Ring 908 41 950</a><a class="btn btn-d" href="#bestill" style="background:#fff;color:var(--ink)">Bygg pakken</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+Kjerne({nokkel:'bp-sett',loader:1500});
+/* før/etter */
+const fe=document.getElementById('fe');let drar=false;
+function sett(x){const r=fe.getBoundingClientRect();const p=Math.max(2,Math.min(98,(x-r.left)/r.width*100));fe.style.setProperty('--x',p+'%')}
+fe.addEventListener('pointerdown',e=>{drar=true;sett(e.clientX)});
+addEventListener('pointermove',e=>{if(drar)sett(e.clientX)});addEventListener('pointerup',()=>drar=false);
+fe.addEventListener('mousemove',e=>{if(!drar&&matchMedia('(hover:hover)').matches)sett(e.clientX)});
+/* intro-animasjon av håndtaket */
+new IntersectionObserver((es,ob)=>{if(!es[0].isIntersecting)return;ob.disconnect();const t0=performance.now();(function f(n){const p=Math.min(1,(n-t0)/2200);const v=50+Math.sin(p*Math.PI*2)*28*(1-p);fe.style.setProperty('--x',v+'%');if(p<1&&!drar)requestAnimationFrame(f)})(t0)},{threshold:.5}).observe(fe);
+/* pakkebygger */
+const kb=[...document.querySelectorAll('#kjt button')],tj=[...document.querySelectorAll('#tj button')];let kjt='Personbil';
+function oppd(){
+  const valgt=tj.filter(b=>b.classList.contains('p'));
+  document.getElementById('kb').textContent=kjt;
+  document.getElementById('kl').innerHTML=valgt.length?valgt.map(b=>`<li>${b.querySelector('b').textContent}<span>${b.querySelector('span').textContent.split('.')[0]}</span></li>`).join(''):'<div class="tom">Velg minst én behandling.</div>';
+  document.getElementById('kt').textContent=valgt.length||'–';
+}
+kb.forEach(b=>b.onclick=()=>{kb.forEach(x=>x.classList.remove('p'));b.classList.add('p');kjt=b.dataset.n;oppd()});
+tj.forEach(b=>b.onclick=()=>{b.classList.toggle('p');oppd()});oppd();
+document.getElementById('kbtn').addEventListener('click',()=>{const v=tj.filter(b=>b.classList.contains('p')).map(b=>b.querySelector('b').textContent);document.getElementById('f4').value=kjt;document.getElementById('f3').value=v.join(', ')});
+})();
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

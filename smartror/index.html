@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Rør AS – Rørlegger i Tønsberg (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Smart Rør AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#0c1d2e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c1d2e'/%3E%3Cpath d='M16 6c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z' fill='%23d9783b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#f2eee8;--bg2:#e7e1d7;--ink:#0c1d2e;--mut:#55606b;--mut2:#8f9aa5;--dark:#0c1d2e;--dark2:#132840;--dark3:#1b3450;
+--acc:#d9783b;--acc2:#f0a56b;--accink:#fff;--line:rgba(12,29,46,.13);--lined:rgba(255,255,255,.1);
+--disp:'Manrope',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--mono:'JetBrains Mono',monospace}
+.logo{font-weight:800;letter-spacing:-.03em;font-size:21px}
+h2{font-weight:600;letter-spacing:-.05em;font-size:clamp(44px,5.8vw,90px)}
+
+/* preloader: dråpe som fyller */
+#laster .drape{width:70px;height:96px;position:relative}
+#laster .drape svg{width:100%;height:100%}
+#laster .drape .fyll{animation:fyll 1.3s var(--ease2) .1s forwards;transform:translateY(100%);transform-box:fill-box}
+@keyframes fyll{to{transform:translateY(0)}}
+
+/* hero */
+.hero{position:relative;min-height:100vh;color:#fff;background:var(--dark);overflow:hidden;isolation:isolate;display:grid;grid-template-columns:1.05fr .95fr}
+.hero .tekst{padding:200px 0 70px 4vw;display:flex;flex-direction:column;justify-content:flex-end;position:relative;z-index:2}
+.hero .foto{position:relative;margin:130px 2vw 30px 0;border-radius:calc(var(--r)*1.6);overflow:hidden;clip-path:inset(100% 0 0 0 round 40px);transition:clip-path 1.6s var(--ease2) .2s}
+.klar .foto{clip-path:inset(0 0 0 0 round 40px)}
+.hero .foto img{width:100%;height:100%;object-fit:cover;transform:scale(1.2);transition:transform 2.4s var(--ease) .2s}
+.klar .foto img{transform:scale(1)}
+.kicker{color:var(--acc2)}
+h1{font-family:var(--disp);font-weight:600;font-size:clamp(54px,7.6vw,128px);line-height:.92;letter-spacing:-.06em;margin:22px 0 28px}
+h1 .s{color:var(--acc2)}
+.hero .lead{font-size:19px;color:#c3ccd6;max-width:470px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+/* rør som tegnes i bakgrunnen */
+.ror{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.ror path{fill:none;stroke:rgba(217,120,59,.35);stroke-width:2;stroke-dasharray:2400;stroke-dashoffset:2400;transition:stroke-dashoffset 3.4s var(--ease) .3s}
+.klar .ror path{stroke-dashoffset:0}
+.merker{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px}
+.merker span{display:inline-flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:100px;background:rgba(255,255,255,.06);border:1px solid var(--lined);font-size:14px}
+.merker span i{width:28px;height:28px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+.merker svg{width:15px;height:15px}
+.stripe dd{font-weight:500}
+.stripe dd .s{color:var(--acc2)}
+
+/* lekkasjesjekk */
+.lekk{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.maaler{background:var(--dark2);border:1px solid var(--lined);border-radius:calc(var(--r)*1.4);padding:40px;position:relative;overflow:hidden}
+.urskive{width:min(340px,100%);margin:0 auto;aspect-ratio:1;position:relative}
+.urskive svg{width:100%;height:100%}
+.urskive .vis{position:absolute;left:50%;top:50%;width:4px;height:42%;background:var(--acc);border-radius:4px;transform-origin:50% 100%;translate:-50% -100%;transition:rotate 1.2s var(--ease)}
+.urskive .nav{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 6px var(--dark2)}
+.teller{display:flex;justify-content:center;gap:3px;margin-top:-6px}
+.teller span{font:700 26px var(--mono);background:#071422;color:#fff;padding:6px 8px;border-radius:6px;min-width:30px;text-align:center}
+.teller span.r{background:#5a1f12;color:#ffb38a}
+.dom{margin-top:26px;padding:20px 22px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--lined);display:flex;gap:16px;align-items:center;transition:all .4s}
+.dom i{width:14px;height:14px;border-radius:50%;flex:none;background:#5fd38d;box-shadow:0 0 0 6px rgba(95,211,141,.18)}
+.dom.gul i{background:#f5c542;box-shadow:0 0 0 6px rgba(245,197,66,.18)}
+.dom.rod i{background:#ff5a4e;box-shadow:0 0 0 6px rgba(255,90,78,.2)}
+.dom b{display:block;font-size:18px}
+.dom span{color:var(--mut2);font-size:15px}
+.inn2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.inn2 label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut2);margin-bottom:8px}
+.inn2 .tf{display:flex;align-items:center;border:1px solid rgba(255,255,255,.18);border-radius:14px;overflow:hidden}
+.inn2 input{flex:1;min-width:0;background:transparent;border:0;color:#fff;font:600 22px var(--mono);padding:14px 16px;outline:none}
+.inn2 em{font-style:normal;color:var(--mut2);padding-right:14px;font-size:14px}
+.inn2 .tf:focus-within{border-color:var(--acc2)}
+.res3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--lined);border-radius:16px;overflow:hidden;margin-top:20px;border:1px solid var(--lined)}
+.res3>div{background:var(--dark);padding:16px 18px}
+.res3 small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut2)}
+.res3 b{display:block;font:700 28px var(--mono);margin-top:4px}
+.res3 b em{font:500 13px var(--sans);font-style:normal;color:var(--mut2);margin-left:4px}
+.steg3{counter-reset:n;display:grid;gap:14px;margin-top:30px}
+.steg3 div{display:flex;gap:16px;align-items:flex-start;color:var(--mut2)}
+.steg3 div::before{counter-increment:n;content:counter(n);flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--acc);color:var(--acc2);display:grid;place-items:center;font:700 14px var(--mono)}
+.steg3 b{color:#fff;font-weight:600}
+
+/* godkjenning */
+.godk{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.kort{border-radius:calc(var(--r)*1.2);padding:44px 40px;position:relative;overflow:hidden;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end}
+.kort.a{background:var(--dark);color:#fff}
+.kort.b{background:var(--acc);color:#fff}
+.kort .stor{position:absolute;right:-10px;top:-30px;font:200 220px/1 var(--disp);letter-spacing:-.08em;opacity:.12}
+.kort h3{font-weight:600;font-size:38px;letter-spacing:-.04em;line-height:1}
+.kort p{opacity:.8;margin-top:12px;max-width:40ch}
+
+/* galleri */
+.gal{display:grid;grid-template-columns:1fr 1.3fr 1fr;grid-template-rows:280px 280px;gap:14px}
+.gal figure{position:relative;border-radius:18px;overflow:hidden}
+.gal figure:nth-child(2){grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero .tekst{padding:150px 5vw 30px}
+  .hero .foto{margin:0 4vw 30px;height:340px}
+  .hero .lead{font-size:17px}
+  .lekk,.godk{grid-template-columns:1fr;gap:34px}.lekk>*{min-width:0}
+  .maaler{padding:24px 18px}
+  .inn2{grid-template-columns:1fr}
+  .res3 b{font-size:22px}
+  .gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}
+  .gal figure:nth-child(2){grid-row:auto;grid-column:span 2}
+  .kort{min-height:240px;padding:32px 26px}
+}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="drape"><svg viewBox="0 0 70 96"><defs><clipPath id="dc"><path d="M35 4C52 28 64 44 64 60a29 29 0 0 1-58 0C6 44 18 28 35 4z"/></clipPath></defs><path d="M35 4C52 28 64 44 64 60a29 29 0 0 1-58 0C6 44 18 28 35 4z" fill="none" stroke="#d9783b" stroke-width="2"/><g clip-path="url(#dc)"><rect class="fyll" x="0" y="0" width="70" height="96" fill="#d9783b"/></g></svg></div><div class="navn">SMART RØR</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Smart Rør AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#d9783b"/><path d="M9 14h9a4 4 0 0 1 4 4v11" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M28 9v4" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><circle cx="28" cy="20" r="3" fill="#fff"/></svg><span>Smart Rør<small>Rørlegger i Tønsberg</small></span></a>
+  <div class="menu"><a href="#tjenester">Tjenester</a><a href="#lekkasje">Lekkasjesjekk</a><a href="#godkjent">Godkjent</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="tel:+4798262417"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>982 62 417</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#tjenester"><span>01</span>Tjenester</a><a class="st" href="#lekkasje"><span>02</span>Lekkasjesjekk</a><a class="st" href="#godkjent"><span>03</span>Godkjent</a><a class="st" href="#kontakt"><span>04</span>Kontakt</a></div><div class="bunn">982 62 417<br>post@smartror.as<br>Basbergveien 163, Tønsberg</div></div>
+
+<header class="hero" id="top">
+  <svg class="ror" viewBox="0 0 1440 900" preserveAspectRatio="none"><path d="M-20 760 H300 a40 40 0 0 0 40-40 V560 a40 40 0 0 1 40-40 H760"/><path d="M-20 820 H520 a40 40 0 0 0 40-40 V640 a40 40 0 0 1 40-40 H780"/><path d="M200 -20 V180 a40 40 0 0 0 40 40 H700"/></svg>
+  <div class="tekst">
+    <span class="kicker fade"><i></i>Rørlegger i Tønsberg og Vestfold</span>
+    <h1><span class="l"><span>Rør som</span></span><span class="l"><span>bare <span class="s">virker.</span></span></span></h1>
+    <p class="lead fade">Bad, varmtvann, lekkasjer og nye rør i hus og hytte. Ryddig arbeid, tydelig pris og folk som rydder etter seg.</p>
+    <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Bestill befaring <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#lekkasje">Har du lekkasje?</a></div>
+    <div class="merker fade"><span><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg></i>Sentral godkjenning</span><span><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg></i>Godkjent lærebedrift</span></div>
+  </div>
+  <div class="foto"><img src="../assets/foto/ror-kobberspiral.jpg" alt="" fetchpriority="high"><span class="eks">Eksempelbilde</span></div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Etablert</dt><dd>2019</dd></div><div><dt>Base</dt><dd>Tønsberg</dd></div><div><dt>Ansatte</dt><dd><span data-til="8">8</span> <span class="s">fagfolk</span></dd></div><div><dt>Org.nr.</dt><dd>923 255 788</dd></div>
+</div></div>
+
+<section class="seksjon" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Tjenester</span><h2 class="rv">Alt som har<br><span class="s">med vann å gjøre.</span></h2></div><p class="rv d1">Små reparasjoner og store prosjekter, for privatkunder, borettslag og næring i Vestfold.</p></div>
+  <div class="liste" id="liste">
+    <a href="#kontakt" class="rad2 rv" data-img="bad-2" data-v="Bad"><span class="nr">01</span><h3>Baderom</h3><p>Rørarbeid til nytt bad, fra sluk og avløp til dusj, servant og toalett.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/bad-2.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="ror-ventil" data-v="Lekkasje"><span class="nr">02</span><h3>Lekkasje og akutt</h3><p>Vi finner og stopper lekkasjen, og sørger for at skaden blir dokumentert.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/ror-ventil.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="ror-fordeler" data-v="Rørfornying"><span class="nr">03</span><h3>Nye rør</h3><p>Rør-i-rør og fordelerskap som gjør det enkelt å stenge og bytte.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/ror-fordeler.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="ror-kobber" data-v="Varmtvann"><span class="nr">04</span><h3>Varmtvann</h3><p>Bytte av varmtvannsbereder, før den gamle begynner å lekke.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/ror-kobber.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="kjokken-mork" data-v="Kjøkken"><span class="nr">05</span><h3>Kjøkken og vaskerom</h3><p>Tilkobling av oppvaskmaskin, vaskemaskin, kran og vannstopper.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/kjokken-mork.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="varmepumpe" data-v="Varme"><span class="nr">06</span><h3>Vannbåren varme</h3><p>Gulvvarme og radiatorer som gir jevn og behagelig varme.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/varmepumpe.jpg" alt="" loading="lazy"></div></a>
+  </div>
+</div></section>
+
+<section class="seksjon mork" id="lekkasje"><div class="wrap lekk">
+  <div>
+    <span class="etikett rv">Lekkasjesjekk</span>
+    <h2 class="rv">Lekker det<br><span class="s">i det skjulte?</span></h2>
+    <p class="rv d1 mut" style="margin-top:22px;max-width:440px">En skjult lekkasje kan gå i månedsvis før den synes. Med vannmåleren kan du sjekke selv på en time.</p>
+    <div class="steg3 rv d2">
+      <div><span><b>Skru av alt som bruker vann.</b> Kraner, oppvaskmaskin, vaskemaskin og toalett.</span></div>
+      <div><span><b>Les av måleren</b> og skriv tallet inn i det første feltet.</span></div>
+      <div><span><b>Vent én time</b> uten å bruke vann, les av igjen og skriv det inn.</span></div>
+    </div>
+  </div>
+  <div class="rv d1">
+    <div class="maaler" data-cur="stor" data-curtekst="Sjekk">
+      <div class="urskive">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="#0a1828" stroke="rgba(255,255,255,.12)"/><g id="streker"></g><text x="100" y="178" fill="#8f9aa5" font-size="8" text-anchor="middle" font-family="JetBrains Mono" letter-spacing="2">LITER / TIME</text></svg>
+        <div class="vis" id="viser"></div><div class="nav"></div>
+      </div>
+      <div class="teller" id="teller"></div>
+      <div class="inn2">
+        <div><label for="m1">Måler ved start</label><div class="tf"><input id="m1" inputmode="decimal" value="1234,560"><em>m³</em></div></div>
+        <div><label for="m2">Måler etter 1 time</label><div class="tf"><input id="m2" inputmode="decimal" value="1234,566"><em>m³</em></div></div>
+      </div>
+      <div class="res3">
+        <div><small>Per time</small><b><span id="rt">6</span><em>liter</em></b></div>
+        <div><small>Per døgn</small><b><span id="rd">144</span><em>liter</em></b></div>
+        <div><small>Per år</small><b><span id="ra">53</span><em>m³</em></b></div>
+      </div>
+      <div class="dom" id="dom"><i></i><div><b id="db">Mulig lekkasje</b><span id="ds">Ta kontakt, så finner vi årsaken.</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="seksjon" id="godkjent"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Godkjent</span><h2 class="rv">Papirene<br><span class="s">i orden.</span></h2></div><p class="rv d1">Godkjenningene betyr at vi har system for kvalitet, og at arbeidet blir gjort og dokumentert riktig.</p></div>
+  <div class="godk">
+    <div class="kort a rv"><span class="stor">SG</span><h3>Sentral godkjenning</h3><p>Godkjent av Direktoratet for byggkvalitet for rørleggerarbeid. Du kan sjekke oss i registeret.</p></div>
+    <div class="kort b rv d1"><span class="stor">LB</span><h3>Godkjent lærebedrift</h3><p>Vi lærer opp neste generasjon rørleggere, med samme krav til kvalitet som resten av gjengen.</p></div>
+  </div>
+</div></section>
+
+<section class="seksjon mork"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Fra jobbene</span><h2 class="rv">Ryddig,<br><span class="s">også bak veggen.</span></h2></div><p class="rv d1">Her kommer bilder fra egne jobber. Bildene under er eksempler.</p></div>
+  <div class="gal">
+    <figure class="rv" data-cur="stor"><img src="../assets/foto/ror-sveis.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/bad-3.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/ror-fordeler.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/messingkran.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/ror-arbeid.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+  </div>
+</div></section>
+
+<section class="seksjon"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Slik jobber vi</span><h2 class="rv">Enkelt fra<br><span class="s">start til slutt.</span></h2></div></div>
+  <div class="steg4">
+    <div><span class="n">01</span><h4>Du tar kontakt</h4><p>Ring eller send skjemaet. Bilder hjelper oss å forstå jobben.</p></div>
+    <div><span class="n">02</span><h4>Befaring</h4><p>Vi ser på stedet og forklarer hva som må gjøres.</p></div>
+    <div><span class="n">03</span><h4>Fast pris</h4><p>Du får et tydelig tilbud før vi starter.</p></div>
+    <div><span class="n">04</span><h4>Ferdig og dokumentert</h4><p>Arbeidet blir dokumentert, og vi rydder etter oss.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-bottom:150px"><div class="wrap">
+  <div class="omr rv"><img src="../assets/foto/fjord-hus.jpg" alt="" loading="lazy">
+    <div class="t"><span class="etikett" style="color:var(--acc2)">Område</span><h2>Hele <span class="s">Vestfold.</span></h2><p>Vi holder til på Basbergveien i Tønsberg og tar oppdrag i hele Vestfold.</p>
+      <div class="steder"><span class="her">Tønsberg</span><span>Nøtterøy</span><span>Tjøme</span><span>Horten</span><span>Sandefjord</span><span>Re</span><span>Holmestrand</span><span>Larvik</span></div></div>
+    <div class="radar"><i></i><i></i><i></i><b></b><span>Tønsberg</span></div>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:24px;max-width:340px">Finner du ikke svaret, er det bare å ringe.</p></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Hva gjør jeg ved vannlekkasje?<i></i></button><div class="svar"><div><p>Steng hovedstoppekranen, slå av strømmen der vannet renner, og ring oss. Ta bilder til forsikringen.</p></div></div></div>
+    <div class="sp"><button>Hvor gammel bør varmtvannsberederen være før den byttes?<i></i></button><div class="svar"><div><p>Mange byttes etter rundt 20 år. Er den eldre, eller ser du rust og fukt, er det lurt å få den sjekket.</p></div></div></div>
+    <div class="sp"><button>Tar dere små jobber?<i></i></button><div class="svar"><div><p>Ja. En dryppende kran eller et tett sluk er like velkomment som et helt bad.</p></div></div></div>
+    <div class="sp"><button>Får jeg fast pris?<i></i></button><div class="svar"><div><p>Etter befaring får du et skriftlig tilbud, så du vet hva jobben koster før vi begynner.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Kontakt</span><h2 class="rv">Hva kan<br><span class="s">vi hjelpe med?</span></h2>
+      <a class="tlf rv d1" href="tel:+4798262417">982 62 417</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@smartror.as"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@smartror.as</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Basbergveien 163, 3114 Tønsberg</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 923 255 788</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Bestill befaring</h3><p>Tar under ett minutt. Vi tar kontakt så fort vi kan.</p>
+      <span class="lbl">Hva gjelder det?</span>
+      <div class="chips" id="chips"><button type="button" class="p">Bad</button><button type="button">Lekkasje</button><button type="button">Rørfornying</button><button type="button">Varmtvann</button><button type="button">Kjøkken</button><button type="button">Varme</button><button type="button">Annet</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><input id="f4" placeholder=" " autocomplete="off"><label for="f4">Adresse</label></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Kort om jobben</label></div>
+      <button type="submit" class="btn btn-a send">Send forespørsel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Basbergveien+163,+3114+Tønsberg&z=12&output=embed"></iframe>
+    <div class="nal"><div><b>Smart Rør AS</b><span>Basbergveien 163, Tønsberg</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Basbergveien+163,+3114+Tønsberg" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#d9783b"/><path d="M9 14h9a4 4 0 0 1 4 4v11" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M28 9v4" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><circle cx="28" cy="20" r="3" fill="#fff"/></svg><span>Smart Rør<small>Rørlegger i Tønsberg</small></span></a><p style="max-width:34ch">Rørlegger med sentral godkjenning og godkjent lærebedrift i Tønsberg.</p></div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Baderom</a><a href="#tjenester">Lekkasje</a><a href="#tjenester">Nye rør</a><a href="#tjenester">Varmtvann</a></div>
+    <div><h5>Snarveier</h5><a href="#lekkasje">Lekkasjesjekk</a><a href="#godkjent">Godkjenninger</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4798262417">982 62 417</a><a href="mailto:post@smartror.as">E-post</a><p>Basbergveien 163<br>3114 Tønsberg</p></div>
+  </div>
+  <div class="gigant" style="--gs:18vw">Smart Rør</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Smart Rør AS · Org.nr. 923 255 788</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="tel:+4798262417">Ring 982 62 417</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Send melding</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+Kjerne({nokkel:'sr-sett',loader:1500});
+/* urskive-streker: 0–30 l/t over 270° */
+const g=document.getElementById('streker');let h='';
+for(let i=0;i<=30;i++){const a=(-135+i*9)*Math.PI/180,r1=i%5?80:72,r2=88;h+=`<line x1="${100+r1*Math.sin(a)}" y1="${100-r1*Math.cos(a)}" x2="${100+r2*Math.sin(a)}" y2="${100-r2*Math.cos(a)}" stroke="${i>=10?'#ff5a4e':i>=2?'#f5c542':'#5fd38d'}" stroke-width="${i%5?1:2}" opacity="${i%5?.6:1}"/>`;
+ if(i%10===0){const r=60;h+=`<text x="${100+r*Math.sin(a)}" y="${104-r*Math.cos(a)}" fill="#c3ccd6" font-size="11" text-anchor="middle" font-family="JetBrains Mono">${i}</text>`}}
+g.innerHTML=h;
+const $=s=>document.querySelector(s),tall=v=>parseFloat(String(v).replace(/\s/g,'').replace(',','.'));
+function regn(){
+  const a=tall($('#m1').value),b=tall($('#m2').value);
+  let l=(b-a)*1000;if(!isFinite(l)||l<0)l=0;
+  $('#rt').textContent=l<10?l.toFixed(1).replace('.',',').replace(',0',''):Math.round(l);
+  $('#rd').textContent=Math.round(l*24).toLocaleString('nb-NO');
+  $('#ra').textContent=Math.round(l*24*365/1000).toLocaleString('nb-NO');
+  $('#viser').style.rotate=(-135+Math.min(l,30)*9)+'deg';
+  const v=isFinite(b)?b.toFixed(3).padStart(8,'0'):'0000.000';
+  $('#teller').innerHTML=v.replace('.','').split('').map((c,i)=>`<span class="${i>=v.indexOf('.')?'r':''}">${c}</span>`).join('');
+  const d=$('#dom');d.className='dom'+(l>=10?' rod':l>=1?' gul':'');
+  $('#db').textContent=l>=10?'Trolig lekkasje':l>=1?'Mulig lekkasje':'Ser bra ut';
+  $('#ds').textContent=l>=10?'Over '+Math.round(l*24*365/1000)+' m³ i året. Ring oss, så finner vi den.':l>=1?'Et lite drypp kan være toalett eller kran. Vi kan sjekke.':'Måleren står stille. Ingen tegn til skjult lekkasje.';
+}
+['#m1','#m2'].forEach(s=>$(s).addEventListener('input',regn));regn();
+})();
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

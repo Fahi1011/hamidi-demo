@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gui Lin Restaurant – Kinesisk og thai i Molde sentrum (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Gui Lin Restaurant AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#140c0a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Noto+Serif+SC:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23a8192a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23e2b25e' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#f4ede2;--bg2:#e9dfcf;--ink:#1c1210;--mut:#6b5a50;--mut2:#a8978a;--dark:#140c0a;--dark2:#1f1411;--dark3:#2b1c18;
+--acc:#e2b25e;--acc2:#f0cd8a;--accink:#1c1210;--rod:#a8192a;--line:rgba(28,18,16,.13);--lined:rgba(240,205,138,.14);
+--disp:'Cormorant',Georgia,serif;--ser:'Cormorant',Georgia,serif;--sans:'Inter',system-ui,sans-serif;--han:'Noto Serif SC',serif}
+.logo{font-family:var(--disp);font-weight:600;font-size:24px;letter-spacing:.01em}
+h2{font-weight:500;letter-spacing:-.025em;font-size:clamp(48px,6.4vw,104px);line-height:.92}
+h2 .s{font-style:italic;font-weight:500}
+.etikett{color:var(--rod)}.mork .etikett{color:var(--acc)}
+h2 .s{color:var(--rod)}.mork h2 .s{color:var(--acc2)}
+
+/* preloader: tegn */
+#laster .tegn{font:600 110px var(--han);color:var(--acc);opacity:0;animation:tg 1.2s var(--ease) .1s forwards;letter-spacing:.1em}
+@keyframes tg{from{opacity:0;filter:blur(14px);transform:scale(1.2)}to{opacity:1;filter:none;transform:none}}
+
+/* hero */
+.hero{position:relative;height:100vh;min-height:740px;max-height:1100px;color:#fff;overflow:hidden;background:var(--dark);isolation:isolate}
+.hero .bg{position:absolute;inset:-4% 0 0;z-index:-3;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.14);transition:transform 3s var(--ease);filter:saturate(1.1)}
+.klar .bg img{transform:scale(1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 70% 30%,rgba(20,12,10,.1),rgba(20,12,10,.7) 70%),linear-gradient(180deg,rgba(20,12,10,.55),transparent 30%,transparent 50%,rgba(20,12,10,.97))}
+.hero .han{position:absolute;right:3vw;top:110px;z-index:-1;font:600 clamp(140px,22vw,360px)/1 var(--han);writing-mode:vertical-rl;color:transparent;-webkit-text-stroke:1.5px rgba(240,205,138,.45);opacity:0;transition:opacity 2s ease .6s}
+.klar .han{opacity:1}
+.damp{position:absolute;left:30%;bottom:30%;width:40%;height:50%;z-index:-1;pointer-events:none}
+.damp i{position:absolute;bottom:0;width:120px;height:240px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,255,.14),transparent 65%);filter:blur(10px);animation:damp 7s ease-in infinite}
+.damp i:nth-child(2){left:30%;animation-delay:-2.5s}.damp i:nth-child(3){left:60%;animation-delay:-5s}
+@keyframes damp{0%{transform:translateY(40px) scale(.6);opacity:0}30%{opacity:1}100%{transform:translateY(-260px) scale(1.4);opacity:0}}
+.hero .inn{position:absolute;left:0;right:0;bottom:0;padding-bottom:60px}
+.kicker{color:var(--acc2)}
+h1{font-family:var(--disp);font-weight:500;font-size:clamp(76px,12.5vw,210px);line-height:.82;letter-spacing:-.035em;margin:18px 0 30px}
+h1 .s{font-style:italic;color:var(--acc)}
+.hero .nede{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.hero .lead{font-size:19px;color:#e3d8cc;max-width:460px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.apen{display:inline-flex;align-items:center;gap:10px;padding:9px 16px 9px 12px;border-radius:100px;background:rgba(20,12,10,.55);border:1px solid var(--lined);backdrop-filter:blur(10px);font-size:14px;margin-bottom:6px}
+.apen i{width:9px;height:9px;border-radius:50%;background:#5fd38d;box-shadow:0 0 0 4px rgba(95,211,141,.2)}
+.apen.stengt i{background:#ff6b5a;box-shadow:0 0 0 4px rgba(255,107,90,.2)}
+.btn-a{background:var(--acc);color:var(--accink)}
+.stripe{background:var(--dark2)}
+.stripe dd{font-family:var(--disp);font-weight:500;font-size:30px}
+.stripe dd .s{color:var(--acc2)}
+
+/* meny */
+.menyhode{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.faner{display:flex;gap:6px;flex-wrap:wrap;background:var(--dark2);padding:6px;border-radius:100px;border:1px solid var(--lined)}
+.faner button{padding:11px 20px;border-radius:100px;font-size:14.5px;color:#d9cbbd;transition:all .35s var(--ease)}
+.faner button.p{background:var(--acc);color:var(--accink)}
+.meny{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.menybilde{position:sticky;top:110px;aspect-ratio:4/5;border-radius:240px 240px 24px 24px;overflow:hidden}
+.menybilde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .7s,transform 1.4s var(--ease)}
+.menybilde img.p{opacity:1;transform:none}
+.retter{display:grid}
+.rett{display:grid;grid-template-columns:54px 1fr auto;gap:18px;padding:22px 0;border-bottom:1px solid var(--lined);align-items:baseline;animation:rett .5s var(--ease) both}
+@keyframes rett{from{opacity:0;transform:translateY(14px)}}
+.rett .nr{font:500 15px var(--sans);color:var(--acc)}
+.rett h4{font:600 28px/1.1 var(--disp);letter-spacing:-.01em}
+.rett h4 small{font:600 16px var(--han);color:var(--mut2);margin-left:8px}
+.rett p{color:var(--mut2);font-size:15px;margin-top:4px}
+.rett .tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:100px;border:1px solid var(--lined);color:var(--acc2);white-space:nowrap}
+.rett .tag.sterk{border-color:rgba(255,107,90,.4);color:#ff9a8d}
+.menymerk{margin-top:24px;font-size:14px;color:var(--mut2);display:flex;gap:10px;align-items:center}
+.menymerk::before{content:"";width:24px;height:1px;background:var(--acc)}
+
+/* hent / levering */
+.hent{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.hk{border-radius:calc(var(--r)*1.2);padding:46px 42px;min-height:340px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.hk.a{background:var(--rod);color:#fff}
+.hk.b{background:#fff;border:1px solid var(--line)}
+.hk .stor{position:absolute;right:-20px;bottom:-60px;font:600 240px/1 var(--han);opacity:.1}
+.hk h3{font:500 52px/1 var(--disp);letter-spacing:-.02em}
+.hk h3 em{font-style:italic}
+.hk p{max-width:36ch;margin-top:14px;opacity:.85}
+.hk .btn{align-self:flex-start;margin-top:30px}
+
+/* åpningstider */
+.tider{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.tabell{border-top:1px solid var(--line)}
+.tabell div{display:flex;justify-content:space-between;padding:16px 4px;border-bottom:1px solid var(--line);font-size:17px;transition:all .3s}
+.tabell div.idag{background:var(--bg2);padding-left:16px;padding-right:16px;border-radius:12px;font-weight:600}
+.tabell div.idag span:first-child::after{content:" · i dag";color:var(--rod);font-weight:500}
+.tabell span:last-child{font-variant-numeric:tabular-nums}
+.ur{width:min(360px,100%);aspect-ratio:1;margin:0 auto;position:relative}
+.ur svg{width:100%;height:100%}
+
+/* galleri */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:14px}
+.gal figure{position:relative;border-radius:18px;overflow:hidden}
+.gal figure:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal figure:nth-child(4){grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+
+.skjema{background:var(--dark3)}
+.chips button.p{color:var(--accink)}
+
+@media (max-width:980px){
+  .hero{min-height:700px;height:94vh}.hero .han{font-size:110px;top:120px;right:2vw}.hero .lead{font-size:17px}
+  .meny,.tider,.hent{grid-template-columns:1fr;gap:34px}
+  .menybilde{position:relative;top:0;aspect-ratio:1/1;max-width:420px;margin:0 auto;width:100%}
+  .faner{border-radius:20px}
+  .rett{grid-template-columns:34px 1fr;gap:10px}.rett .tag{grid-column:2;justify-self:start}
+  .rett h4{font-size:24px}
+  .hk{padding:32px 26px;min-height:280px}.hk h3{font-size:40px}
+  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .gal figure:nth-child(4){grid-row:auto}
+}
+.hero .kicker{text-shadow:0 1px 14px rgba(0,0,0,.75),0 0 2px rgba(0,0,0,.5)}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="tegn">桂林</div><div class="navn">GUI LIN RESTAURANT</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Gui Lin Restaurant AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="19" fill="#a8192a"/><text x="19" y="25.5" font-family="Noto Serif SC,serif" font-weight="600" font-size="17" text-anchor="middle" fill="#f0cd8a">桂</text></svg><span>Gui Lin<small>Restaurant · Molde</small></span></a>
+  <div class="menu"><a href="#meny">Meny</a><a href="#bestill">Hent og levering</a><a href="#tider">Åpningstider</a><a href="#kontakt">Bord</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="#bestill">Bestill mat <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#meny"><span>01</span>Meny</a><a class="st" href="#bestill"><span>02</span>Hent og levering</a><a class="st" href="#tider"><span>03</span>Åpningstider</a><a class="st" href="#kontakt"><span>04</span>Bord</a></div><div class="bunn">post@guilinrestaurant.no<br>Strandgata 10A, Molde</div></div>
+
+<header class="hero" id="top">
+  <div class="bg"><img src="../assets/foto/mat-1.jpg" alt="" fetchpriority="high"></div>
+  <div class="damp"><i></i><i></i><i></i></div>
+  <div class="han" aria-hidden="true">桂林</div>
+  <div class="inn"><div class="wrap">
+    <div class="apen fade" id="apen"><i></i><span>Åpent i dag</span></div>
+    <span class="kicker fade" style="display:flex"><i></i>Kinesisk og thai i Molde sentrum</span>
+    <h1><span class="l"><span>Gui Lin</span></span><span class="l"><span><span class="s">Restaurant</span></span></span></h1>
+    <div class="nede">
+      <p class="lead fade">Peking-suppe, dumplings, wok og biffretter, fra kjøkkenet i Strandgata. Spis her, hent selv eller få det levert.</p>
+      <div class="cta fade"><a class="btn btn-a mag" href="#meny">Se menyen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#bestill">Hent eller levering</a></div>
+    </div>
+  </div></div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Adresse</dt><dd>Strandgata 10A</dd></div><div><dt>Kjøkken</dt><dd>Kinesisk <span class="s">og thai</span></dd></div><div><dt>Åpent</dt><dd>Alle dager fra 12</dd></div><div><dt>Levering</dt><dd>Via Wolt</dd></div>
+</div></div>
+
+<section class="seksjon mork" id="meny"><div class="wrap">
+  <div class="menyhode"><div><span class="etikett rv">Meny</span><h2 class="rv">Smak av<br><span class="s">Guilin.</span></h2></div>
+    <div class="faner rv d1" id="faner"><button class="p" data-k="0">Supper</button><button data-k="1">Dumplings</button><button data-k="2">Wok</button><button data-k="3">Biff</button><button data-k="4">Thai</button></div></div>
+  <div class="meny">
+    <div class="menybilde rv" id="mb" data-cur="stor" data-curtekst="Mmm"><img class="p" src="../assets/foto/mat-2.jpg" alt=""><img src="../assets/foto/mat-3.jpg" alt=""><img src="../assets/foto/mat-12.jpg" alt=""><img src="../assets/foto/mat-6.jpg" alt=""><img src="../assets/foto/mat-9.jpg" alt=""><span class="eks">Eksempelbilde</span></div>
+    <div><div class="retter" id="retter"></div><p class="menymerk">Eksempelmeny. Deres egen meny med priser og allergener legges inn her.</p></div>
+  </div>
+</div></section>
+
+<section class="seksjon" id="bestill"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Hent og levering</span><h2 class="rv">Middag,<br><span class="s">på din måte.</span></h2></div><p class="rv d1">Hent selv i Strandgata, eller få maten levert på døren med Wolt.</p></div>
+  <div class="hent">
+    <div class="hk a rv"><span class="stor">取</span><div><h3>Hent <em>selv</em></h3><p>Send en bestilling, så er maten klar når du kommer. Rett i hjertet av Molde sentrum.</p></div><a class="btn btn-a mag" href="#kontakt">Bestill for henting</a></div>
+    <div class="hk b rv d1"><span class="stor" style="color:var(--rod)">送</span><div><h3>Levert <em>på døren</em></h3><p>Vi leverer i Molde via Wolt. Hele menyen, rett hjem.</p></div><a class="btn btn-d mag" href="https://wolt.com/nb/nor/molde" target="_blank" rel="noopener">Bestill på Wolt <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+  </div>
+</div></section>
+
+<section class="seksjon" id="tider" style="padding-top:0"><div class="wrap tider">
+  <div><span class="etikett rv">Åpningstider</span><h2 class="rv">Vi er her<br><span class="s">hver dag.</span></h2>
+    <div class="tabell rv d1" id="tabell" style="margin-top:40px"></div>
+    <p class="rv d2" style="color:var(--mut);font-size:14px;margin-top:14px">Åpningstidene er hentet fra Wolt og kontrolleres før siden publiseres.</p></div>
+  <div class="ur rv d1"><svg viewBox="0 0 200 200" id="ur"></svg></div>
+</div></section>
+
+<section class="seksjon mork"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Fra kjøkkenet</span><h2 class="rv">Varmt fra<br><span class="s">wokken.</span></h2></div><p class="rv d1">Her kommer bilder av egne retter og lokalet. Bildene under er eksempler.</p></div>
+  <div class="gal">
+    <figure class="rv" data-cur="stor"><img src="../assets/foto/mat-8.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/mat-4.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/mat-10.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/mat-11.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/mat-5.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d3" data-cur="stor"><img src="../assets/foto/mat-7.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+  </div>
+</div></section>
+
+<section class="seksjon"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Kan jeg bestille bord?<i></i></button><div class="svar"><div><p>Ja. Send skjemaet under, så bekrefter vi bordet.</p></div></div></div>
+    <div class="sp"><button>Har dere vegetarretter?<i></i></button><div class="svar"><div><p>Her skriver vi hvilke retter som passer for vegetarianere, og hvilke som kan lages uten kjøtt.</p></div></div></div>
+    <div class="sp"><button>Hvordan finner jeg allergener?<i></i></button><div class="svar"><div><p>Allergener merkes i menyen. Spør oss gjerne når du bestiller, så hjelper vi deg.</p></div></div></div>
+    <div class="sp"><button>Tar dere større selskap?<i></i></button><div class="svar"><div><p>Ta kontakt med antall personer og dato, så finner vi en løsning.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Bord og henting</span><h2 class="rv">Velkommen<br><span class="s">til bords.</span></h2>
+      <a class="tlf rv d1" href="mailto:post@guilinrestaurant.no" style="font-size:clamp(30px,3.6vw,58px)">post@guilinrestaurant.no</a>
+      <div class="kinfo rv d2">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Strandgata 10A, 6415 Molde</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Man–lør 12–23 · Søn 12–22</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Bestill bord</h3><p>Vi bekrefter så fort vi kan.</p>
+      <span class="lbl">Antall personer</span>
+      <div class="chips"><button type="button">1–2</button><button type="button" class="p">3–4</button><button type="button">5–8</button><button type="button">Flere</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><input id="f4" placeholder=" " autocomplete="off"><label for="f4">Dato og klokkeslett</label></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Ønsker eller allergier</label></div>
+      <button type="submit" class="btn btn-a send">Send forespørsel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Strandgata+10A,+6415+Molde&z=15&output=embed"></iframe>
+    <div class="nal"><div><b>Gui Lin Restaurant</b><span>Strandgata 10A, Molde</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Strandgata+10A,+6415+Molde" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="19" fill="#a8192a"/><text x="19" y="25.5" font-family="Noto Serif SC,serif" font-weight="600" font-size="17" text-anchor="middle" fill="#f0cd8a">桂</text></svg><span>Gui Lin<small>Restaurant · Molde</small></span></a><p style="max-width:34ch">Kinesisk og thai i Strandgata, midt i Molde sentrum.</p></div>
+    <div><h5>Meny</h5><a href="#meny">Supper</a><a href="#meny">Dumplings</a><a href="#meny">Wok</a><a href="#meny">Thai</a></div>
+    <div><h5>Snarveier</h5><a href="#bestill">Hent og levering</a><a href="#tider">Åpningstider</a><a href="#kontakt">Bestill bord</a></div>
+    <div><h5>Kontakt</h5><a href="mailto:post@guilinrestaurant.no">E-post</a><p>Strandgata 10A<br>6415 Molde</p></div>
+  </div>
+  <div class="gigant" style="--gs:21vw;font-family:var(--disp);font-style:italic;font-weight:500">Gui Lin</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Gui Lin Restaurant AS · Org.nr. 927 415 275</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="#meny">Se menyen</a><a class="btn btn-d" href="https://wolt.com/nb/nor/molde" target="_blank" rel="noopener" style="background:#fff;color:var(--ink)">Wolt</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+const bg=document.querySelector('.hero .bg');
+Kjerne({nokkel:'gl-sett',loader:1500,ramme:(y,vh)=>{if(y<vh)bg.style.transform=`translateY(${y*.25}px)`}});
+/* åpningstider: man–lør 12–23, søn 12–22 */
+const dager=['Søndag','Mandag','Tirsdag','Onsdag','Torsdag','Fredag','Lørdag'],stenger=d=>d===0?22:23;
+const n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,open=t>=12&&t<stenger(d);
+const ap=document.getElementById('apen');ap.classList.toggle('stengt',!open);
+ap.querySelector('span').textContent=open?`Åpent nå · til ${stenger(d)}:00`:(t<12?'Stengt · åpner 12:00':'Stengt · åpner i morgen 12:00');
+document.getElementById('tabell').innerHTML=[1,2,3,4,5,6,0].map(x=>`<div class="${x===d?'idag':''}"><span>${dager[x]}</span><span>12:00 – ${stenger(x)}:00</span></div>`).join('');
+/* urskive med åpningstid markert */
+const ur=document.getElementById('ur');let h='<circle cx="100" cy="100" r="92" fill="#fff" stroke="rgba(28,18,16,.12)"/>';
+const pol=(r,a)=>[100+r*Math.sin(a),100-r*Math.cos(a)];
+const bue=(fra,til,r)=>{const a1=fra/24*2*Math.PI,a2=til/24*2*Math.PI,[x1,y1]=pol(r,a1),[x2,y2]=pol(r,a2);return`M${x1} ${y1} A${r} ${r} 0 ${til-fra>12?1:0} 1 ${x2} ${y2}`};
+h+=`<path d="${bue(12,stenger(d),78)}" fill="none" stroke="#a8192a" stroke-width="12" stroke-linecap="round"/>`;
+for(let i=0;i<24;i++){const[a,b]=pol(88,i/24*2*Math.PI),[c,e]=pol(i%6?84:80,i/24*2*Math.PI);h+=`<line x1="${a}" y1="${b}" x2="${c}" y2="${e}" stroke="#1c1210" stroke-width="${i%6?1:2}" opacity="${i%6?.3:.8}"/>`;
+ if(i%6===0){const[tx,ty]=pol(64,i/24*2*Math.PI);h+=`<text x="${tx}" y="${ty+4}" text-anchor="middle" font-family="Inter" font-size="10" fill="#6b5a50">${String(i).padStart(2,'0')}</text>`}}
+const[vx,vy]=pol(70,t/24*2*Math.PI);h+=`<line x1="100" y1="100" x2="${vx}" y2="${vy}" stroke="#1c1210" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#e2b25e"/>`;
+h+=`<text x="100" y="130" text-anchor="middle" font-family="Cormorant" font-style="italic" font-size="18" fill="#a8192a">${open?'Åpent nå':'Stengt nå'}</text>`;
+ur.innerHTML=h;
+/* meny */
+const M=[
+ [['Peking-suppe','酸辣汤','Sterk og syrlig suppe med tofu, bambusskudd og egg.','sterk'],['Wonton-suppe','馄饨汤','Klar buljong med små dumplings.',''],['Mais- og kyllingsuppe','玉米汤','Mild og kremet.','']],
+ [['Dampede dumplings','蒸饺','Fylt med svinekjøtt og vårløk, servert med soyadipp.',''],['Stekte dumplings','锅贴','Sprø i bunnen, saftige inni.',''],['Vegetar-dumplings','素饺','Med kål, sopp og glassnudler.','vegetar']],
+ [['Kylling med cashew','腰果鸡丁','Wokket med paprika, løk og cashewnøtter.',''],['Søt og sur svin','咕噜肉','Sprøstekt med ananas og paprika.',''],['Stekte nudler','炒面','Med grønnsaker og valgfritt kjøtt.','']],
+ [['Biff i sort bønnesaus','豉汁牛肉','Mør biff, paprika og løk i sort bønnesaus.',''],['Mongolsk biff','蒙古牛肉','Med vårløk og søt soyaglasur.',''],['Sterk Sichuan-biff','川味牛肉','Med chili og sichuanpepper.','sterk']],
+ [['Rød curry','红咖喱','Med kokosmelk, bambusskudd og thaibasilikum.','sterk'],['Pad thai','泰式炒河粉','Risnudler med egg, peanøtter og lime.',''],['Grønn curry','绿咖喱','Frisk og aromatisk, med grønnsaker.','sterk']]];
+const rr=document.getElementById('retter'),fb=[...document.querySelectorAll('#faner button')],mb=[...document.querySelectorAll('#mb img')];
+function vis(k){fb.forEach((b,i)=>b.classList.toggle('p',i===k));mb.forEach((b,i)=>b.classList.toggle('p',i===k));
+ rr.innerHTML=M[k].map((r,i)=>`<div class="rett" style="animation-delay:${i*.07}s"><span class="nr">${k+1}.${i+1}</span><div><h4>${r[0]}<small>${r[1]}</small></h4><p>${r[2]}</p></div>${r[3]?`<span class="tag ${r[3]==='sterk'?'sterk':''}">${r[3]}</span>`:'<span></span>'}</div>`).join('')}
+fb.forEach((b,i)=>b.onclick=()=>vis(i));vis(0);
+})();
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

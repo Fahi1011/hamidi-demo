@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TK Maskindrift AS – Grunnarbeid, sprengning og maskinutleie på Gressvik (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for TK Maskindrift AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#1a1c1b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c6f135'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='900' font-size='15' text-anchor='middle' fill='%231a1c1b'%3ETK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#ebeae5;--bg2:#dfddd5;--ink:#1a1c1b;--mut:#5b5d58;--mut2:#999b94;--dark:#1a1c1b;--dark2:#232624;--dark3:#2e322f;
+--acc:#c6f135;--acc2:#d8ff5c;--accink:#1a1c1b;--line:rgba(26,28,27,.13);
+--disp:'Big Shoulders Display',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+.logo{font-weight:900;text-transform:uppercase;font-size:23px;letter-spacing:.01em}
+h2{font-weight:900;text-transform:uppercase;letter-spacing:-.005em;font-size:clamp(48px,6.6vw,104px);line-height:.88}
+h2 .s{text-transform:none;font-weight:400;letter-spacing:-.02em;color:#6c8f00}
+.mork h2 .s{color:var(--acc)}
+.etikett{color:#5e7d00}.mork .etikett{color:var(--acc)}
+
+/* preloader: sprengning */
+#laster .tall{font:900 120px var(--disp);color:var(--acc);line-height:1;min-width:90px;text-align:center}
+#laster .tall.bom{animation:bom .5s var(--ease) forwards}
+@keyframes bom{to{transform:scale(3);opacity:0;filter:blur(8px)}}
+
+/* hero */
+.hero{position:relative;height:100vh;min-height:740px;max-height:1100px;color:#fff;overflow:hidden;background:var(--dark);isolation:isolate}
+.hero .bg{position:absolute;inset:-4% 0 0;z-index:-2;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.14);transition:transform 2.6s var(--ease)}
+.klar .bg img{transform:scale(1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(26,28,27,.6),rgba(26,28,27,.1) 35%,rgba(26,28,27,.4) 60%,rgba(26,28,27,.97)),linear-gradient(90deg,rgba(26,28,27,.6),transparent 60%)}
+.hero .inn{position:absolute;left:0;right:0;bottom:0;padding-bottom:64px}
+.kicker{color:var(--acc)}
+h1{font-family:var(--disp);font-weight:900;font-size:clamp(72px,13vw,220px);line-height:.8;text-transform:uppercase;margin:20px 0 28px;letter-spacing:-.01em}
+h1 .s{text-transform:none;font-weight:400;color:var(--acc);font-size:.7em;letter-spacing:-.03em}
+h1 .stein{color:var(--acc)}
+.hero .nede{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.hero .lead{font-size:19px;color:#dadbd6;max-width:480px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.fylker{position:absolute;right:4vw;top:150px;display:grid;gap:6px;text-align:right;font:800 15px var(--disp);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.fylker b{color:var(--acc);font-weight:800}
+.stripe dd{font-weight:800;font-size:32px;text-transform:uppercase}
+.stripe dd .s{color:var(--acc);text-transform:none;font-size:26px}
+
+/* prosjektløp */
+.lop{position:relative}
+.lop .spor{height:6px;background:var(--lined);border-radius:6px;margin:10px 0 0;position:relative;overflow:hidden}
+.lop .spor i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--acc);border-radius:6px;transition:width .8s var(--ease)}
+.faser{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:-20px}
+.faser button{text-align:left;padding:34px 18px 0 0;color:var(--mut2);transition:color .4s;position:relative}
+.faser button::before{content:"";position:absolute;top:13px;left:0;width:20px;height:20px;border-radius:50%;background:var(--dark);border:3px solid var(--dark3);transition:all .4s}
+.faser button.p,.faser button.ferdig{color:#fff}
+.faser button.ferdig::before{border-color:var(--acc);background:var(--acc)}
+.faser button.p::before{border-color:var(--acc);background:var(--dark);box-shadow:0 0 0 8px rgba(198,241,53,.15)}
+.faser b{display:block;font:900 30px var(--disp);text-transform:uppercase;letter-spacing:.01em;margin-top:14px}
+.faser small{font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.fasevis{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;margin-top:60px;align-items:center}
+.fasevis .bilde{position:relative;border-radius:calc(var(--r)*1.2);overflow:hidden;aspect-ratio:4/3}
+.fasevis .bilde img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s,transform 1.4s var(--ease)}
+.fasevis .bilde img.p{opacity:1;transform:none}
+.fasevis h3{font:900 64px/.9 var(--disp);text-transform:uppercase}
+.fasevis p{color:var(--mut2);margin-top:18px;max-width:46ch}
+.fasevis .nav2{display:flex;gap:10px;margin-top:28px}
+.fasevis .nav2 button{width:54px;height:54px;border-radius:50%;border:1px solid var(--lined);display:grid;place-items:center;transition:all .3s}
+.fasevis .nav2 button:hover{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+.fasevis .nav2 svg{width:20px}
+
+/* steinvelger */
+.steinv{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:calc(var(--r)*1.4);overflow:hidden;background:var(--dark);color:#fff;min-height:560px}
+.steinv .flate{position:relative;overflow:hidden}
+.steinv .flate div{position:absolute;inset:0;background-size:cover;background-position:center;clip-path:circle(0 at var(--x,50%) var(--y,50%));transition:clip-path 1s var(--ease2)}
+.steinv .flate div.p{clip-path:circle(150% at var(--x,50%) var(--y,50%))}
+.steinv .t{padding:60px 56px;display:flex;flex-direction:column;justify-content:center}
+.steinv h3{font:900 72px/.9 var(--disp);text-transform:uppercase;margin:16px 0 14px}
+.steinv p{color:var(--mut2);max-width:40ch}
+.typer{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
+.typer button{display:flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:100px;border:1px solid var(--lined);font-size:15px;transition:all .3s}
+.typer button span{width:32px;height:32px;border-radius:50%;background-size:cover;background-position:center}
+.typer button.p{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+.bruk{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.bruk span{font-size:13px;padding:6px 12px;border-radius:6px;background:var(--dark3);color:#ddd}
+
+/* utleie */
+.utleie{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.maskin{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 26px 26px;display:flex;flex-direction:column;gap:12px;transition:transform .5s var(--ease),box-shadow .5s;position:relative;overflow:hidden}
+.maskin:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+.maskin svg{width:100%;height:90px;color:var(--ink)}
+.maskin svg .g{fill:var(--acc)}
+.maskin h4{font:900 30px var(--disp);text-transform:uppercase}
+.maskin p{color:var(--mut);font-size:15px}
+.maskin a{margin-top:auto;font-weight:600;font-size:14px;display:flex;gap:8px;align-items:center}
+.maskin a svg{width:16px;height:16px}
+
+@media (max-width:980px){
+  .hero{min-height:700px;height:94vh}.fylker{display:none}.hero .lead{font-size:17px}
+  .faser{grid-template-columns:repeat(5,1fr)}.faser b{font-size:16px}.faser small{display:none}.faser button{padding-right:6px}
+  .fasevis{grid-template-columns:1fr;gap:28px}.fasevis h3{font-size:48px}
+  .steinv{grid-template-columns:1fr}.steinv .flate{height:300px}.steinv .t{padding:36px 24px}.steinv h3{font-size:54px}
+  .utleie{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){.utleie{grid-template-columns:1fr}}
+.hero .kicker{text-shadow:0 1px 14px rgba(0,0,0,.75),0 0 2px rgba(0,0,0,.5)}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="tall" id="ned">3</div><div class="navn">TK MASKINDRIFT</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til TK Maskindrift AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#c6f135"/><text x="19" y="26" font-family="Big Shoulders Display,Arial" font-weight="900" font-size="19" text-anchor="middle" fill="#1a1c1b">TK</text></svg><span>TK Maskindrift<small>Grunnarbeid · Utleie</small></span></a>
+  <div class="menu"><a href="#tjenester">Tjenester</a><a href="#lop">Prosjektløp</a><a href="#stein">Stein</a><a href="#utleie">Utleie</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="tel:+4741909910"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>41 90 99 10</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#tjenester"><span>01</span>Tjenester</a><a class="st" href="#lop"><span>02</span>Prosjektløp</a><a class="st" href="#stein"><span>03</span>Stein</a><a class="st" href="#utleie"><span>04</span>Utleie</a><a class="st" href="#kontakt"><span>05</span>Kontakt</a></div><div class="bunn">41 90 99 10<br>post@tkmaskin.no<br>Vikerhavna 13, Gressvik</div></div>
+
+<header class="hero" id="top">
+  <div class="bg"><img src="../assets/foto/grav-5.jpg" alt="" fetchpriority="high"></div>
+  <div class="fylker fade"><span><b>●</b> Østfold</span><span>Akershus</span><span>Oslo</span></div>
+  <div class="inn"><div class="wrap">
+    <span class="kicker fade"><i></i>Maskinentreprenør på Gressvik siden 2016</span>
+    <h1><span class="l"><span>Grunnen</span></span><span class="l"><span>er <span class="stein">alt.</span></span></span></h1>
+    <div class="nede">
+      <p class="lead fade">Graving, sprengning, drenering og planering for private, utbyggere og entreprenører. Med egne maskiner, egne lastebiler og folk som har gjort dette lenge.</p>
+      <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Bestill befaring <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#utleie">Lei maskin</a></div>
+    </div>
+  </div></div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Etablert</dt><dd>2016</dd></div><div><dt>Ansatte</dt><dd><span data-til="19">19</span></dd></div><div><dt>Område</dt><dd>Østfold <span class="s">og omegn</span></dd></div><div><dt>Org.nr.</dt><dd>916 867 433</dd></div>
+</div></div>
+
+<section class="seksjon" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Tjenester</span><h2 class="rv">Alt under<br><span class="s">og rundt huset.</span></h2></div><p class="rv d1">Én entreprenør for hele grunnarbeidet. Det betyr færre ledd, færre misforståelser og en jobb som går fortere.</p></div>
+  <div class="liste" id="liste">
+    <a href="#kontakt" class="rad2 rv" data-img="grav-2" data-v="Graving"><span class="nr">01</span><h3>Graving og tomt</h3><p>Utgraving for hus, hytte og tilbygg, klart til grunnmur.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/grav-2.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="grav-4" data-v="Sprengning"><span class="nr">02</span><h3>Sprengning</h3><p>Fjell som må bort, sprengt og fjernet trygt og etter reglene.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/grav-4.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="grav-3" data-v="Drenering"><span class="nr">03</span><h3>Drenering</h3><p>Ny drenering og fuktsikring rundt grunnmuren.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/grav-3.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="grav-7" data-v="Planering"><span class="nr">04</span><h3>Planering og utomhus</h3><p>Oppkjørsler, plasser og terreng, klart for asfalt, belegg eller plen.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/grav-7.jpg" alt="" loading="lazy"></div></a>
+    <a href="#kontakt" class="rad2 rv" data-img="stein-mur" data-v="Mur"><span class="nr">05</span><h3>Murer og steinarbeid</h3><p>Natursteinsmurer, trapper og kanter i granitt og skifer.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/stein-mur.jpg" alt="" loading="lazy"></div></a>
+    <a href="#utleie" class="rad2 rv" data-img="grav-6" data-v="Utleie"><span class="nr">06</span><h3>Maskin- og bilutleie</h3><p>Lei maskin eller lastebil uten fører, når du vil gjøre jobben selv.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/grav-6.jpg" alt="" loading="lazy"></div></a>
+  </div>
+</div></section>
+
+<section class="seksjon mork" id="lop"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Prosjektløp</span><h2 class="rv">Fra tomt<br><span class="s">til ferdig.</span></h2></div><p class="rv d1">Slik går en typisk tomtejobb. Trykk deg gjennom fasene, eller la den gå av seg selv.</p></div>
+  <div class="lop rv">
+    <div class="spor"><i id="lopbar"></i></div>
+    <div class="faser" id="faser">
+      <button class="p"><small>Fase 1</small><b>Befaring</b></button><button><small>Fase 2</small><b>Sprengning</b></button><button><small>Fase 3</small><b>Graving</b></button><button><small>Fase 4</small><b>Drenering</b></button><button><small>Fase 5</small><b>Utomhus</b></button>
+    </div>
+  </div>
+  <div class="fasevis rv d1">
+    <div class="bilde" data-cur="stor"><img class="p" src="../assets/foto/grav-8.jpg" alt=""><img src="../assets/foto/grav-4.jpg" alt=""><img src="../assets/foto/grav-2.jpg" alt=""><img src="../assets/foto/grav-3.jpg" alt=""><img src="../assets/foto/grav-7.jpg" alt=""><span class="eks">Eksempelbilde</span></div>
+    <div><h3 id="fh">Befaring</h3><p id="fp"></p>
+      <div class="nav2"><button id="fb" aria-label="Forrige"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button id="ff" aria-label="Neste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div>
+  </div>
+</div></section>
+
+<section class="seksjon" id="stein"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Steinarbeid</span><h2 class="rv">Velg<br><span class="s">steinen.</span></h2></div><p class="rv d1">Murer og trapper i naturstein holder i generasjoner. Trykk på en steintype og se hvordan den kan brukes.</p></div>
+  <div class="steinv rv">
+    <div class="flate" id="flate" data-cur="stor" data-curtekst="Stein"><div class="p" style="background-image:url(../assets/foto/stein-mur.jpg)"></div><div style="background-image:url(../assets/foto/stein-trapp.jpg)"></div><div style="background-image:url(../assets/foto/stein-trapp2.jpg)"></div><span class="eks">Eksempelbilde</span></div>
+    <div class="t"><span class="etikett" style="color:var(--acc)" id="snr">01 / 03</span><h3 id="sh">Granitt</h3><p id="sp"></p><div class="bruk" id="sb"></div>
+      <div class="typer" id="typer"><button class="p"><span style="background-image:url(../assets/foto/stein-mur.jpg)"></span>Granitt</button><button><span style="background-image:url(../assets/foto/stein-trapp.jpg)"></span>Skifer</button><button><span style="background-image:url(../assets/foto/stein-trapp2.jpg)"></span>Naturstein</button></div></div>
+  </div>
+</div></section>
+
+<section class="seksjon" id="utleie" style="padding-top:0"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Utleie</span><h2 class="rv">Gjør det<br><span class="s">selv?</span></h2></div><p class="rv d1">Vi leier ut maskiner og lastebiler uten fører. Ring for å høre hva som er ledig.</p></div>
+  <div class="utleie">
+    <div class="maskin rv"><svg viewBox="0 0 160 90" fill="currentColor"><rect class="g" x="40" y="38" width="62" height="26" rx="4"/><rect x="70" y="22" width="30" height="20" rx="3" opacity=".85"/><path d="M40 44 L18 18 L6 30 L14 34 L20 28 L34 50Z"/><rect x="30" y="66" width="84" height="14" rx="7"/></svg><h4>Gravemaskin</h4><p>Fra minigraver til større maskiner, med skuffer etter jobben.</p><a href="#kontakt">Spør om ledig <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="maskin rv d1"><svg viewBox="0 0 160 90" fill="currentColor"><rect class="g" x="50" y="34" width="70" height="30" rx="5"/><rect x="88" y="16" width="28" height="22" rx="3" opacity=".85"/><path d="M50 40 L20 40 L12 58 L34 64 L50 56Z"/><circle cx="64" cy="72" r="12"/><circle cx="108" cy="72" r="12"/></svg><h4>Hjullaster</h4><p>Til lasting, flytting av masser og vintervedlikehold.</p><a href="#kontakt">Spør om ledig <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="maskin rv d2"><svg viewBox="0 0 160 90" fill="currentColor"><path class="g" d="M20 30 L90 30 L84 60 L26 60Z"/><rect x="94" y="34" width="40" height="26" rx="4" opacity=".85"/><circle cx="44" cy="70" r="11"/><circle cx="114" cy="70" r="11"/></svg><h4>Dumper</h4><p>Når massene skal flyttes der lastebilen ikke kommer til.</p><a href="#kontakt">Spør om ledig <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="maskin rv d3"><svg viewBox="0 0 160 90" fill="currentColor"><rect class="g" x="10" y="26" width="94" height="36" rx="3"/><path d="M106 34 L132 34 L148 50 L148 62 L106 62Z" opacity=".85"/><circle cx="34" cy="70" r="10"/><circle cx="58" cy="70" r="10"/><circle cx="130" cy="70" r="10"/></svg><h4>Lastebil</h4><p>Tipp- og krokbil til massetransport, uten fører.</p><a href="#kontakt">Spør om ledig <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</div></section>
+
+<section style="padding-bottom:150px"><div class="wrap">
+  <div class="omr rv"><img src="../assets/foto/grav-1.jpg" alt="" loading="lazy">
+    <div class="t"><span class="etikett" style="color:var(--acc)">Område</span><h2>Fra Hvaler <span class="s">til Oslo.</span></h2><p>Vi holder til på Gressvik og tar oppdrag i hele Østfold, Akershus og Oslo.</p>
+      <div class="steder"><span class="her">Gressvik</span><span>Fredrikstad</span><span>Sarpsborg</span><span>Hvaler</span><span>Råde</span><span>Moss</span><span>Akershus</span><span>Oslo</span></div></div>
+    <div class="radar"><i></i><i></i><i></i><b></b><span>Gressvik</span></div>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:24px;max-width:340px">Finner du ikke svaret, er det bare å ringe.</p></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Tar dere private oppdrag?<i></i></button><div class="svar"><div><p>Ja. Vi jobber for både private, utbyggere og entreprenører, store og små jobber.</p></div></div></div>
+    <div class="sp"><button>Kan dere ta hele grunnarbeidet?<i></i></button><div class="svar"><div><p>Ja. Sprengning, graving, drenering, tilbakefylling og utomhus, så du slipper å koordinere flere firma.</p></div></div></div>
+    <div class="sp"><button>Hvordan fungerer maskinutleie?<i></i></button><div class="svar"><div><p>Du leier maskinen eller bilen uten fører for dager eller uker. Ring, så sjekker vi hva som er ledig.</p></div></div></div>
+    <div class="sp"><button>Hvordan får jeg pris?<i></i></button><div class="svar"><div><p>Send skjemaet med en kort beskrivelse og gjerne bilder eller tegninger. På større jobber tar vi befaring først.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Kontakt</span><h2 class="rv">Hva skal<br><span class="s">gjøres?</span></h2>
+      <a class="tlf rv d1" href="tel:+4741909910">41 90 99 10</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@tkmaskin.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@tkmaskin.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Vikerhavna 13, 1622 Gressvik</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 916 867 433</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Bestill befaring</h3><p>Tar under ett minutt. Vi tar kontakt så fort vi kan.</p>
+      <span class="lbl">Hva gjelder det?</span>
+      <div class="chips" id="chips"><button type="button" class="p">Graving</button><button type="button">Sprengning</button><button type="button">Drenering</button><button type="button">Planering</button><button type="button">Mur</button><button type="button">Utleie</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><input id="f4" placeholder=" " autocomplete="off"><label for="f4">Adresse for jobben</label></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Kort om jobben</label></div>
+      <button type="submit" class="btn btn-a send">Send forespørsel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Vikerhavna+13,+1622+Gressvik&z=12&output=embed"></iframe>
+    <div class="nal"><div><b>TK Maskindrift AS</b><span>Vikerhavna 13, Gressvik</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Vikerhavna+13,+1622+Gressvik" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#c6f135"/><text x="19" y="26" font-family="Big Shoulders Display,Arial" font-weight="900" font-size="19" text-anchor="middle" fill="#1a1c1b">TK</text></svg><span>TK Maskindrift<small>Grunnarbeid · Utleie</small></span></a><p style="max-width:34ch">Graving, sprengning, drenering og maskinutleie fra Gressvik siden 2016.</p></div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Graving og tomt</a><a href="#tjenester">Sprengning</a><a href="#tjenester">Drenering</a><a href="#stein">Steinarbeid</a></div>
+    <div><h5>Snarveier</h5><a href="#lop">Prosjektløp</a><a href="#utleie">Maskinutleie</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4741909910">41 90 99 10</a><a href="mailto:post@tkmaskin.no">E-post</a><p>Vikerhavna 13<br>1622 Gressvik</p></div>
+  </div>
+  <div class="gigant" style="--gs:19vw">TK MASKIN</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> TK Maskindrift AS · Org.nr. 916 867 433</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="tel:+4741909910">Ring 41 90 99 10</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Send melding</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+const bg=document.querySelector('.hero .bg'),ned=document.getElementById('ned');
+if(ned){let n=3;const t=setInterval(()=>{n--;if(n>0)ned.textContent=n;else{ned.textContent='0';ned.classList.add('bom');clearInterval(t)}},380)}
+Kjerne({nokkel:'tk-sett',loader:1500,ramme:(y,vh)=>{if(y<vh)bg.style.transform=`translateY(${y*.25}px)`}});
+/* prosjektløp */
+const F=[['Befaring','Vi kommer ut, ser på tomta, fjellet og hvor vannet går. Du får et tydelig tilbud og en plan.'],
+['Sprengning','Fjell som står i veien, bores og sprenges kontrollert, med varsling av naboer og dekking.'],
+['Graving','Masser graves ut til riktig nivå, og det som ikke skal brukes, kjøres bort med egne biler.'],
+['Drenering','Drensrør, isolasjon og fuktsikring rundt grunnmuren, så kjelleren holder seg tørr.'],
+['Utomhus','Tilbakefylling, oppkjørsel, murer og terreng. Vi rydder og går over resultatet med deg.']];
+const fb=[...document.querySelectorAll('#faser button')],fi=[...document.querySelectorAll('.fasevis .bilde img')],bar=document.getElementById('lopbar');
+let akt=0,auto=true,tid;
+function fase(i){akt=(i+5)%5;fb.forEach((b,j)=>{b.classList.toggle('p',j===akt);b.classList.toggle('ferdig',j<akt)});fi.forEach((b,j)=>b.classList.toggle('p',j===akt));
+ bar.style.width=(akt/4*100)+'%';document.getElementById('fh').textContent=F[akt][0];document.getElementById('fp').textContent=F[akt][1]}
+fb.forEach((b,i)=>b.onclick=()=>{auto=false;fase(i)});
+document.getElementById('ff').onclick=()=>{auto=false;fase(akt+1)};document.getElementById('fb').onclick=()=>{auto=false;fase(akt-1)};
+fase(0);
+new IntersectionObserver(es=>{if(es[0].isIntersecting&&!tid)tid=setInterval(()=>{if(auto)fase(akt+1)},3600)},{threshold:.3}).observe(document.getElementById('lop'));
+/* steinvelger */
+const S=[['Granitt','Hard og nesten evigvarende. Passer til murer, trapper og kantstein som skal tåle frost, salt og tunge biler.',['Støttemurer','Trapper','Kantstein','Pullerter']],
+['Skifer','Flat og vakker stein som gir et rolig og eksklusivt preg. Fin til trapper, ganger og terrasser.',['Trapper','Ganger','Terrasser','Murkrone']],
+['Naturstein','Stein fra stedet eller fra nærområdet, lagt som tørrmur. Naturlig og vedlikeholdsfritt.',['Tørrmurer','Hagemurer','Bed','Skråninger']]];
+const fl=[...document.querySelectorAll('#flate div')],tb=[...document.querySelectorAll('#typer button')];
+let cur=0;function stein(i){
+ cur=i;fl.forEach((d,j)=>{d.style.zIndex=j===i?2:1;if(j===i)d.classList.add('p');else setTimeout(()=>{if(cur!==j)d.classList.remove('p')},1000)});tb.forEach((b,j)=>b.classList.toggle('p',j===i));
+ document.getElementById('snr').textContent='0'+(i+1)+' / 03';document.getElementById('sh').textContent=S[i][0];document.getElementById('sp').textContent=S[i][1];
+ document.getElementById('sb').innerHTML=S[i][2].map(x=>`<span>${x}</span>`).join('')}
+tb.forEach((b,i)=>b.onclick=()=>stein(i));stein(0);
+})();
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

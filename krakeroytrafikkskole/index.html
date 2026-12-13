@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kråkerøy Trafikkskole – Ta lappen i Fredrikstad (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Kråkerøy Trafikkskole AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#0e1a26">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff5a36'/%3E%3Cpath d='M11 7v18h11' stroke='%23fff' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#f5f2ec;--bg2:#ebe6dc;--ink:#0e1a26;--mut:#56606b;--mut2:#939ba4;--dark:#0e1a26;--dark2:#152433;--dark3:#1f3043;
+--acc:#ff5a36;--acc2:#ff8a6e;--accink:#fff;--line:rgba(14,26,38,.12);
+--disp:'Bricolage Grotesque',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+.logo{font-weight:800;letter-spacing:-.04em;font-size:21px}
+h2{font-weight:800;letter-spacing:-.05em;font-size:clamp(44px,6vw,94px);line-height:.94}
+
+/* preloader: trafikklys */
+#laster .lys3{display:flex;flex-direction:column;gap:10px;background:#1b2a3a;padding:14px;border-radius:30px}
+#laster .lys3 i{width:34px;height:34px;border-radius:50%;background:#2a3b4d}
+#laster .lys3 i:nth-child(1){animation:r 1.4s steps(1) forwards}
+#laster .lys3 i:nth-child(2){animation:y 1.4s steps(1) forwards}
+#laster .lys3 i:nth-child(3){animation:g 1.4s steps(1) forwards}
+@keyframes r{0%{background:#ff4b3a;box-shadow:0 0 24px #ff4b3a}45%{background:#ff4b3a}70%,100%{background:#2a3b4d;box-shadow:none}}
+@keyframes y{0%,44%{background:#2a3b4d}45%{background:#ffc93a;box-shadow:0 0 24px #ffc93a}70%,100%{background:#2a3b4d;box-shadow:none}}
+@keyframes g{0%,69%{background:#2a3b4d}70%,100%{background:#3ae07a;box-shadow:0 0 28px #3ae07a}}
+
+/* hero */
+.hero{position:relative;height:100vh;min-height:720px;max-height:1100px;color:#fff;overflow:hidden;background:var(--dark);isolation:isolate}
+.hero .bg{position:absolute;inset:-4% 0 0;z-index:-2;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 2.6s var(--ease)}
+.klar .bg img{transform:scale(1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,26,38,.6),rgba(14,26,38,.1) 35%,rgba(14,26,38,.4) 60%,rgba(14,26,38,.97)),linear-gradient(90deg,rgba(14,26,38,.55),transparent 60%)}
+.hero .inn{position:absolute;left:0;right:0;bottom:0;padding-bottom:90px}
+.kicker{color:var(--acc2)}
+h1{font-family:var(--disp);font-weight:800;font-size:clamp(64px,11vw,190px);line-height:.86;letter-spacing:-.065em;margin:18px 0 28px}
+h1 .s{font-weight:400;color:var(--acc);letter-spacing:-.03em}
+.hero .nede{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.hero .lead{font-size:19px;color:#d3d9df;max-width:470px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.veistripe{position:absolute;left:0;right:0;bottom:34px;height:6px;background:repeating-linear-gradient(90deg,#fff 0 60px,transparent 60px 110px);opacity:.75;animation:kjor 1.1s linear infinite}
+@keyframes kjor{to{background-position:-110px 0}}
+.lskilt{position:absolute;right:5vw;top:150px;width:110px;height:110px;border-radius:16px;background:#fff;color:var(--ink);display:grid;place-items:center;font:800 76px var(--disp);box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(-8deg);animation:dump 5s ease-in-out infinite}
+@keyframes dump{50%{transform:rotate(-4deg) translateY(-8px)}}
+.stripe dd{font-weight:600}
+.stripe dd .s{color:var(--acc2)}
+
+/* veien til lappen */
+.veien{display:grid;grid-template-columns:180px 1fr;gap:50px;position:relative}
+.veispor{position:sticky;top:110px;height:calc(100vh - 160px);max-height:700px}
+.veispor svg{width:100%;height:100%}
+.veispor .asf{fill:none;stroke:#2a3442;stroke-width:46;stroke-linecap:round}
+.veispor .mid{fill:none;stroke:rgba(255,255,255,.35);stroke-width:2.5;stroke-dasharray:14 14}
+.veispor .fram{fill:none;stroke:var(--acc);stroke-width:5;stroke-linecap:round}
+.veispor .bil{transition:none}
+.trinn>div{min-height:62vh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid var(--lined);padding:40px 0;opacity:.3;transition:opacity .5s}
+.trinn>div.p{opacity:1}
+.trinn .n{font:600 14px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--acc2)}
+.trinn h3{font:800 clamp(38px,4.4vw,64px)/1 var(--disp);letter-spacing:-.05em;margin:12px 0 16px}
+.trinn p{color:var(--mut2);max-width:52ch;font-size:18px}
+.trinn ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.trinn li{padding:8px 14px;border-radius:100px;border:1px solid var(--lined);font-size:14px;color:#dfe4ea}
+.trinn li.v{border-color:var(--acc);color:#fff;background:rgba(255,90,54,.12)}
+
+/* quiz */
+.quiz{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.qkort{background:#fff;border:1px solid var(--line);border-radius:calc(var(--r)*1.3);padding:40px;position:relative;overflow:hidden;min-height:470px;display:flex;flex-direction:column}
+.qtop{display:flex;justify-content:space-between;align-items:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.qbar{display:flex;gap:6px}
+.qbar i{width:30px;height:5px;border-radius:5px;background:var(--bg2);transition:background .4s}
+.qbar i.r{background:#2bb673}.qbar i.f{background:var(--acc)}.qbar i.n{background:var(--ink)}
+.qspm{font:600 clamp(24px,2.4vw,32px)/1.15 var(--disp);letter-spacing:-.03em;margin:30px 0 26px}
+.qalt{display:grid;gap:10px}
+.qalt button{text-align:left;padding:17px 20px;border-radius:16px;border:1.5px solid var(--line);font-size:16px;display:flex;justify-content:space-between;align-items:center;transition:all .3s}
+.qalt button:hover:not(:disabled){border-color:var(--ink)}
+.qalt button.r{border-color:#2bb673;background:#e9f8f0}
+.qalt button.f{border-color:var(--acc);background:#fff0ec}
+.qalt button:disabled{cursor:default}
+.qforkl{margin-top:16px;color:var(--mut);font-size:15px;min-height:44px}
+.qneste{margin-top:auto;align-self:flex-end}
+.qslutt{text-align:center;margin:auto}
+.qslutt b{display:block;font:800 110px/1 var(--disp);letter-spacing:-.06em;color:var(--acc)}
+.qslutt p{color:var(--mut);margin:10px auto 26px;max-width:34ch}
+
+/* galleri */
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:280px 280px;gap:14px}
+.gal figure{position:relative;border-radius:18px;overflow:hidden}
+.gal figure:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+
+/* tilbud */
+.tilbud{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tk2{border-radius:var(--r);padding:36px 30px;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden;transition:transform .5s var(--ease)}
+.tk2:hover{transform:translateY(-8px)}
+.tk2.m{background:var(--dark);color:#fff;border-color:var(--dark)}
+.tk2 .ikon{width:56px;height:56px;border-radius:16px;background:var(--bg2);display:grid;place-items:center;color:var(--acc)}
+.tk2.m .ikon{background:var(--dark3)}
+.tk2 .ikon svg{width:26px}
+.tk2 h3{font:800 32px/1 var(--disp);letter-spacing:-.04em}
+.tk2 p{color:var(--mut)}.tk2.m p{color:var(--mut2)}
+.tk2 .pris{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+.tk2.m .pris{border-color:var(--lined);color:var(--mut2)}
+.tk2 .pris b{color:var(--acc);font:600 18px var(--disp)}
+
+@media (max-width:980px){
+  .hero{min-height:680px;height:92vh}.lskilt{width:76px;height:76px;font-size:52px;top:120px}.hero .lead{font-size:17px}
+  .veien{grid-template-columns:56px 1fr;gap:18px}
+  .veispor{top:90px;height:70vh}
+  .trinn>div{min-height:auto;opacity:1;padding:34px 0}
+  .trinn p{font-size:16px}
+  .quiz,.tilbud{grid-template-columns:1fr;gap:34px}
+  .qkort{padding:26px 20px;min-height:auto}
+  .gal{grid-template-columns:1fr 1fr;grid-template-rows:220px 160px 160px}
+  .gal figure:first-child{grid-column:span 2;grid-row:auto}
+}
+.hero .kicker{text-shadow:0 1px 14px rgba(0,0,0,.75),0 0 2px rgba(0,0,0,.5)}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="lys3"><i></i><i></i><i></i></div><div class="navn">KRÅKERØY TRAFIKKSKOLE</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Kråkerøy Trafikkskole AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#ff5a36"/><path d="M14 9v20h12" stroke="#fff" stroke-width="4.5"/></svg><span>Kråkerøy Trafikkskole<small>Fredrikstad</small></span></a>
+  <div class="menu"><a href="#tilbud">Kurs</a><a href="#veien">Veien til lappen</a><a href="#quiz">Teoriquiz</a><a href="#kontakt">Meld deg på</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="tel:+4792214116"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>922 14 116</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#tilbud"><span>01</span>Kurs</a><a class="st" href="#veien"><span>02</span>Veien til lappen</a><a class="st" href="#quiz"><span>03</span>Teoriquiz</a><a class="st" href="#kontakt"><span>04</span>Meld deg på</a></div><div class="bunn">922 14 116<br>post@krakeroytrafikkskole.no<br>Kråkerøyveien 2B, Kråkerøy</div></div>
+
+<header class="hero" id="top">
+  <div class="bg"><img src="../assets/foto/trafikk-3.jpg" alt="" fetchpriority="high"></div>
+  <div class="lskilt fade">L</div>
+  <div class="inn"><div class="wrap">
+    <span class="kicker fade"><i></i>Trafikkskole på Kråkerøy siden 2012</span>
+    <h1><span class="l"><span>Lappen.</span></span><span class="l"><span><span class="s">Uten stress.</span></span></span></h1>
+    <div class="nede">
+      <p class="lead fade">Trafikalt grunnkurs, kjøretimer og hele veien fram til førerprøven. Med lærere som tar seg tid, og som kjenner veiene i Fredrikstad.</p>
+      <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Meld deg på <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-glass mag" href="#quiz">Test deg selv</a></div>
+    </div>
+  </div></div>
+  <div class="veistripe"></div>
+</header>
+<div class="stripe"><div class="wrap rad">
+  <div><dt>Etablert</dt><dd>2012</dd></div><div><dt>Hos oss</dt><dd>Kråkerøy, <span class="s">Fredrikstad</span></dd></div><div><dt>Fra</dt><dd>15 år, grunnkurs</dd></div><div><dt>Org.nr.</dt><dd>999 241 352</dd></div>
+</div></div>
+
+<section class="seksjon" id="tilbud"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Kurs</span><h2 class="rv">Alt du trenger<br><span class="s">for å ta lappen.</span></h2></div><p class="rv d1">Start med grunnkurset, øv med oss og hjemme, og gå opp til prøven når du er klar.</p></div>
+  <div class="tilbud">
+    <div class="tk2 rv"><span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span><h3>Trafikalt grunnkurs</h3><p>Det første steget. Må være fullført før du kan øvelseskjøre, og inneholder blant annet førstehjelp og mørkekjøring.</p><div class="pris">Kursdatoer og pris: <b>legges inn her</b></div></div>
+    <div class="tk2 m rv d1"><span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 14.5V21M9.6 11.2 3.5 9.5M14.4 11.2l6.1-1.7"/></svg></span><h3>Kjøretimer klasse B</h3><p>Personbil. Timer tilpasset hvor du er, enten du starter helt fra null eller trenger litt finpuss før prøven.</p><div class="pris">Pakker og pris: <b>legges inn her</b></div></div>
+    <div class="tk2 rv d2"><span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Sikkerhetskurs og førerprøve</h3><p>Obligatoriske kurs på bane og på vei, og leie av bil til førerprøven.</p><div class="pris">Kursdatoer og pris: <b>legges inn her</b></div></div>
+  </div>
+</div></section>
+
+<section class="seksjon mork" id="veien"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Veien til lappen</span><h2 class="rv">Fire trinn<br><span class="s">fram til prøven.</span></h2></div><p class="rv d1">Opplæringen til klasse B er delt i fire trinn. Rull nedover og kjør gjennom dem.</p></div>
+  <div class="veien">
+    <div class="veispor"><svg viewBox="0 0 120 700" preserveAspectRatio="none" id="vsvg">
+      <path class="asf" id="vsti" d="M60 10 C110 120 10 220 60 350 C110 480 10 580 60 690"/>
+      <path class="mid" d="M60 10 C110 120 10 220 60 350 C110 480 10 580 60 690"/>
+      <path class="fram" id="vfram" d="M60 10 C110 120 10 220 60 350 C110 480 10 580 60 690"/>
+      <g id="vbil"><rect x="-10" y="-17" width="20" height="34" rx="7" fill="#fff"/><rect x="-7" y="-9" width="14" height="9" rx="2" fill="#0e1a26"/><rect x="-10" y="-17" width="20" height="5" rx="2" fill="#ff5a36"/></g>
+    </svg></div>
+    <div class="trinn" id="trinn">
+      <div><span class="n">Trinn 1</span><h3>Trafikalt grunnkurs</h3><p>Grunnleggende om trafikk, førstehjelp og mørkekjøring. Når kurset er bestått, kan du begynne å øvelseskjøre med en du kjenner.</p><ul><li class="v">Førstehjelp</li><li class="v">Mørkekjøring</li><li>Fra 15 år</li></ul></div>
+      <div><span class="n">Trinn 2</span><h3>Grunnleggende ferdigheter</h3><p>Du lærer å håndtere bilen trygt: start, stopp, svinger og rygging. Trinnet avsluttes med en veiledningstime.</p><ul><li class="v">Bilen og kontrollen</li><li>Veiledningstime</li></ul></div>
+      <div><span class="n">Trinn 3</span><h3>Trafikal del</h3><p>Kjøring i ekte trafikk, i byen og på landevei. Her tar du også sikkerhetskurset på øvingsbane, med glattkjøring.</p><ul><li class="v">Bykjøring</li><li class="v">Sikkerhetskurs på bane</li><li>Veiledningstime</li></ul></div>
+      <div><span class="n">Trinn 4</span><h3>Avsluttende opplæring</h3><p>Sikkerhetskurs på vei, med lengre kjøring på landevei. Så er du klar for førerprøven, og vi stiller med bil.</p><ul><li class="v">Sikkerhetskurs på vei</li><li class="v">Førerprøven</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="seksjon" id="quiz"><div class="wrap quiz">
+  <div><span class="etikett rv">Teoriquiz</span><h2 class="rv">Hvor godt<br><span class="s">kan du reglene?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:22px;max-width:420px">Fem raske spørsmål om trafikkregler. Perfekt for å se hvor du står før teoriprøven.</p></div>
+  <div class="qkort rv d1" id="qkort"></div>
+</div></section>
+
+<section class="seksjon mork" style="padding-top:0;padding-bottom:0"><div class="wrap" style="padding:120px 0">
+  <div class="hode"><div><span class="etikett rv">Hos oss</span><h2 class="rv">Trygghet<br><span class="s">bak rattet.</span></h2></div><p class="rv d1">Her kommer bilder av skolebilene og lærerne. Bildene under er eksempler.</p></div>
+  <div class="gal">
+    <figure class="rv" data-cur="stor"><img src="../assets/foto/trafikk-1.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/trafikk-4.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/trafikk-6.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d1" data-cur="stor"><img src="../assets/foto/trafikk-2.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+    <figure class="rv d2" data-cur="stor"><img src="../assets/foto/trafikk-7.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure>
+  </div>
+</div></section>
+
+<section class="seksjon"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:24px;max-width:340px">Finner du ikke svaret, er det bare å ringe.</p></div>
+  <div class="rv d1">
+    <div class="sp åpen"><button>Når kan jeg begynne?<i></i></button><div class="svar"><div><p>Du kan ta trafikalt grunnkurs fra du er 15 år, og øvelseskjøre bil fra du er 16. Førerprøven for klasse B kan tas når du er 18.</p></div></div></div>
+    <div class="sp"><button>Hvor mange kjøretimer trenger jeg?<i></i></button><div class="svar"><div><p>Det er veldig forskjellig. Mye øvelseskjøring hjemme betyr ofte færre timer hos oss. Vi gir deg en ærlig vurdering underveis.</p></div></div></div>
+    <div class="sp"><button>Kan jeg øvelseskjøre med foreldrene mine?<i></i></button><div class="svar"><div><p>Ja, når du har fullført trafikalt grunnkurs. Ledsageren må være over 25 år og ha hatt førerkort for bil sammenhengende i minst fem år.</p></div></div></div>
+    <div class="sp"><button>Låner jeg bil til førerprøven?<i></i></button><div class="svar"><div><p>Ja, du kan leie skolebilen til førerprøven, den bilen du er vant til å kjøre.</p></div></div></div>
+  </div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Meld deg på</span><h2 class="rv">Klar for<br><span class="s">første time?</span></h2>
+      <a class="tlf rv d1" href="tel:+4792214116">922 14 116</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@krakeroytrafikkskole.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@krakeroytrafikkskole.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Kråkerøyveien 2B, 1671 Kråkerøy</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 999 241 352</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Påmelding</h3><p>Vi tar kontakt og finner første time.</p>
+      <span class="lbl">Hva vil du melde deg på?</span>
+      <div class="chips" id="chips"><button type="button" class="p">Trafikalt grunnkurs</button><button type="button">Kjøretimer</button><button type="button">Sikkerhetskurs</button><button type="button">Førerprøve</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><input id="f4" placeholder=" " autocomplete="off"><label for="f4">Alder</label></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Hvor langt har du kommet?</label></div>
+      <button type="submit" class="btn btn-a send">Send påmelding <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Kråkerøyveien+2B,+1671+Kråkerøy&z=13&output=embed"></iframe>
+    <div class="nal"><div><b>Kråkerøy Trafikkskole</b><span>Kråkerøyveien 2B</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Kråkerøyveien+2B,+1671+Kråkerøy" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#ff5a36"/><path d="M14 9v20h12" stroke="#fff" stroke-width="4.5"/></svg><span>Kråkerøy Trafikkskole<small>Fredrikstad</small></span></a><p style="max-width:34ch">Trafikkskole på Kråkerøy i Fredrikstad siden 2012.</p></div>
+    <div><h5>Kurs</h5><a href="#tilbud">Trafikalt grunnkurs</a><a href="#tilbud">Kjøretimer</a><a href="#tilbud">Sikkerhetskurs</a><a href="#tilbud">Førerprøve</a></div>
+    <div><h5>Snarveier</h5><a href="#veien">Veien til lappen</a><a href="#quiz">Teoriquiz</a><a href="#kontakt">Påmelding</a></div>
+    <div><h5>Kontakt</h5><a href="tel:+4792214116">922 14 116</a><a href="mailto:post@krakeroytrafikkskole.no">E-post</a><p>Kråkerøyveien 2B<br>1671 Kråkerøy</p></div>
+  </div>
+  <div class="gigant" style="--gs:15vw">KRÅKERØY</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Kråkerøy Trafikkskole AS · Org.nr. 999 241 352</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="tel:+4792214116">Ring 922 14 116</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Meld deg på</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+(()=>{
+const bg=document.querySelector('.hero .bg'),sti=document.getElementById('vsti'),fram=document.getElementById('vfram'),vbil=document.getElementById('vbil'),veien=document.getElementById('veien');
+const L=sti.getTotalLength();fram.style.strokeDasharray=L;fram.style.strokeDashoffset=L;
+const tr=[...document.querySelectorAll('#trinn>div')];
+const K=Kjerne({nokkel:'kt-sett',loader:1500,ramme:(y,vh)=>{
+  if(y<vh)bg.style.transform=`translateY(${y*.25}px)`;
+  const box=document.getElementById('trinn').getBoundingClientRect();
+  const p=Math.max(0,Math.min(1,(vh*.55-box.top)/(box.height-vh*.3)));
+  fram.style.strokeDashoffset=L*(1-p);
+  const a=sti.getPointAtLength(L*p),b=sti.getPointAtLength(Math.min(L,L*p+1));
+  vbil.setAttribute('transform',`translate(${a.x} ${a.y}) rotate(${Math.atan2(b.y-a.y,b.x-a.x)*57.3-90})`);
+  let akt=0;tr.forEach((d,i)=>{if(d.getBoundingClientRect().top<vh*.6)akt=i});tr.forEach((d,i)=>d.classList.toggle('p',i===akt||K.mobil()));
+}});
+/* quiz */
+const Q=[
+ ['Hva er fartsgrensen i tettbygd strøk når den ikke er skiltet?',['30 km/t','50 km/t','60 km/t'],1,'Hovedregelen i tettbygd strøk er 50 km/t, med mindre skilt sier noe annet.'],
+ ['Hvilken promillegrense gjelder for bilførere i Norge?',['0,0','0,2','0,5'],1,'Grensen er 0,2 promille. Det tryggeste er å ikke drikke i det hele tatt før du kjører.'],
+ ['I et kryss uten skilt eller lys: hvem må du vike for?',['Trafikk fra venstre','Trafikk fra høyre','Ingen, du har forkjørsrett'],1,'Høyreregelen: du har vikeplikt for trafikk som kommer fra høyre.'],
+ ['Hva er fartsgrensen utenfor tettbygd strøk når den ikke er skiltet?',['70 km/t','80 km/t','90 km/t'],1,'Utenfor tettbygd strøk er hovedregelen 80 km/t.'],
+ ['Når kan du tidligst begynne å øvelseskjøre bil?',['15 år','16 år','17 år'],1,'Du kan øvelseskjøre klasse B fra 16 år, når trafikalt grunnkurs er fullført.']];
+const qk=document.getElementById('qkort');let i=0,poeng=0,svar=[];
+function vis(){
+  const bar='<div class="qbar">'+Q.map((_,j)=>`<i class="${j<svar.length?(svar[j]?'r':'f'):j===i?'n':''}"></i>`).join('')+'</div>';
+  if(i>=Q.length){qk.innerHTML=`<div class="qtop"><span>Resultat</span>${bar}</div><div class="qslutt"><b>${poeng}/5</b><p>${poeng===5?'Helt rått. Du er klar for teorien.':poeng>=3?'Godt jobbet. Litt finpuss, så er du klar.':'Ingen fare. Det er derfor vi har grunnkurset.'}</p><button class="btn btn-d" id="qigjen">Prøv igjen</button></div>`;
+    document.getElementById('qigjen').onclick=()=>{i=0;poeng=0;svar=[];vis()};return}
+  const q=Q[i];
+  qk.innerHTML=`<div class="qtop"><span>Spørsmål ${i+1} av 5</span>${bar}</div><div class="qspm">${q[0]}</div><div class="qalt">${q[1].map((a,j)=>`<button data-j="${j}">${a}<span></span></button>`).join('')}</div><div class="qforkl" id="qf"></div><button class="btn btn-a qneste" id="qn" style="visibility:hidden">${i<4?'Neste':'Se resultat'} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>`;
+  qk.querySelectorAll('.qalt button').forEach(b=>b.onclick=()=>{const j=+b.dataset.j,ok=j===q[2];
+    qk.querySelectorAll('.qalt button').forEach(x=>{x.disabled=true;if(+x.dataset.j===q[2]){x.classList.add('r');x.querySelector('span').textContent='✓'}});
+    if(!ok){b.classList.add('f');b.querySelector('span').textContent='✕'}
+    if(ok)poeng++;svar.push(ok);
+    document.getElementById('qf').textContent=q[3];const n=document.getElementById('qn');n.style.visibility='visible';n.onclick=()=>{i++;vis()};
+    qk.querySelector('.qbar').outerHTML='<div class="qbar">'+Q.map((_,k)=>`<i class="${k<svar.length?(svar[k]?'r':'f'):''}"></i>`).join('')+'</div>'});
+}
+vis();
+})();
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
