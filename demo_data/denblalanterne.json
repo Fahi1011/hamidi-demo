@@ -1,0 +1,103 @@
+{
+ "slug": "denblalanterne",
+ "navn": "Den Blå Lanterne AS",
+ "kort": "Den Blå Lanterne",
+ "bransje": "servering",
+ "yrke": "Overnatting på vann",
+ "sted": "Kleppe",
+ "region": "Klepp og Jæren",
+ "adresse": "Ole I. Bores veg 161",
+ "postnr": "4351",
+ "poststed": "Kleppe",
+ "epost": "post@denblalanterne.no",
+ "etablert": 2024,
+ "modul": "",
+ "farge": {
+  "acc": "#3c7fd1",
+  "acc2": "#8ab6ec",
+  "dark": "#0d1622",
+  "bg": "#eef1f4"
+ },
+ "h1": [
+  "Sov",
+  "<s>på vannet.</s>"
+ ],
+ "lead": "Overnatting på vannet i Klepp. Et annerledes opphold for par, venner og familie.",
+ "cta": "Spør om ledig",
+ "skjema": "Spør om ledig dato",
+ "tjenester": [
+  [
+   "Overnatting",
+   "Et rolig rom med vann rundt deg.",
+   "innsjo"
+  ],
+  [
+   "For to",
+   "En helg bare for dere to.",
+   "innsjo2"
+  ],
+  [
+   "Venner og familie",
+   "Plass til flere, spør om størrelse.",
+   "fjord-1"
+  ],
+  [
+   "Gavekort",
+   "En opplevelse å gi bort.",
+   "fjord-hus"
+  ]
+ ],
+ "hero_foto": "innsjo",
+ "galleri": [
+  "innsjo2",
+  "fjord-1",
+  "innsjo",
+  "fjord-hus",
+  "vanndrape"
+ ],
+ "steder": [
+  "Kleppe",
+  "Klepp",
+  "Bryne",
+  "Sandnes",
+  "Stavanger",
+  "Sola"
+ ],
+ "orgnr": "833851942",
+ "faq": [
+  [
+   "Hvordan bestiller vi?",
+   "Send skjemaet med dato og antall, så svarer vi så raskt vi kan."
+  ],
+  [
+   "Hvor mange kan bo?",
+   "Spør oss, så finner vi det som passer for dere."
+  ],
+  [
+   "Hva må vi ta med?",
+   "Du får en liste over hva som er på plass før dere kommer."
+  ],
+  [
+   "Kan vi gi det som gave?",
+   "Ja, vi lager gavekort."
+  ]
+ ],
+ "steg": [
+  [
+   "Velg dato",
+   "Send skjemaet med dato og antall."
+  ],
+  [
+   "Vi bekrefter",
+   "Du får svar så raskt vi kan."
+  ],
+  [
+   "Kom fram",
+   "Du får vite hvor og når dere kan komme."
+  ],
+  [
+   "God tur",
+   "Si gjerne fra hvordan oppholdet var."
+  ]
+ ]
+}

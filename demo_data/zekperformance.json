@@ -1,0 +1,24 @@
+{
+ "slug": "zekperformance",
+ "navn": "Zek Performance AS",
+ "kort": "Zek Performance",
+ "bransje": "handverk",
+ "yrke": "Snekker og tømrer",
+ "sted": "Oslo",
+ "region": "Oslo og Akershus",
+ "adresse": "Bedriftsveien 10",
+ "postnr": "0950",
+ "poststed": "Oslo",
+ "epost": "info@zekperformance.com",
+ "etablert": 2023,
+ "lead": "Snekker og tømrer i Oslo. Rehabilitering av nye og gamle bygg, og oppføring av nye.",
+ "steder": [
+  "Oslo",
+  "Groruddalen",
+  "Lørenskog",
+  "Lillestrøm",
+  "Bærum",
+  "Nordstrand"
+ ],
+ "orgnr": "930814792"
+}

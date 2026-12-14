@@ -1,0 +1,47 @@
+{
+ "slug": "lightsauto",
+ "navn": "Lights Auto AS",
+ "kort": "Lights Auto",
+ "bransje": "bruktbil",
+ "yrke": "Bilforhandler",
+ "sted": "Kristiansand",
+ "region": "Kristiansand og Agder",
+ "adresse": "Rigetjønnveien 12",
+ "postnr": "4626",
+ "poststed": "Kristiansand",
+ "epost": "post@lightsauto.no",
+ "etablert": 2025,
+ "modul": "",
+ "lead": "Kjøp, salg og import av bil i Kristiansand. Se bilene og spør om en bil rett fra siden.",
+ "tjenester": [
+  [
+   "Bruktbil",
+   "Spør om bilene vi har inne, og avtal visning.",
+   "bil-1"
+  ],
+  [
+   "Import",
+   "Vi skaffer bilen du leter etter fra utlandet.",
+   "bil-5"
+  ],
+  [
+   "Innbytte",
+   "Ta med bilen din, så gir vi deg et tilbud.",
+   "bil-4"
+  ],
+  [
+   "Omregistrering",
+   "Vi ordner papirene, så du kan kjøre hjem.",
+   "bil-7"
+  ]
+ ],
+ "steder": [
+  "Kristiansand",
+  "Vennesla",
+  "Søgne",
+  "Lillesand",
+  "Mandal",
+  "Birkeland"
+ ],
+ "orgnr": "835281612"
+}

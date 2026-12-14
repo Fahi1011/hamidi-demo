@@ -1,0 +1,46 @@
+{
+ "slug": "agbbygg",
+ "navn": "Arpol AS",
+ "kort": "AGB Bygg",
+ "bransje": "handverk",
+ "yrke": "Byggefirma",
+ "sted": "Oslo",
+ "region": "Oslo og Bærum",
+ "adresse": "Bestumveien 2G",
+ "postnr": "0281",
+ "poststed": "Oslo",
+ "epost": "post@agbbygg.no",
+ "etablert": 2017,
+ "lead": "Byggtjenester og renhold for bedrifter og private i Oslo. Én leverandør for jobben og ryddingen etterpå.",
+ "tjenester": [
+  [
+   "Byggtjenester",
+   "Oppussing og byggarbeid for bedrifter og private.",
+   "bygg-3"
+  ],
+  [
+   "Rehabilitering",
+   "Bad, kjøkken og hele etasjer.",
+   "bygg-5"
+  ],
+  [
+   "Renhold",
+   "Renhold for bedrifter og etter byggjobber.",
+   "bygg-7"
+  ],
+  [
+   "Små jobber",
+   "Vinduer, dører og alt det andre som skal fikses.",
+   "bygg-8"
+  ]
+ ],
+ "steder": [
+  "Oslo",
+  "Bestum",
+  "Ullern",
+  "Bærum",
+  "Frogner",
+  "Lysaker"
+ ],
+ "orgnr": "818714572"
+}

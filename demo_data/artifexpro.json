@@ -1,0 +1,24 @@
+{
+ "slug": "artifexpro",
+ "navn": "Artifex Pro Entreprenør AS",
+ "kort": "Artifex Pro",
+ "bransje": "handverk",
+ "yrke": "Entreprenør",
+ "sted": "Oslo",
+ "region": "Oslo og Akershus",
+ "adresse": "President Harbitz' gate 27B",
+ "postnr": "0259",
+ "poststed": "Oslo",
+ "epost": "post@artifexpro.no",
+ "etablert": 2019,
+ "lead": "Oppføring og rehabilitering av boliger og bygg i Oslo. Én entreprenør fra befaring til ferdig jobb.",
+ "steder": [
+  "Oslo",
+  "Frogner",
+  "Bærum",
+  "Asker",
+  "Nordstrand",
+  "Lørenskog"
+ ],
+ "orgnr": "922600813"
+}

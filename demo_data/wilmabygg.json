@@ -1,0 +1,46 @@
+{
+ "slug": "wilmabygg",
+ "navn": "Wilma Bygg AS",
+ "kort": "Wilma Bygg",
+ "bransje": "handverk",
+ "yrke": "Snekker og flislegger",
+ "sted": "Andebu",
+ "region": "Sandefjord og Vestfold",
+ "adresse": "Dyrsøveien 206",
+ "postnr": "3158",
+ "poststed": "Andebu",
+ "epost": "post@wilmaflis.no",
+ "etablert": 2026,
+ "lead": "Snekker og flislegger i Vestfold. Bad, flis og rehabilitering fra ett firma.",
+ "tjenester": [
+  [
+   "Bad",
+   "Rehabilitering av bad, fra riving til ferdig rom.",
+   "bad-1"
+  ],
+  [
+   "Flislegging",
+   "Gulv og vegg, lagt rett og jevnt.",
+   "bad-3"
+  ],
+  [
+   "Snekkerarbeid",
+   "Vinduer, dører, kledning og listverk.",
+   "bygg-8"
+  ],
+  [
+   "Rehabilitering",
+   "Oppussing av rom og hele boliger.",
+   "bygg-3"
+  ]
+ ],
+ "steder": [
+  "Andebu",
+  "Sandefjord",
+  "Tønsberg",
+  "Larvik",
+  "Stokke",
+  "Re"
+ ],
+ "orgnr": "938866031"
+}

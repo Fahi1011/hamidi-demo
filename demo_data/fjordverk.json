@@ -1,0 +1,50 @@
+{
+ "slug": "fjordverk",
+ "navn": "Fjordverk AS",
+ "kort": "Fjordverk",
+ "bransje": "handverk",
+ "yrke": "Maler",
+ "sted": "Paradis",
+ "region": "Bergen",
+ "adresse": "Nedrelia 6",
+ "postnr": "5231",
+ "poststed": "Paradis",
+ "epost": "post@fjordverk.no",
+ "etablert": 2026,
+ "h1": [
+  "Maling som",
+  "<s>varer.</s>"
+ ],
+ "lead": "Maler i Bergen. Maling, sparkling, tapetsering og overflatebehandling, inne og ute.",
+ "tjenester": [
+  [
+   "Innvendig maling",
+   "Vegger og tak, med god forarbeid og rene kanter.",
+   "bygg-3"
+  ],
+  [
+   "Utvendig maling",
+   "Kledning og vinduer, beskyttet mot vestlandsværet.",
+   "bygg-1"
+  ],
+  [
+   "Sparkling og tapet",
+   "Jevne flater og tapet satt rett.",
+   "bygg-6"
+  ],
+  [
+   "Overflater",
+   "Behandling av tre, mur og andre flater.",
+   "bygg-7"
+  ]
+ ],
+ "steder": [
+  "Paradis",
+  "Fana",
+  "Nesttun",
+  "Bergen sentrum",
+  "Fyllingsdalen",
+  "Åsane"
+ ],
+ "orgnr": "938606048"
+}

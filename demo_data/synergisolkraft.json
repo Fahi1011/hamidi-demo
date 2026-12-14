@@ -1,0 +1,86 @@
+{
+ "slug": "synergisolkraft",
+ "navn": "Synergi Solkraft AS",
+ "kort": "Synergi Solkraft",
+ "bransje": "handverk",
+ "yrke": "Elektriker",
+ "sted": "Oslo",
+ "region": "Oslo og Akershus",
+ "adresse": "Vollaveien 20A",
+ "postnr": "0668",
+ "poststed": "Oslo",
+ "epost": "hei@synergisolkraft.no",
+ "etablert": 2022,
+ "h1": [
+  "Strøm du kan",
+  "<s>stole på.</s>"
+ ],
+ "lead": "Elektriske installasjoner og byggtjenester i Oslo. For boliger og bedrifter.",
+ "tjenester": [
+  [
+   "Installasjon",
+   "Nye kurser, stikkontakter og lys, etter forskriftene.",
+   "auto-2"
+  ],
+  [
+   "Solkraft",
+   "Hjelp med strøm fra eget tak.",
+   "auto-5"
+  ],
+  [
+   "Service",
+   "Feilsøking og utbedring når noe ikke virker.",
+   "auto-4"
+  ],
+  [
+   "Byggtjenester",
+   "Byggarbeid rundt det elektriske.",
+   "bygg-8"
+  ]
+ ],
+ "steder": [
+  "Oslo",
+  "Bærum",
+  "Lørenskog",
+  "Nordstrand",
+  "Groruddalen",
+  "Lillestrøm"
+ ],
+ "farge": {
+  "acc": "#2f7df6",
+  "acc2": "#7fb0ff",
+  "dark": "#0d1420",
+  "bg": "#eef1f5"
+ },
+ "hero_foto": "auto-1",
+ "galleri": [
+  "auto-3",
+  "auto-5",
+  "auto-7",
+  "auto-1",
+  "auto-8"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på anlegget og hører hva du trenger.",
+   "auto-2"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud med pris og tidsplan.",
+   "auto-4"
+  ],
+  [
+   "Installasjon",
+   "Arbeidet gjøres etter gjeldende forskrifter.",
+   "auto-6"
+  ],
+  [
+   "Ferdig",
+   "Du får samsvarserklæring og dokumentasjon.",
+   "auto-8"
+  ]
+ ],
+ "orgnr": "930183466"
+}

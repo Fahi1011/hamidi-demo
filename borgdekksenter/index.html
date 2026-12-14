@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borg Dekksenter AS – Dekksenter i Sarpsborg (forslag)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Forslag til ny nettside for Borg Dekksenter AS, laget av Hamidi Partners.">
+<meta name="theme-color" content="#101215">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/kjerne.css">
+<style>
+:root{--bg:#efefed;--bg2:color-mix(in srgb,var(--bg) 88%,#000);--ink:#101215;--mut:#5a6068;--mut2:#959ba3;--dark:#101215;--dark2:color-mix(in srgb,#101215 88%,#fff);--dark3:color-mix(in srgb,#101215 78%,#fff);
+--acc:#e63322;--acc2:#ff6a56;--accink:#fff;--line:rgba(0,0,0,.12);--lined:rgba(255,255,255,.1);
+--disp:'Inter Tight',system-ui,sans-serif;--ser:'Instrument Serif',Georgia,serif;--sans:'Inter Tight',system-ui,sans-serif;--mono:'JetBrains Mono',monospace}
+.logo{font-weight:800;letter-spacing:-.03em;font-size:21px}
+h2{font-weight:600;letter-spacing:-.05em;font-size:clamp(44px,5.8vw,90px)}
+#laster .ring{width:76px;height:76px;border-radius:50%;border:3px solid rgba(255,255,255,.12);border-top-color:var(--acc);animation:snu 1s linear infinite}
+@keyframes snu{to{transform:rotate(360deg)}}
+.hero{position:relative;min-height:100vh;color:#fff;background:var(--dark);overflow:hidden;isolation:isolate;display:grid;grid-template-columns:1.05fr .95fr}
+.hero .tekst{padding:200px 0 70px 4vw;display:flex;flex-direction:column;justify-content:flex-end;position:relative;z-index:2}
+.hero .foto{position:relative;margin:130px 2vw 30px 0;border-radius:calc(var(--r)*1.6);overflow:hidden;clip-path:inset(100% 0 0 0 round 40px);transition:clip-path 1.6s var(--ease2) .2s}
+.klar .foto{clip-path:inset(0 0 0 0 round 40px)}
+.hero .foto img{width:100%;height:100%;object-fit:cover;transform:scale(1.2);transition:transform 2.4s var(--ease) .2s}
+.klar .foto img{transform:scale(1)}
+.kicker{color:var(--acc2)}
+.hero .kicker{text-shadow:0 1px 12px rgba(0,0,0,.5)}
+h1{font-family:var(--disp);font-weight:600;font-size:clamp(54px,7.4vw,124px);line-height:.92;letter-spacing:-.05em;margin:22px 0 28px}
+h1 .s{color:var(--acc2)}
+.hero .lead{font-size:19px;color:#c3ccd6;max-width:470px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.glod{position:absolute;width:60vw;height:60vw;left:-20vw;bottom:-30vw;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--acc) 30%,transparent),transparent 65%);z-index:-1;filter:blur(20px)}
+.merker{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px}
+.merker span{display:inline-flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:100px;background:rgba(255,255,255,.06);border:1px solid var(--lined);font-size:14px}
+.merker span i{width:28px;height:28px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+.merker svg{width:15px;height:15px}
+.stripe dd .s{color:var(--acc2)}
+.gal{display:grid;grid-template-columns:1fr 1.3fr 1fr;grid-template-rows:280px 280px;gap:14px}
+.gal figure{position:relative;border-radius:18px;overflow:hidden}
+.gal figure:nth-child(2){grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+.rad2>*{min-width:0}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero .tekst{padding:150px 5vw 30px}
+  .hero .foto{margin:0 4vw 30px;height:340px}
+  .hero .lead{font-size:17px}
+  .gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}
+  .gal figure:nth-child(2){grid-row:auto;grid-column:span 2}
+  .rad2 h3{overflow-wrap:anywhere}
+}
+</style>
+</head>
+<body class="laster">
+<div id="laster" aria-hidden="true"><div class="ring"></div><div class="navn">BORG DEKKSENTER</div></div>
+<div class="cur" id="cur"><span>Se</span></div>
+<div id="prog"></div><div id="flyt"></div>
+
+<div class="forslag"><b>Forslag:</b> Slik kan nettsiden til Borg Dekksenter AS se ut. Laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>, ikke publisert. Tekst og bilder er eksempler og byttes med deres egne.</div>
+
+<nav id="nav"><div class="wrap in">
+  <a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#e63322"/><text x="19" y="26" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">B</text></svg><span>Borg Dekksenter<small>Dekksenter i Sarpsborg</small></span></a>
+  <div class="menu"><a href="#tjenester">Tjenester</a><a href="#kontakt">Kontakt</a></div>
+  <div class="navh"><a class="btn btn-a mag" href="#kontakt">Bestill time</a><button class="burger" id="burger" aria-label="Meny"><i></i><i></i></button></div>
+</div></nav>
+<div id="mmeny"><div><a class="st" href="#tjenester"><span>01</span>Tjenester</a><a class="st" href="#kontakt"><span>02</span>Kontakt</a></div><div class="bunn">post@borgdekksenter.no<br>Vestengveien 40, Sarpsborg</div></div>
+
+<header class="hero" id="top">
+  <div class="glod"></div>
+  <div class="tekst">
+    <span class="kicker fade"><i></i>Dekksenter i Sarpsborg og Østfold</span>
+    <h1><span class="l"><span>Riktige dekk,</span></span><span class="l"><span><span class="s">til rett tid.</span></span></span></h1>
+    <p class="lead fade">Dekksenter i Sarpsborg. Salg, montering, balansering og hjullagring.</p>
+    <div class="cta fade"><a class="btn btn-a mag" href="#kontakt">Bestill time <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    
+  </div>
+  <div class="foto"><img src="../assets/foto/skade-1.jpg" alt="" fetchpriority="high"><span class="eks">Eksempelbilde</span></div>
+</header>
+<div class="stripe"><div class="wrap rad"><div><dt>Etablert</dt><dd>2025</dd></div><div><dt>Base</dt><dd>Sarpsborg</dd></div><div><dt>Org.nr.</dt><dd>935 428 238</dd></div></div></div>
+
+<section class="seksjon" id="tjenester"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Tjenester</span><h2 class="rv">Det vi<br><span class="s">er gode på.</span></h2></div><p class="rv d1">For privatkunder og bedrifter i Sarpsborg og Østfold.</p></div>
+  <div class="liste" id="liste"><a href="#kontakt" class="rad2 rv" data-img="pleie-6" data-v="Nye dekk"><span class="nr">01</span><h3>Nye dekk</h3><p>Sommer- og vinterdekk til bilen din.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/pleie-6.jpg" alt="" loading="lazy"></div></a><a href="#kontakt" class="rad2 rv" data-img="skade-1" data-v="Hjulskift"><span class="nr">02</span><h3>Hjulskift</h3><p>Raskt skift når sesongen skifter.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/skade-1.jpg" alt="" loading="lazy"></div></a><a href="#kontakt" class="rad2 rv" data-img="pleie-1" data-v="Balansering"><span class="nr">03</span><h3>Balansering</h3><p>Hjul som går rolig på veien.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/pleie-1.jpg" alt="" loading="lazy"></div></a><a href="#kontakt" class="rad2 rv" data-img="skade-5" data-v="Dekkhotell"><span class="nr">04</span><h3>Dekkhotell</h3><p>Vi lagrer hjulene dine til neste sesong.</p><span class="pil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div class="mimg"><img src="../assets/foto/skade-5.jpg" alt="" loading="lazy"></div></a></div>
+  
+</div></section>
+
+
+
+<section class="seksjon"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Bilder</span><h2 class="rv">Fra<br><span class="s">hverdagen.</span></h2></div><p class="rv d1">Her kommer egne bilder. Bildene under er eksempler.</p></div>
+  <div class="gal"><figure class="rv" data-cur="stor"><img src="../assets/foto/pleie-8.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure><figure class="rv d1" data-cur="stor"><img src="../assets/foto/skade-5.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure><figure class="rv d2" data-cur="stor"><img src="../assets/foto/bil-7.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure><figure class="rv" data-cur="stor"><img src="../assets/foto/pleie-6.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure><figure class="rv d1" data-cur="stor"><img src="../assets/foto/skade-3.jpg" alt="" loading="lazy"><span class="eks">Eksempelbilde</span></figure></div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap">
+  <div class="hode"><div><span class="etikett rv">Slik gjør vi det</span><h2 class="rv">Enkelt fra<br><span class="s">start til slutt.</span></h2></div></div>
+  <div class="steg4"><div><span class="n">01</span><h4>Bestill time</h4><p>Ring eller send skjemaet med registreringsnummer.</p></div><div><span class="n">02</span><h4>Vi sjekker bilen</h4><p>Du får beskjed om hva vi finner, og hva det koster.</p></div><div><span class="n">03</span><h4>Du godkjenner</h4><p>Vi gjør ingenting ekstra uten at du har sagt ja.</p></div><div><span class="n">04</span><h4>Klar til henting</h4><p>Du får melding når bilen er ferdig.</p></div></div>
+</div></section>
+
+<section style="padding-bottom:150px"><div class="wrap">
+  <div class="omr rv"><img src="../assets/foto/fjord-hus.jpg" alt="" loading="lazy">
+    <div class="t"><span class="etikett" style="color:var(--acc2)">Område</span><h2>Her finner du oss.</h2><p>Vi holder til i Vestengveien 40 i Sarpsborg.</p>
+      <div class="steder"><span class="her">Sarpsborg</span><span>Fredrikstad</span><span>Tune</span><span>Skjeberg</span><span>Rakkestad</span><span>Halden</span></div></div>
+    <div class="radar"><i></i><i></i><i></i><b></b><span>Sarpsborg</span></div>
+  </div>
+</div></section>
+
+<section class="seksjon" style="padding-top:0"><div class="wrap faq">
+  <div><span class="etikett rv">Spørsmål</span><h2 class="rv">Lurer du<br><span class="s">på noe?</span></h2><p class="rv d1" style="color:var(--mut);margin-top:24px;max-width:340px">Finner du ikke svaret, er det bare å ta kontakt.</p></div>
+  <div class="rv d1"><div class="sp åpen"><button>Mister jeg garantien hvis jeg ikke bruker merkeverksted?<i></i></button><div class="svar"><div><p>Nei. Følges fabrikkens serviceprogram med riktige deler, beholder du garantien.</p></div></div></div><div class="sp"><button>Når må bilen på EU-kontroll?<i></i></button><div class="svar"><div><p>Personbiler skal kontrolleres første gang innen fire år etter registrering, og deretter annethvert år. Fristen står på vegvesen.no.</p></div></div></div><div class="sp"><button>Får jeg pris før dere starter?<i></i></button><div class="svar"><div><p>Ja. Finner vi noe mer underveis, ringer vi deg før vi gjør det.</p></div></div></div><div class="sp"><button>Kan jeg vente mens dere jobber?<i></i></button><div class="svar"><div><p>Ved korte jobber ja. Spør når du bestiller time.</p></div></div></div></div>
+</div></section>
+
+<section class="kontakt mork" id="kontakt"><div class="wrap">
+  <div class="grid">
+    <div><span class="etikett rv">Kontakt</span><h2 class="rv">Hva kan<br><span class="s">vi hjelpe med?</span></h2>
+      <a class="tlf rv d1" href="mailto:post@borgdekksenter.no" style="font-size:clamp(26px,3.4vw,44px)">post@borgdekksenter.no</a>
+      <div class="kinfo rv d2">
+        <a href="mailto:post@borgdekksenter.no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>post@borgdekksenter.no</a>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Vestengveien 40, 1725 Sarpsborg</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Org.nr. 935 428 238</div>
+      </div></div>
+    <form class="skjema rv d1">
+      <h3>Bestill verkstedtime</h3><p>Tar under ett minutt. Vi tar kontakt så fort vi kan.</p>
+      <span class="lbl">Hva gjelder det?</span>
+      <div class="chips" id="chips"><button type="button" class="p">Nye dekk</button><button type="button">Hjulskift</button><button type="button">Balansering</button><button type="button">Dekkhotell</button><button type="button">Annet</button></div>
+      <div class="to"><div class="felt"><input id="f1" placeholder=" " autocomplete="off"><label for="f1">Navn</label></div><div class="felt"><input id="f2" placeholder=" " autocomplete="off"><label for="f2">Telefon</label></div></div>
+      <div class="felt"><textarea id="f3" placeholder=" "></textarea><label for="f3">Kort om hva du trenger</label></div>
+      <button type="submit" class="btn btn-a send">Send forespørsel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+  </div>
+  <div class="kart rv"><iframe loading="lazy" title="Kart" src="https://www.google.com/maps?q=Vestengveien+40%2C+1725+Sarpsborg&z=13&output=embed"></iframe>
+    <div class="nal"><div><b>Borg Dekksenter AS</b><span>Vestengveien 40, Sarpsborg</span></div><a href="https://www.google.com/maps/dir/?api=1&destination=Vestengveien+40%2C+1725+Sarpsborg" target="_blank" rel="noopener" aria-label="Veibeskrivelse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></a></div></div>
+</div>
+<footer>
+  <div class="wrap fgrid">
+    <div><a href="#top" class="logo"><svg viewBox="0 0 38 38" fill="none"><rect width="38" height="38" rx="10" fill="#e63322"/><text x="19" y="26" text-anchor="middle" font-size="20" font-weight="700" fill="#fff" font-family="system-ui">B</text></svg><span>Borg Dekksenter<small>Dekksenter i Sarpsborg</small></span></a><p style="max-width:34ch">Dekksenter i Sarpsborg.</p></div>
+    <div><h5>Tjenester</h5><a href="#tjenester">Nye dekk</a><a href="#tjenester">Hjulskift</a><a href="#tjenester">Balansering</a><a href="#tjenester">Dekkhotell</a></div>
+    <div><h5>Snarveier</h5><a href="#tjenester">Tjenester</a><a href="#kontakt">Kontakt</a></div>
+    <div><h5>Kontakt</h5><a href="mailto:post@borgdekksenter.no">E-post</a><p>Vestengveien 40<br>1725 Sarpsborg</p></div>
+  </div>
+  <div class="gigant" style="--gs:10vw">Borg Dekksenter</div>
+  <div class="wrap rad"><span>© <span id="yr">2026</span> Borg Dekksenter AS · Org.nr. 935 428 238</span><span>Forslag laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a> · Foto: Unsplash</span><a href="#top" class="opp" aria-label="Til toppen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+</section>
+<div class="ringbar" id="ringbar"><a class="btn btn-a" href="mailto:post@borgdekksenter.no">Send e-post</a><a class="btn btn-d" href="#kontakt" style="background:#fff;color:var(--ink)">Send melding</a></div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../assets/kjerne.js"></script>
+<script>
+Kjerne({nokkel:'borgde-sett',loader:1300});
+
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

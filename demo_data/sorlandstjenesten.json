@@ -1,0 +1,58 @@
+{
+ "slug": "sorlandstjenesten",
+ "navn": "Sørlands-tjenesten AS",
+ "kort": "Sørlands-tjenesten",
+ "bransje": "anlegg",
+ "yrke": "Grunnarbeid og mur",
+ "sted": "Arendal",
+ "region": "Arendal og Agder",
+ "adresse": "Vindholmen 15C",
+ "postnr": "4841",
+ "poststed": "Arendal",
+ "epost": "post@smuroghage.com",
+ "etablert": 2025,
+ "h1": [
+  "Mur, betong",
+  "<s>og hage.</s>"
+ ],
+ "lead": "Grunnarbeid, mur og betong i Arendal og omegn. Fra tomt til ferdig hage.",
+ "tjenester": [
+  [
+   "Grunnarbeid",
+   "Graving og masseutskifting før bygget kommer opp.",
+   "grav-2"
+  ],
+  [
+   "Mur",
+   "Støttemurer, trapper og murarbeid.",
+   "stein-mur"
+  ],
+  [
+   "Betong",
+   "Støp av plater, fundament og trapper.",
+   "mur-blokk"
+  ],
+  [
+   "Hage og utomhus",
+   "Belegningsstein, plen og beplantning.",
+   "stein-trapp"
+  ]
+ ],
+ "hero_foto": "stein-trapp2",
+ "galleri": [
+  "stein-mur",
+  "grav-3",
+  "stein-trapp",
+  "grav-8",
+  "mur-hand1"
+ ],
+ "steder": [
+  "Arendal",
+  "Grimstad",
+  "Tvedestrand",
+  "Froland",
+  "Nedenes",
+  "His"
+ ],
+ "orgnr": "935908507"
+}

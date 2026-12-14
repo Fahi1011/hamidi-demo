@@ -1,0 +1,80 @@
+{
+ "slug": "mpflis",
+ "navn": "MP Flis AS",
+ "kort": "MP Flis",
+ "bransje": "handverk",
+ "yrke": "Flislegger",
+ "sted": "Fjellhamar",
+ "region": "Lørenskog og Romerike",
+ "adresse": "Arne Garborgs vei 25",
+ "postnr": "1462",
+ "poststed": "Fjellhamar",
+ "epost": "post@mpflis.no",
+ "etablert": 2026,
+ "h1": [
+  "Flis som",
+  "<s>ligger rett.</s>"
+ ],
+ "lead": "Flislegging, gulvlegging og tapetsering på Romerike og i Oslo.",
+ "tjenester": [
+  [
+   "Flislegging",
+   "Gulv og vegg, lagt rett og jevnt.",
+   "bad-3"
+  ],
+  [
+   "Bad",
+   "Fliser på hele badet, fra gulv til tak.",
+   "bad-1"
+  ],
+  [
+   "Gulvlegging",
+   "Nye gulv i alle rom.",
+   "bygg-6"
+  ],
+  [
+   "Tapetsering",
+   "Tapet satt rett, uten skjøter som synes.",
+   "bygg-3"
+  ]
+ ],
+ "hero_foto": "bad-2",
+ "galleri": [
+  "bad-1",
+  "bad-3",
+  "bad-5",
+  "bad-4",
+  "bygg-6"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på rommet og hører hva du ønsker.",
+   "bad-5"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud før vi starter.",
+   "bygg-4"
+  ],
+  [
+   "Arbeid",
+   "Flisene legges rett og jevnt.",
+   "bad-3"
+  ],
+  [
+   "Ferdig",
+   "Vi fuger, rydder og går gjennom jobben med deg.",
+   "bad-1"
+  ]
+ ],
+ "steder": [
+  "Fjellhamar",
+  "Lørenskog",
+  "Lillestrøm",
+  "Strømmen",
+  "Rælingen",
+  "Oslo"
+ ],
+ "orgnr": "938803587"
+}

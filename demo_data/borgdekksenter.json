@@ -1,0 +1,51 @@
+{
+ "slug": "borgdekksenter",
+ "navn": "Borg Dekksenter AS",
+ "kort": "Borg Dekksenter",
+ "bransje": "bilverksted",
+ "yrke": "Dekksenter",
+ "sted": "Sarpsborg",
+ "region": "Sarpsborg og Østfold",
+ "adresse": "Vestengveien 40",
+ "postnr": "1725",
+ "poststed": "Sarpsborg",
+ "epost": "post@borgdekksenter.no",
+ "etablert": 2025,
+ "h1": [
+  "Riktige dekk,",
+  "<s>til rett tid.</s>"
+ ],
+ "lead": "Dekksenter i Sarpsborg. Salg, montering, balansering og hjullagring.",
+ "tjenester": [
+  [
+   "Nye dekk",
+   "Sommer- og vinterdekk til bilen din.",
+   "pleie-6"
+  ],
+  [
+   "Hjulskift",
+   "Raskt skift når sesongen skifter.",
+   "skade-1"
+  ],
+  [
+   "Balansering",
+   "Hjul som går rolig på veien.",
+   "pleie-1"
+  ],
+  [
+   "Dekkhotell",
+   "Vi lagrer hjulene dine til neste sesong.",
+   "skade-5"
+  ]
+ ],
+ "modul": "",
+ "steder": [
+  "Sarpsborg",
+  "Fredrikstad",
+  "Tune",
+  "Skjeberg",
+  "Rakkestad",
+  "Halden"
+ ],
+ "orgnr": "935428238"
+}

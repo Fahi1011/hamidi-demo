@@ -1,0 +1,24 @@
+{
+ "slug": "buskerudsnekker",
+ "navn": "Buskerud Snekker AS",
+ "kort": "Buskerud Snekker",
+ "bransje": "handverk",
+ "yrke": "Snekker",
+ "sted": "Drammen",
+ "region": "Drammen og Buskerud",
+ "adresse": "Konnerudgata 94",
+ "postnr": "3046",
+ "poststed": "Drammen",
+ "epost": "firmapost@buskerudsnekker.no",
+ "etablert": 2024,
+ "lead": "Snekker i Drammen. Tilbygg, oppussing og små jobber, med fast kontaktperson og tydelig pris.",
+ "steder": [
+  "Drammen",
+  "Lier",
+  "Mjøndalen",
+  "Svelvik",
+  "Hokksund",
+  "Sande"
+ ],
+ "orgnr": "933731391"
+}

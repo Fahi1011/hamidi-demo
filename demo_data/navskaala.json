@@ -1,0 +1,59 @@
+{
+ "slug": "navskaala",
+ "navn": "Nav Skåla Lakk & Gjæs AS",
+ "kort": "Nav Skåla Lakk",
+ "bransje": "bilverksted",
+ "yrke": "Lakk og skade",
+ "sted": "Skåla",
+ "region": "Molde og Romsdal",
+ "adresse": "Saksegjerdet 1",
+ "postnr": "6456",
+ "poststed": "Skåla",
+ "epost": "post@navskaala.no",
+ "etablert": 2024,
+ "h1": [
+  "Bilen din,",
+  "<s>som ny igjen.</s>"
+ ],
+ "lead": "Lakk og skadereparasjon i Molde-området. Du får vite hva det koster før vi starter.",
+ "tjenester": [
+  [
+   "Lakk",
+   "Lakkering av hele bilen eller enkeltdeler.",
+   "skade-2"
+  ],
+  [
+   "Skadereparasjon",
+   "Bulker og skader rettet og lakkert.",
+   "skade-1"
+  ],
+  [
+   "Polering",
+   "Polering som gir glansen tilbake.",
+   "pleie-4"
+  ],
+  [
+   "Service",
+   "Service og reparasjon på bilen din.",
+   "skade-5"
+  ]
+ ],
+ "hero_foto": "pleie-9",
+ "galleri": [
+  "skade-2",
+  "pleie-4",
+  "skade-1",
+  "pleie-3",
+  "skade-5"
+ ],
+ "modul": "",
+ "steder": [
+  "Skåla",
+  "Molde",
+  "Hjelset",
+  "Vestnes",
+  "Hustad",
+  "Aukra"
+ ],
+ "orgnr": "933785793"
+}

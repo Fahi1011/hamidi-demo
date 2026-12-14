@@ -1,0 +1,56 @@
+{
+ "slug": "buskerudventilasjon",
+ "navn": "Buskerud Ventilasjon AS",
+ "kort": "Buskerud Ventilasjon",
+ "bransje": "handverk",
+ "yrke": "Ventilasjon",
+ "sted": "Kongsberg",
+ "region": "Kongsberg og Buskerud",
+ "adresse": "Formerløkka 35",
+ "postnr": "3610",
+ "poststed": "Kongsberg",
+ "epost": "post@buskerudventilasjon.no",
+ "etablert": 2015,
+ "farge": {
+  "acc": "#2f9fd0",
+  "acc2": "#7cc8ea",
+  "dark": "#0e1820",
+  "bg": "#edf2f4"
+ },
+ "h1": [
+  "Frisk luft,",
+  "<s>hele året.</s>"
+ ],
+ "lead": "Ventilasjon og inneklima i Kongsberg og omegn. For boliger, hytter og næringsbygg.",
+ "tjenester": [
+  [
+   "Ventilasjon",
+   "Nye anlegg i boliger og næringsbygg.",
+   "bygg-6"
+  ],
+  [
+   "Inneklima",
+   "Riktig luft og temperatur gjennom året.",
+   "varmepumpe"
+  ],
+  [
+   "Service",
+   "Filterbytte, rens og kontroll av anlegget.",
+   "auto-4"
+  ],
+  [
+   "Rådgivning",
+   "Hjelp til å velge riktig løsning.",
+   "bygg-4"
+  ]
+ ],
+ "steder": [
+  "Kongsberg",
+  "Notodden",
+  "Hokksund",
+  "Drammen",
+  "Flesberg",
+  "Saggrenda"
+ ],
+ "orgnr": "815183002"
+}

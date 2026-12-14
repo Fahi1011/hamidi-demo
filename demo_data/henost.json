@@ -1,0 +1,80 @@
+{
+ "slug": "henost",
+ "navn": "Henost AS",
+ "kort": "Henost",
+ "bransje": "anlegg",
+ "yrke": "Steinlegger",
+ "sted": "Mysen",
+ "region": "Indre Østfold",
+ "adresse": "Narvestadveien 103",
+ "postnr": "1850",
+ "poststed": "Mysen",
+ "epost": "post@henost.no",
+ "etablert": 2015,
+ "h1": [
+  "Stein som",
+  "<s>blir liggende.</s>"
+ ],
+ "lead": "Steinlegging og veianlegg i Indre Østfold. Innkjørsler, plasser og veier som tåler bruk.",
+ "tjenester": [
+  [
+   "Steinlegging",
+   "Belegningsstein til innkjørsel og uteplass.",
+   "stein-trapp"
+  ],
+  [
+   "Støttemur",
+   "Murer og kanter i naturstein og blokk.",
+   "stein-mur"
+  ],
+  [
+   "Veianlegg",
+   "Grunnarbeid og oppbygging av vei.",
+   "vei-2"
+  ],
+  [
+   "Utomhus",
+   "Trapper, plen og ferdig hage.",
+   "grav-8"
+  ]
+ ],
+ "hero_foto": "stein-trapp2",
+ "galleri": [
+  "stein-mur",
+  "stein-trapp",
+  "vei-2",
+  "grav-8",
+  "grav-3"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på stedet og grunnforholdene.",
+   "grav-1"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud med det som er avtalt.",
+   "bygg-4"
+  ],
+  [
+   "Grunnarbeid",
+   "Masser og bærelag gjøres riktig først.",
+   "grav-3"
+  ],
+  [
+   "Ferdig",
+   "Steinen legges, og plassen står ryddet.",
+   "stein-trapp"
+  ]
+ ],
+ "steder": [
+  "Mysen",
+  "Askim",
+  "Eidsberg",
+  "Spydeberg",
+  "Rakkestad",
+  "Marker"
+ ],
+ "orgnr": "915467059"
+}
