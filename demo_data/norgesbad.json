@@ -1,0 +1,80 @@
+{
+ "slug": "norgesbad",
+ "navn": "Norgesbad AS",
+ "kort": "Norgesbad",
+ "bransje": "handverk",
+ "yrke": "Flislegger",
+ "sted": "Rolvsøy",
+ "region": "Fredrikstad og Østfold",
+ "adresse": "Kirkeveien 48",
+ "postnr": "1664",
+ "poststed": "Rolvsøy",
+ "epost": "post@norges-bad.no",
+ "orgnr": "935551854",
+ "etablert": 2025,
+ "h1": [
+  "Nytt bad,",
+  "<s>gjort riktig.</s>"
+ ],
+ "lead": "Murer og flislegger i Fredrikstad. Bad fra membran til siste flis.",
+ "tjenester": [
+  [
+   "Nytt bad",
+   "Hele badet, fra riving til ferdig rom.",
+   "bad-1"
+  ],
+  [
+   "Flislegging",
+   "Gulv og vegg, lagt rett og jevnt.",
+   "bad-3"
+  ],
+  [
+   "Membran",
+   "Tett under flisene, så badet holder.",
+   "bad-4"
+  ],
+  [
+   "Mur",
+   "Murarbeid inne og ute.",
+   "mur-murskje"
+  ]
+ ],
+ "hero_foto": "bad-2",
+ "galleri": [
+  "bad-1",
+  "bad-3",
+  "bad-5",
+  "bad-4",
+  "mur-hand1"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på badet og hører hva du ønsker.",
+   "bad-5"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud før vi starter.",
+   "bygg-4"
+  ],
+  [
+   "Arbeid",
+   "Membran og fliser legges etter våtromsnormen.",
+   "bad-3"
+  ],
+  [
+   "Ferdig",
+   "Du får dokumentasjon på våtromsarbeidet.",
+   "bad-1"
+  ]
+ ],
+ "steder": [
+  "Rolvsøy",
+  "Fredrikstad",
+  "Sarpsborg",
+  "Hvaler",
+  "Råde",
+  "Moss"
+ ]
+}

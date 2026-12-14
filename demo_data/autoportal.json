@@ -1,0 +1,25 @@
+{
+ "slug": "autoportal",
+ "navn": "Autoportal AS",
+ "kort": "Autoportal",
+ "bransje": "bruktbil",
+ "yrke": "Bilforhandler",
+ "sted": "Sellebakk",
+ "region": "Fredrikstad og Østfold",
+ "adresse": "Borgeveien 3",
+ "postnr": "1653",
+ "poststed": "Sellebakk",
+ "epost": "post@autoportal.no",
+ "orgnr": "819895252",
+ "etablert": 2017,
+ "modul": "",
+ "lead": "Kjøp og salg av bil på Sellebakk. Se bilene, spør om en bil og avtal visning når det passer deg.",
+ "steder": [
+  "Sellebakk",
+  "Fredrikstad",
+  "Sarpsborg",
+  "Hvaler",
+  "Råde",
+  "Halden"
+ ]
+}

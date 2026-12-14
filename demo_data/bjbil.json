@@ -1,0 +1,25 @@
+{
+ "slug": "bjbil",
+ "navn": "Bjørnafjorden Bil AS",
+ "kort": "Bjørnafjorden Bil",
+ "bransje": "bruktbil",
+ "yrke": "Bilforhandler",
+ "sted": "Os",
+ "region": "Bjørnafjorden og Bergen",
+ "adresse": "Kuvenbakken 11A",
+ "postnr": "5200",
+ "poststed": "Os",
+ "epost": "salg@bj-bil.no",
+ "orgnr": "924775696",
+ "etablert": 2020,
+ "modul": "",
+ "lead": "Nye og brukte biler i Os. Se bilene, spør om en bil og avtal visning når det passer deg.",
+ "steder": [
+  "Os",
+  "Bjørnafjorden",
+  "Fana",
+  "Bergen",
+  "Tysnes",
+  "Austevoll"
+ ]
+}

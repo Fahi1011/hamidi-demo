@@ -1,0 +1,25 @@
+{
+ "slug": "nordbil",
+ "navn": "Nordbil AS",
+ "kort": "Nordbil",
+ "bransje": "bruktbil",
+ "yrke": "Bilforhandler",
+ "sted": "Hønefoss",
+ "region": "Ringerike",
+ "adresse": "Hensmoveien 27",
+ "postnr": "3516",
+ "poststed": "Hønefoss",
+ "epost": "post@nordbil.net",
+ "orgnr": "831074752",
+ "etablert": 2023,
+ "modul": "",
+ "lead": "Bruktbil i Hønefoss. Se bilene, spør om en bil og avtal prøvekjøring når det passer deg.",
+ "steder": [
+  "Hønefoss",
+  "Hole",
+  "Jevnaker",
+  "Sokna",
+  "Vikersund",
+  "Nes i Ådal"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "ksolution",
+ "navn": "K Solution AS",
+ "kort": "K Solution",
+ "bransje": "handverk",
+ "yrke": "Tak og membran",
+ "sted": "Hønefoss",
+ "region": "Ringerike",
+ "adresse": "Hofsfossveien 50",
+ "postnr": "3517",
+ "poststed": "Hønefoss",
+ "epost": "post@k-solution.no",
+ "orgnr": "927198843",
+ "etablert": 2021,
+ "h1": [
+  "Tett tak,",
+  "<s>tørt bad.</s>"
+ ],
+ "lead": "Membransystemer for tak og bad på Ringerike. Tett fra første dag.",
+ "tjenester": [
+  [
+   "Tak",
+   "Nytt tak og omlegging, tett og ryddig.",
+   "bygg-1"
+  ],
+  [
+   "Membran",
+   "Membran på flate tak og terrasser.",
+   "bygg-5"
+  ],
+  [
+   "Bad",
+   "Membran i våtrom, etter våtromsnormen.",
+   "bad-4"
+  ],
+  [
+   "Reparasjon",
+   "Lekkasjer funnet og fikset.",
+   "bygg-8"
+  ]
+ ],
+ "steder": [
+  "Hønefoss",
+  "Hole",
+  "Jevnaker",
+  "Sokna",
+  "Vikersund",
+  "Hokksund"
+ ]
+}

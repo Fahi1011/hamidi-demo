@@ -1,0 +1,25 @@
+{
+ "slug": "jsserviceteam",
+ "navn": "J/S Serviceteam AS",
+ "kort": "J/S Serviceteam",
+ "bransje": "bilverksted",
+ "yrke": "Bilverksted",
+ "sted": "Drammen",
+ "region": "Drammen og Lier",
+ "adresse": "Tømmerkrana 24",
+ "postnr": "3048",
+ "poststed": "Drammen",
+ "epost": "post@js-serviceteam.no",
+ "orgnr": "998283345",
+ "etablert": 2012,
+ "ansatte": 10,
+ "lead": "Bilverksted i Drammen. Service, reparasjon og EU-kontroll, og du får vite prisen før vi starter.",
+ "steder": [
+  "Drammen",
+  "Lier",
+  "Mjøndalen",
+  "Svelvik",
+  "Hokksund",
+  "Sande"
+ ]
+}

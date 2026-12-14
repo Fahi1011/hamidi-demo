@@ -1,0 +1,24 @@
+{
+ "slug": "fagligbygg",
+ "navn": "Faglig Bygg AS",
+ "kort": "Faglig Bygg",
+ "bransje": "handverk",
+ "yrke": "Byggefirma",
+ "sted": "Kløfta",
+ "region": "Romerike",
+ "adresse": "Hilton nord 4",
+ "postnr": "2040",
+ "poststed": "Kløfta",
+ "epost": "info@fagligbygg.no",
+ "orgnr": "926543784",
+ "etablert": 2020,
+ "lead": "Oppussing og vedlikehold på Romerike. Bad, kjøkken og hele boliger, med fast kontaktperson fra start til slutt.",
+ "steder": [
+  "Kløfta",
+  "Jessheim",
+  "Nannestad",
+  "Lillestrøm",
+  "Eidsvoll",
+  "Gardermoen"
+ ]
+}

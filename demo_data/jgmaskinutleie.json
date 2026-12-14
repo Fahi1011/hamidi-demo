@@ -1,0 +1,50 @@
+{
+ "slug": "jgmaskinutleie",
+ "navn": "JG Maskin Utleie AS",
+ "kort": "JG Maskin Utleie",
+ "bransje": "anlegg",
+ "yrke": "Maskinutleie",
+ "sted": "Drammen",
+ "region": "Drammen og Buskerud",
+ "adresse": "Einar Aass vei 17A",
+ "postnr": "3046",
+ "poststed": "Drammen",
+ "epost": "kontakt@jgmaskinutleie.no",
+ "orgnr": "929576128",
+ "etablert": 2022,
+ "h1": [
+  "Riktig maskin,",
+  "<s>til rett jobb.</s>"
+ ],
+ "lead": "Utleie av anleggsmaskiner i Drammen, med eller uten fører. Vi tar også håndverksjobber.",
+ "tjenester": [
+  [
+   "Maskinutleie",
+   "Gravemaskiner og utstyr til korte og lange leier.",
+   "grav-2"
+  ],
+  [
+   "Med fører",
+   "Maskin og erfaren fører, klar til jobben.",
+   "grav-3"
+  ],
+  [
+   "Grunnarbeid",
+   "Graving, drenering og tomtearbeid.",
+   "grav-6"
+  ],
+  [
+   "Håndverk",
+   "Håndverkstjenester når jobben trenger mer enn maskin.",
+   "bygg-8"
+  ]
+ ],
+ "steder": [
+  "Drammen",
+  "Lier",
+  "Mjøndalen",
+  "Hokksund",
+  "Svelvik",
+  "Sande"
+ ]
+}

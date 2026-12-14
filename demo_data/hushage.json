@@ -1,0 +1,24 @@
+{
+ "slug": "hushage",
+ "navn": "Alt med Hus og Hage AS",
+ "kort": "Alt med Hus og Hage",
+ "bransje": "handverk",
+ "yrke": "Byggefirma",
+ "sted": "Sandnes",
+ "region": "Jæren og Stavanger",
+ "adresse": "Hanaveien 4",
+ "postnr": "4327",
+ "poststed": "Sandnes",
+ "epost": "post@hushage.net",
+ "orgnr": "926356194",
+ "etablert": 2020,
+ "lead": "Oppføring og vedlikehold av boliger og hytter i Sandnes og omegn. Ett firma for huset og hagen.",
+ "steder": [
+  "Sandnes",
+  "Stavanger",
+  "Sola",
+  "Ganddal",
+  "Bryne",
+  "Hommersåk"
+ ]
+}

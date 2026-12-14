@@ -1,0 +1,46 @@
+{
+ "slug": "arbtek",
+ "navn": "Arbtek AS",
+ "kort": "Arbtek",
+ "bransje": "anlegg",
+ "yrke": "Entreprenør",
+ "sted": "Årnes",
+ "region": "Nes og Romerike",
+ "adresse": "Eievegen 55",
+ "postnr": "2150",
+ "poststed": "Årnes",
+ "epost": "post@arbtek.no",
+ "orgnr": "913972422",
+ "etablert": 2014,
+ "lead": "Grunnarbeid og transport på Romerike. Graving, drenering og massetransport med egne maskiner.",
+ "tjenester": [
+  [
+   "Grunnarbeid",
+   "Graving og masseutskifting før bygget kommer opp.",
+   "grav-2"
+  ],
+  [
+   "Drenering",
+   "Ny drenering og tørre kjellere.",
+   "grav-4"
+  ],
+  [
+   "Transport",
+   "Masser og materialer kjørt dit de skal.",
+   "grav-5"
+  ],
+  [
+   "Utomhus",
+   "Innkjørsel, plen og belegningsstein.",
+   "grav-8"
+  ]
+ ],
+ "steder": [
+  "Årnes",
+  "Nes",
+  "Jessheim",
+  "Sørumsand",
+  "Kongsvinger",
+  "Eidsvoll"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "nbuservice",
+ "navn": "NBU Service AS",
+ "kort": "NBU Service",
+ "bransje": "handverk",
+ "yrke": "Snekker",
+ "sted": "Årnes",
+ "region": "Nes og Romerike",
+ "adresse": "Lupinsvingen 22",
+ "postnr": "2150",
+ "poststed": "Årnes",
+ "epost": "post@nbuservice.no",
+ "orgnr": "928155374",
+ "etablert": 2021,
+ "lead": "Bygg og snekkerarbeid, inne og ute, på Romerike. Fra nybygg til små jobber.",
+ "steder": [
+  "Årnes",
+  "Nes",
+  "Jessheim",
+  "Sørumsand",
+  "Kongsvinger",
+  "Eidsvoll"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "slug": "modohus",
+ "navn": "Modohus AS",
+ "kort": "Modohus",
+ "bransje": "handverk",
+ "yrke": "Byggefirma",
+ "sted": "Borgenhaugen",
+ "region": "Sarpsborg og Østfold",
+ "adresse": "Brusemyrveien 11",
+ "postnr": "1738",
+ "poststed": "Borgenhaugen",
+ "epost": "post@modohus.no",
+ "orgnr": "919712848",
+ "etablert": 2017,
+ "lead": "Bygg, oppussing og rehabilitering i Sarpsborg og omegn. Fast kontaktperson og tydelig pris.",
+ "steder": [
+  "Borgenhaugen",
+  "Sarpsborg",
+  "Skjeberg",
+  "Fredrikstad",
+  "Halden",
+  "Tune"
+ ]
+}

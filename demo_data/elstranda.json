@@ -1,0 +1,86 @@
+{
+ "slug": "elstranda",
+ "navn": "Elstranda AS",
+ "kort": "Elstranda",
+ "bransje": "handverk",
+ "yrke": "Elektriker",
+ "sted": "Bærums Verk",
+ "region": "Bærum og Asker",
+ "adresse": "Nedre Gullhaug 20",
+ "postnr": "1354",
+ "poststed": "Bærums Verk",
+ "epost": "post@elstranda.no",
+ "orgnr": "933558940",
+ "etablert": 2024,
+ "h1": [
+  "Strøm du kan",
+  "<s>stole på.</s>"
+ ],
+ "lead": "Elektrikerarbeid i Bærum og Asker. For boliger, hytter og bedrifter.",
+ "tjenester": [
+  [
+   "Installasjon",
+   "Nye kurser, stikkontakter og lys, gjort etter forskriftene.",
+   "auto-2"
+  ],
+  [
+   "Service",
+   "Feilsøking og utbedring når noe ikke virker.",
+   "auto-4"
+  ],
+  [
+   "Sikringsskap",
+   "Oppgradering av gamle skap med jordfeilbrytere.",
+   "auto-6"
+  ],
+  [
+   "Lading",
+   "Ladeboks til elbilen, montert og dokumentert.",
+   "auto-5"
+  ]
+ ],
+ "steder": [
+  "Bærums Verk",
+  "Bekkestua",
+  "Sandvika",
+  "Stabekk",
+  "Asker",
+  "Oslo vest"
+ ],
+ "farge": {
+  "acc": "#2f7df6",
+  "acc2": "#7fb0ff",
+  "dark": "#0d1420",
+  "bg": "#eef1f5"
+ },
+ "hero_foto": "auto-1",
+ "galleri": [
+  "auto-3",
+  "auto-5",
+  "auto-7",
+  "auto-1",
+  "auto-8"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på anlegget og hører hva du trenger.",
+   "auto-2"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud med pris og tidsplan.",
+   "auto-4"
+  ],
+  [
+   "Installasjon",
+   "Arbeidet gjøres etter gjeldende forskrifter.",
+   "auto-6"
+  ],
+  [
+   "Ferdig",
+   "Du får samsvarserklæring og dokumentasjon.",
+   "auto-8"
+  ]
+ ]
+}

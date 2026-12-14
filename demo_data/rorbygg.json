@@ -1,0 +1,87 @@
+{
+ "slug": "rorbygg",
+ "navn": "Rør og Bygg AS",
+ "kort": "Rør og Bygg",
+ "bransje": "handverk",
+ "yrke": "Rørlegger",
+ "sted": "Drammen",
+ "region": "Drammen og Lier",
+ "adresse": "Rødgata 21B",
+ "postnr": "3048",
+ "poststed": "Drammen",
+ "epost": "post@rorbyggas.no",
+ "orgnr": "929970349",
+ "etablert": 2022,
+ "ansatte": 7,
+ "h1": [
+  "Rør og bygg,",
+  "<s>samme firma.</s>"
+ ],
+ "lead": "Rørlegger og byggtjenester i Drammen. Bad, rør og oppussing fra ett firma.",
+ "tjenester": [
+  [
+   "Bad",
+   "Rør, sluk og blandebatterier til nytt bad.",
+   "dusj-straale"
+  ],
+  [
+   "Rørlegger",
+   "Vann og avløp i nye og gamle boliger.",
+   "ror-vegg"
+  ],
+  [
+   "Bygg",
+   "Oppussing og byggarbeid rundt rørjobben.",
+   "bygg-3"
+  ],
+  [
+   "Service",
+   "Lekkasjer, tette avløp og vedlikehold.",
+   "ror-kran"
+  ]
+ ],
+ "steder": [
+  "Drammen",
+  "Lier",
+  "Mjøndalen",
+  "Svelvik",
+  "Hokksund",
+  "Sande"
+ ],
+ "farge": {
+  "acc": "#1f9e8f",
+  "acc2": "#5fd0c2",
+  "dark": "#0e1a1c",
+  "bg": "#edf2f1"
+ },
+ "hero_foto": "ror-kobber-mork",
+ "galleri": [
+  "ror-kobber-mork",
+  "ror-ventil",
+  "ror-vegg",
+  "ror-sveis",
+  "messingkran"
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på jobben og hører hva du trenger.",
+   "ror-arbeid"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud før vi starter.",
+   "ror-fordeler"
+  ],
+  [
+   "Arbeid",
+   "Rørene legges og tettes riktig fra start.",
+   "ror-kobber"
+  ],
+  [
+   "Ferdig",
+   "Vi tester, rydder og leverer dokumentasjon.",
+   "ror-kran"
+  ]
+ ]
+}

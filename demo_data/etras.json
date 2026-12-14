@@ -1,0 +1,24 @@
+{
+ "slug": "etras",
+ "navn": "Etras Bygg AS",
+ "kort": "Etras Bygg",
+ "bransje": "handverk",
+ "yrke": "Byggefirma",
+ "sted": "Oslo",
+ "region": "Oslo og Akershus",
+ "adresse": "Østensjøveien 15",
+ "postnr": "0661",
+ "poststed": "Oslo",
+ "epost": "info@etras.no",
+ "orgnr": "925996106",
+ "etablert": 2020,
+ "lead": "Bygg og rehabilitering i Oslo. Én entreprenør fra befaring til ferdig jobb.",
+ "steder": [
+  "Oslo",
+  "Bærum",
+  "Lørenskog",
+  "Nordstrand",
+  "Groruddalen",
+  "Asker"
+ ]
+}

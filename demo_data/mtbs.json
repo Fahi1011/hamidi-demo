@@ -1,0 +1,59 @@
+{
+ "slug": "mtbs",
+ "navn": "Murmester/Tømrermester Bagroen & Skram AS",
+ "kort": "Bagroen & Skram",
+ "bransje": "handverk",
+ "yrke": "Murer og tømrer",
+ "sted": "Hvalstad",
+ "region": "Asker og Bærum",
+ "adresse": "Torstadbakken 4",
+ "postnr": "1395",
+ "poststed": "Hvalstad",
+ "epost": "post@mtbs.no",
+ "orgnr": "936473601",
+ "etablert": 2025,
+ "ansatte": 6,
+ "h1": [
+  "Mur og tre,",
+  "<s>fra samme lag.</s>"
+ ],
+ "lead": "Murmester og tømrermester i Asker og Bærum. Nybygg, restaurering og vedlikehold.",
+ "tjenester": [
+  [
+   "Mur",
+   "Murarbeid, piper og grunnmur.",
+   "mur-murskje"
+  ],
+  [
+   "Tømrer",
+   "Nybygg, tilbygg og kledning.",
+   "bygg-5"
+  ],
+  [
+   "Restaurering",
+   "Eldre hus satt i stand med respekt for det gamle.",
+   "teglvegg"
+  ],
+  [
+   "Vedlikehold",
+   "Små og store jobber på huset.",
+   "bygg-8"
+  ]
+ ],
+ "hero_foto": "mur-hand1",
+ "galleri": [
+  "stein-mur",
+  "mur-blokk",
+  "teglvegg",
+  "bygg-4",
+  "mur-hand2"
+ ],
+ "steder": [
+  "Hvalstad",
+  "Asker",
+  "Billingstad",
+  "Heggedal",
+  "Bærum",
+  "Sandvika"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "fribergbygg",
+ "navn": "Friberg Bygg og Interiør AS",
+ "kort": "Friberg Bygg",
+ "bransje": "handverk",
+ "yrke": "Snekker",
+ "sted": "Horten",
+ "region": "Horten og Vestfold",
+ "adresse": "Tyriveien 4A",
+ "postnr": "3186",
+ "poststed": "Horten",
+ "epost": "post@fribergbygg.no",
+ "orgnr": "918181830",
+ "etablert": 2017,
+ "lead": "Snekker i Horten. Tilbygg, oppussing og interiør laget på mål, fra idé til ferdig rom.",
+ "tjenester": [
+  [
+   "Tilbygg",
+   "Mer plass uten å flytte. Vi hjelper med tegninger og søknad.",
+   "bygg-5"
+  ],
+  [
+   "Oppussing",
+   "Bad, kjøkken og hele etasjer, med én kontakt.",
+   "bygg-3"
+  ],
+  [
+   "Interiør",
+   "Innredning og løsninger laget på mål.",
+   "kjokken-mork"
+  ],
+  [
+   "Små jobber",
+   "Vinduer, dører, kledning og listverk.",
+   "bygg-8"
+  ]
+ ],
+ "steder": [
+  "Horten",
+  "Åsgårdstrand",
+  "Borre",
+  "Tønsberg",
+  "Holmestrand",
+  "Nykirke"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "sanriv",
+ "navn": "Sanriv AS",
+ "kort": "Sanriv",
+ "bransje": "anlegg",
+ "yrke": "Rivefirma",
+ "sted": "Sem",
+ "region": "Tønsberg og Vestfold",
+ "adresse": "Tunveien 9",
+ "postnr": "3170",
+ "poststed": "Sem",
+ "epost": "post@sanriv.no",
+ "orgnr": "924438258",
+ "etablert": 2020,
+ "h1": [
+  "Vi river,",
+  "<s>og rydder.</s>"
+ ],
+ "lead": "Riving av bygninger og konstruksjoner i Vestfold. Sortert, levert til godkjent mottak og ryddet etterpå.",
+ "tjenester": [
+  [
+   "Riving",
+   "Hele bygg og konstruksjoner, planlagt og sikret.",
+   "grav-2"
+  ],
+  [
+   "Innvendig riving",
+   "Klargjøring før oppussing og ombygging.",
+   "bygg-6"
+  ],
+  [
+   "Sortering",
+   "Avfallet sorteres og leveres til godkjent mottak.",
+   "grav-4"
+  ],
+  [
+   "Opprydding",
+   "Tomten står ryddet når vi drar.",
+   "grav-8"
+  ]
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på bygget og avklarer strøm, vann og naboer.",
+   "grav-1"
+  ],
+  [
+   "Plan",
+   "Du får en riveplan og et skriftlig tilbud.",
+   "bygg-4"
+  ],
+  [
+   "Riving",
+   "Vi river trygt og sorterer underveis.",
+   "grav-3"
+  ],
+  [
+   "Ryddet",
+   "Massene kjøres bort, og tomten er klar.",
+   "grav-7"
+  ]
+ ],
+ "steder": [
+  "Sem",
+  "Tønsberg",
+  "Sandefjord",
+  "Horten",
+  "Færder",
+  "Re"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "holande",
+ "navn": "Høland Entreprenør AS",
+ "kort": "Høland Entreprenør",
+ "bransje": "anlegg",
+ "yrke": "Entreprenør",
+ "sted": "Hemnes",
+ "region": "Aurskog-Høland",
+ "adresse": "Langstranda 640",
+ "postnr": "1970",
+ "poststed": "Hemnes",
+ "epost": "post@holande.no",
+ "orgnr": "914404231",
+ "etablert": 2014,
+ "ansatte": 9,
+ "lead": "Grunnarbeid i Aurskog-Høland. Tomter, drenering, vann og avløp, med egne maskiner og folk.",
+ "steder": [
+  "Hemnes",
+  "Bjørkelangen",
+  "Løken",
+  "Aurskog",
+  "Rømskog",
+  "Sørumsand"
+ ]
+}

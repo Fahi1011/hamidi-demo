@@ -1,0 +1,58 @@
+{
+ "slug": "wergelandglassbygg",
+ "navn": "Wergeland Glassbygg AS",
+ "kort": "Wergeland Glassbygg",
+ "bransje": "handverk",
+ "yrke": "Glassarbeid",
+ "sted": "Rådal",
+ "region": "Bergen",
+ "adresse": "Nordåsneset 6",
+ "postnr": "5235",
+ "poststed": "Rådal",
+ "epost": "post@wergelandglassbygg.no",
+ "orgnr": "923826025",
+ "etablert": 2019,
+ "h1": [
+  "Glass som",
+  "<s>slipper lyset inn.</s>"
+ ],
+ "lead": "Glassarbeid i Bergen. Rekkverk, vegger og løsninger i glass, montert av folk som kan faget.",
+ "tjenester": [
+  [
+   "Glassrekkverk",
+   "Rekkverk til terrasse og balkong.",
+   "glass-1"
+  ],
+  [
+   "Glassvegger",
+   "Skillevegger, tak og fronter i glass.",
+   "glass-3"
+  ],
+  [
+   "Dusjvegger",
+   "Glass til badet, målt og montert.",
+   "bad-2"
+  ],
+  [
+   "Utskifting",
+   "Knust eller dugget glass byttet raskt.",
+   "glass-4"
+  ]
+ ],
+ "hero_foto": "glass-2",
+ "galleri": [
+  "glass-1",
+  "glass-3",
+  "glass-4",
+  "bad-2",
+  "glass-2"
+ ],
+ "steder": [
+  "Rådal",
+  "Fana",
+  "Nesttun",
+  "Bergen",
+  "Os",
+  "Sotra"
+ ]
+}

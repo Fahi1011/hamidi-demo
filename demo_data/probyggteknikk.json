@@ -1,0 +1,46 @@
+{
+ "slug": "probyggteknikk",
+ "navn": "Pro Byggteknikk AS",
+ "kort": "Pro Byggteknikk",
+ "bransje": "handverk",
+ "yrke": "Totalentreprenør",
+ "sted": "Oslo",
+ "region": "Oslo og Akershus",
+ "adresse": "Lille Stranden 7",
+ "postnr": "0252",
+ "poststed": "Oslo",
+ "epost": "info@probyggteknikk.com",
+ "orgnr": "915827500",
+ "etablert": 2015,
+ "lead": "Totalentreprenør i Oslo. Bygg, prosjektering og inneklima fra én leverandør.",
+ "tjenester": [
+  [
+   "Totalentreprise",
+   "Én kontrakt og én kontakt fra plan til ferdig bygg.",
+   "bygg-1"
+  ],
+  [
+   "Rehabilitering",
+   "Oppussing av boliger og næringsbygg.",
+   "bygg-3"
+  ],
+  [
+   "Prosjektering",
+   "Tegninger og planer før arbeidet starter.",
+   "bygg-4"
+  ],
+  [
+   "Inneklima",
+   "Ventilasjon og løsninger for et godt inneklima.",
+   "bygg-6"
+  ]
+ ],
+ "steder": [
+  "Oslo",
+  "Bærum",
+  "Asker",
+  "Lørenskog",
+  "Nordre Follo",
+  "Lillestrøm"
+ ]
+}

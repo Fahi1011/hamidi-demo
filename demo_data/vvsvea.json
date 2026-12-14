@@ -1,0 +1,46 @@
+{
+ "slug": "vvsvea",
+ "navn": "VVS Varme og Energi / Anlegg AS",
+ "kort": "VVS Varme og Energi",
+ "bransje": "anlegg",
+ "yrke": "Entreprenør",
+ "sted": "Hønefoss",
+ "region": "Ringerike",
+ "adresse": "Kilemokroken 9S",
+ "postnr": "3516",
+ "poststed": "Hønefoss",
+ "epost": "post@vvsvea.no",
+ "orgnr": "928958604",
+ "etablert": 2022,
+ "lead": "Grunnarbeid, riving og vann og avløp på Ringerike. Riktig maskin og en plan som holder.",
+ "tjenester": [
+  [
+   "Grunnarbeid",
+   "Graving og masseutskifting før bygget kommer opp.",
+   "grav-2"
+  ],
+  [
+   "Vann og avløp",
+   "Tilknytning til offentlig nett og nye stikkledninger.",
+   "grav-6"
+  ],
+  [
+   "Riving",
+   "Riving og bortkjøring, sortert riktig.",
+   "grav-4"
+  ],
+  [
+   "Utomhus",
+   "Innkjørsel, støttemur og belegningsstein.",
+   "grav-8"
+  ]
+ ],
+ "steder": [
+  "Hønefoss",
+  "Hole",
+  "Jevnaker",
+  "Sokna",
+  "Vikersund",
+  "Krødsherad"
+ ]
+}

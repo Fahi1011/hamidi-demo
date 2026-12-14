@@ -1,0 +1,47 @@
+{
+ "slug": "beret",
+ "navn": "Beret AS",
+ "kort": "Beret",
+ "bransje": "bruktbil",
+ "yrke": "Bilforhandler",
+ "sted": "Fornebu",
+ "region": "Bærum og Oslo",
+ "adresse": "Rolfsbuktveien 17",
+ "postnr": "1364",
+ "poststed": "Fornebu",
+ "epost": "post@beret.no",
+ "orgnr": "914968194",
+ "etablert": 2015,
+ "modul": "",
+ "lead": "Kjøp, salg og import av bil på Fornebu. Si hva du ser etter, så finner vi bilen.",
+ "tjenester": [
+  [
+   "Bruktbil",
+   "Spør om bilene vi har inne, og avtal visning.",
+   "bil-1"
+  ],
+  [
+   "Import",
+   "Vi skaffer bilen du leter etter fra utlandet.",
+   "bil-5"
+  ],
+  [
+   "Innbytte",
+   "Ta med bilen din, så gir vi deg et tilbud.",
+   "bil-4"
+  ],
+  [
+   "Omregistrering",
+   "Vi ordner papirene, så du kan kjøre hjem.",
+   "bil-7"
+  ]
+ ],
+ "steder": [
+  "Fornebu",
+  "Lysaker",
+  "Sandvika",
+  "Bærum",
+  "Oslo",
+  "Asker"
+ ]
+}

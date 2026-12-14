@@ -1,0 +1,25 @@
+{
+ "slug": "skienauto",
+ "navn": "Skien Auto AS",
+ "kort": "Skien Auto",
+ "bransje": "bruktbil",
+ "yrke": "Bilforhandler",
+ "sted": "Skien",
+ "region": "Grenland",
+ "adresse": "Luksefjellvegen 25",
+ "postnr": "3716",
+ "poststed": "Skien",
+ "epost": "post@skienauto.no",
+ "orgnr": "920291872",
+ "etablert": 2018,
+ "modul": "",
+ "lead": "Bruktbil i Skien. Se bilene, spør om en bil og avtal visning når det passer deg.",
+ "steder": [
+  "Skien",
+  "Porsgrunn",
+  "Bamble",
+  "Siljan",
+  "Notodden",
+  "Bø"
+ ]
+}
