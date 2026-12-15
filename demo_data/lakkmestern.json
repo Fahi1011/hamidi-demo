@@ -1,0 +1,67 @@
+{
+ "slug": "lakkmestern",
+ "navn": "Nøtterøy Billakkering AS",
+ "kort": "Nøtterøy Billakkering",
+ "bransje": "bilverksted",
+ "yrke": "Billakkerer",
+ "sted": "Nøtterøy",
+ "region": "Færder og Tønsberg",
+ "adresse": "Mølleveien 31",
+ "postnr": "3140",
+ "poststed": "Nøtterøy",
+ "epost": "post@lakkmestern.no",
+ "orgnr": "996048829",
+ "etablert": 2010,
+ "modul": "",
+ "h1": [
+  "Lakk som",
+  "<s>ikke synes.</s>"
+ ],
+ "lead": "Billakkering og skadereparasjon på Nøtterøy. Riper, bulker og lakkskader, reparert så det matcher resten av bilen.",
+ "cta": "Be om takst",
+ "skjema": "Be om takst",
+ "tjenester": [
+  [
+   "Lakkering",
+   "Hele eller deler av bilen, med farge som matcher.",
+   "skade-4"
+  ],
+  [
+   "Skadereparasjon",
+   "Bulker og skader etter uhell, reparert riktig.",
+   "skade-1"
+  ],
+  [
+   "Riper og steinsprut",
+   "Små skader fikset før de blir rust.",
+   "pleie-3"
+  ],
+  [
+   "Forsikring",
+   "Vi hjelper deg med skademeldingen.",
+   "skade-6"
+  ]
+ ],
+ "steder": [
+  "Nøtterøy",
+  "Tønsberg",
+  "Tjøme",
+  "Sandefjord",
+  "Horten",
+  "Stokke"
+ ],
+ "hero_foto": "skade-4",
+ "galleri": [
+  "skade-2",
+  "skade-1",
+  "pleie-4",
+  "skade-6",
+  "skade-5"
+ ],
+ "farge": {
+  "acc": "#d6402b",
+  "acc2": "#ff7a63",
+  "dark": "#121316",
+  "bg": "#efeeec"
+ }
+}

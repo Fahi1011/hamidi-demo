@@ -1,0 +1,75 @@
+{
+ "slug": "fasadespes",
+ "navn": "Fasadespesialisten AS",
+ "kort": "Fasadespesialisten",
+ "bransje": "handverk",
+ "yrke": "Maler",
+ "sted": "Lørenskog",
+ "region": "Oslo og Romerike",
+ "adresse": "Losbyveien 39",
+ "postnr": "1475",
+ "poststed": "Finstadjordet",
+ "epost": "post@fasadespes.no",
+ "orgnr": "896002422",
+ "etablert": 2010,
+ "ansatte": 24,
+ "h1": [
+  "Fasaden er",
+  "<s>førsteinntrykket.</s>"
+ ],
+ "lead": "Malerarbeid og fasadebehandling på Romerike og i Oslo. For boliger, borettslag og næringsbygg.",
+ "tjenester": [
+  [
+   "Fasademaling",
+   "Vask, skraping og maling som holder i mange år.",
+   "bygg-6"
+  ],
+  [
+   "Innvendig maling",
+   "Vegger, tak og listverk, sparklet og ferdig malt.",
+   "bygg-3"
+  ],
+  [
+   "Borettslag",
+   "Store prosjekter med plan og fast kontaktperson.",
+   "bygg-1"
+  ],
+  [
+   "Vedlikehold",
+   "Små utbedringer før skadene blir store.",
+   "bygg-8"
+  ]
+ ],
+ "faq": [
+  [
+   "Tar dere private boliger?",
+   "Ja, både eneboliger, borettslag og næring."
+  ],
+  [
+   "Når på året maler dere fasader?",
+   "Fra vår til høst, når det er tørt og over frysepunktet."
+  ],
+  [
+   "Får jeg fast pris?",
+   "Etter befaring får du et skriftlig tilbud."
+  ],
+  [
+   "Hvor mange er dere?",
+   "Vi er rundt 24 ansatte, så vi kan ta store jobber."
+  ]
+ ],
+ "steder": [
+  "Lørenskog",
+  "Oslo",
+  "Lillestrøm",
+  "Rælingen",
+  "Strømmen",
+  "Skedsmokorset"
+ ],
+ "farge": {
+  "acc": "#c9772e",
+  "acc2": "#e9a466",
+  "dark": "#1a1d22",
+  "bg": "#f2efea"
+ }
+}

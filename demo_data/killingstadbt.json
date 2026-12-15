@@ -1,0 +1,35 @@
+{
+ "slug": "killingstadbt",
+ "navn": "Killingstad Byggteam AS",
+ "kort": "Killingstad Byggteam",
+ "bransje": "handverk",
+ "yrke": "Byggmester",
+ "sted": "Drammen",
+ "region": "Drammen og omegn",
+ "adresse": "Elvefaret 5",
+ "postnr": "3053",
+ "poststed": "Steinberg",
+ "epost": "post@killingstadbt.no",
+ "orgnr": "993433195",
+ "etablert": 2008,
+ "ansatte": 6,
+ "h1": [
+  "Byggmester",
+  "<s>siden 2008.</s>"
+ ],
+ "lead": "Byggmester i Drammen og omegn. Rehabilitering, tilbygg og nybygg, gjort av et fast lag.",
+ "steder": [
+  "Drammen",
+  "Steinberg",
+  "Mjøndalen",
+  "Lier",
+  "Hokksund",
+  "Krokstadelva"
+ ],
+ "farge": {
+  "acc": "#2d6cdf",
+  "acc2": "#7aa3f0",
+  "dark": "#111722",
+  "bg": "#eef0f3"
+ }
+}

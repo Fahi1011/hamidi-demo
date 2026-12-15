@@ -1,0 +1,56 @@
+{
+ "slug": "allsidigebygg",
+ "navn": "Allsidige Bygg AS",
+ "kort": "Allsidige Bygg",
+ "bransje": "handverk",
+ "yrke": "Byggmester",
+ "sted": "Ytre Enebakk",
+ "region": "Enebakk og Follo",
+ "adresse": "Osloveien 708",
+ "postnr": "1914",
+ "poststed": "Ytre Enebakk",
+ "epost": "post@allsidigebygg.no",
+ "orgnr": "997203259",
+ "etablert": 2011,
+ "h1": [
+  "Fra små jobber",
+  "<s>til nybygg.</s>"
+ ],
+ "lead": "Byggfirma i Enebakk. Vedlikehold, rehabilitering, tilbygg og nybygg, med én kontakt hele veien.",
+ "tjenester": [
+  [
+   "Vedlikehold",
+   "Vinduer, dører, kledning og alt som skal fikses.",
+   "bygg-8"
+  ],
+  [
+   "Rehabilitering",
+   "Oppussing av bad, kjøkken og hele boliger.",
+   "bygg-3"
+  ],
+  [
+   "Tilbygg",
+   "Mer plass uten å flytte. Vi hjelper med søknad.",
+   "bygg-5"
+  ],
+  [
+   "Nybygg",
+   "Fra grunnmur til nøkkelferdig.",
+   "bygg-1"
+  ]
+ ],
+ "steder": [
+  "Ytre Enebakk",
+  "Enebakk",
+  "Ski",
+  "Lillestrøm",
+  "Oslo",
+  "Kolbotn"
+ ],
+ "farge": {
+  "acc": "#3f8f5a",
+  "acc2": "#7cc493",
+  "dark": "#141c17",
+  "bg": "#eff1ec"
+ }
+}

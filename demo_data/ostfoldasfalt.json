@@ -1,0 +1,99 @@
+{
+ "slug": "ostfoldasfalt",
+ "navn": "Østfold Asfalt AS",
+ "kort": "Østfold Asfalt",
+ "bransje": "anlegg",
+ "yrke": "Asfaltering",
+ "sted": "Sellebakk",
+ "region": "Fredrikstad og Østfold",
+ "adresse": "Lilleborgeveien 18",
+ "postnr": "1655",
+ "poststed": "Sellebakk",
+ "epost": "post@brlasfalt.no",
+ "orgnr": "894095342",
+ "etablert": 2009,
+ "ansatte": 18,
+ "h1": [
+  "Asfalt som",
+  "<s>tåler vinteren.</s>"
+ ],
+ "lead": "Asfaltering og grunnarbeid i Østfold. Innkjørsler, gårdsplasser og veier, med grunnarbeidet gjort riktig først.",
+ "tjenester": [
+  [
+   "Asfaltering",
+   "Innkjørsel, gårdsplass og parkering.",
+   "vei-3"
+  ],
+  [
+   "Grunnarbeid",
+   "Masser og bærelag som gjør at asfalten holder.",
+   "grav-3"
+  ],
+  [
+   "Veier",
+   "Private veier og adkomst, nye og reparerte.",
+   "vei-9"
+  ],
+  [
+   "Reparasjon",
+   "Hull og sprekker fikset før de blir store.",
+   "vei-1"
+  ]
+ ],
+ "faq": [
+  [
+   "Tar dere private innkjørsler?",
+   "Ja, både private, borettslag og næring."
+  ],
+  [
+   "Når på året asfalterer dere?",
+   "Fra vår til høst. Bestill befaring tidlig, så får du plass i køen."
+  ],
+  [
+   "Får jeg fast pris?",
+   "Etter befaring får du et skriftlig tilbud med det som er avtalt."
+  ],
+  [
+   "Hvorfor er grunnarbeidet viktig?",
+   "Asfalten blir aldri bedre enn det den ligger på. Feil bærelag gir sprekker etter få vintre."
+  ]
+ ],
+ "prosjekt": [
+  [
+   "Befaring",
+   "Vi ser på stedet og grunnforholdene.",
+   "grav-1"
+  ],
+  [
+   "Tilbud",
+   "Du får et skriftlig tilbud med det som er avtalt.",
+   "bygg-4"
+  ],
+  [
+   "Grunnarbeid",
+   "Masser og bærelag gjøres riktig først.",
+   "grav-3"
+  ],
+  [
+   "Asfalt",
+   "Asfalten legges og komprimeres.",
+   "vei-2"
+  ]
+ ],
+ "steder": [
+  "Fredrikstad",
+  "Sarpsborg",
+  "Hvaler",
+  "Råde",
+  "Moss",
+  "Halden"
+ ],
+ "hero_foto": "vei-2",
+ "galleri": [
+  "vei-3",
+  "vei-9",
+  "grav-3",
+  "vei-1",
+  "grav-8"
+ ]
+}

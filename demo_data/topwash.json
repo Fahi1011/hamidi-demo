@@ -1,0 +1,85 @@
+{
+ "slug": "topwash",
+ "navn": "Topwash AS",
+ "kort": "Topwash",
+ "bransje": "bilverksted",
+ "yrke": "Bilpleie",
+ "sted": "Sandvika",
+ "region": "Bærum",
+ "adresse": "Jongsåsveien 4",
+ "postnr": "1338",
+ "poststed": "Sandvika",
+ "epost": "kontakt@topwashas.no",
+ "orgnr": "992506962",
+ "etablert": 2008,
+ "modul": "",
+ "h1": [
+  "Bilen din,",
+  "<s>som ny igjen.</s>"
+ ],
+ "lead": "Bilvask og bilpleie i Sandvika. Utvendig vask, innvendig rens, polering og lakkbeskyttelse.",
+ "cta": "Bestill vask",
+ "skjema": "Bestill vask",
+ "tjenester": [
+  [
+   "Utvendig vask",
+   "Grundig håndvask av lakk, felger og vinduer.",
+   "pleie-7"
+  ],
+  [
+   "Innvendig rens",
+   "Seter, tepper og dashbord rengjort.",
+   "pleie-5"
+  ],
+  [
+   "Polering",
+   "Fjerner matte flater og fine riper i lakken.",
+   "pleie-4"
+  ],
+  [
+   "Lakkbeskyttelse",
+   "Voks eller coating som holder bilen ren lenger.",
+   "pleie-2"
+  ]
+ ],
+ "faq": [
+  [
+   "Hvor lang tid tar det?",
+   "En vanlig vask tar kort tid. Polering og rens tar lenger, så spør når du bestiller."
+  ],
+  [
+   "Må jeg bestille time?",
+   "Det er lurt, særlig for polering og innvendig rens."
+  ],
+  [
+   "Vasker dere varebiler også?",
+   "Ja, ta kontakt for større biler."
+  ],
+  [
+   "Kan jeg vente mens dere jobber?",
+   "Ved vask ja. Ved større jobber avtaler vi henting."
+  ]
+ ],
+ "steder": [
+  "Sandvika",
+  "Bærum",
+  "Stabekk",
+  "Bekkestua",
+  "Asker",
+  "Oslo vest"
+ ],
+ "hero_foto": "pleie-8",
+ "galleri": [
+  "pleie-2",
+  "pleie-6",
+  "pleie-9",
+  "pleie-3",
+  "pleie-7"
+ ],
+ "farge": {
+  "acc": "#1f9bd6",
+  "acc2": "#6cc8f2",
+  "dark": "#0b1218",
+  "bg": "#eef2f5"
+ }
+}
