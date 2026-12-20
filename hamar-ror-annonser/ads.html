@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<title>Annonser – Hamar Rørleggerbedrift (rå)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#062a36;--teal:#085164;--lime:#c8f23c;--hvit:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;font-family:Manrope,sans-serif;color:#fff}
+.ad{position:relative;overflow:hidden;width:1080px;height:1350px;background:var(--navy);margin:0 0 40px}
+.ad.story{height:1920px}
+body.en .ad{margin:0}
+body.en .ad:not(.vis){display:none}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.fade{position:absolute;inset:0}
+.logo{position:absolute;left:64px;top:60px;height:64px}
+.tag{display:inline-block;font:800 26px/1 Manrope;letter-spacing:.14em;text-transform:uppercase;background:var(--lime);color:var(--navy);padding:14px 20px;border-radius:6px}
+h1{font:800 128px/.9 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--lime)}
+.sub{font:500 38px/1.35 Manrope;color:#e4eef1;max-width:880px}
+.punkter{list-style:none;display:grid;gap:18px;font:700 34px/1.25 Manrope}
+.punkter li{display:flex;gap:18px;align-items:flex-start}
+.punkter li:before{content:"";flex:0 0 30px;height:30px;margin-top:4px;border-radius:50%;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23062a36' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.cta{display:inline-flex;align-items:center;gap:18px;background:#fff;color:var(--navy);font:800 40px/1 Manrope;padding:30px 40px;border-radius:999px}
+.cta b{background:var(--lime);border-radius:50%;width:52px;height:52px;display:grid;place-items:center;font-size:30px}
+.liten{font:500 26px/1.3 Manrope;color:#b8cdd4}
+.merker{display:flex;gap:22px;align-items:center}
+.merker img{height:96px}
+.merker .mester{filter:invert(1)}
+.inn{position:absolute;left:64px;right:64px}
+
+/* 1 – Frost */
+#a1 .bg{background-image:url(bilder/rorlegger.jpg);background-position:62% center}
+#a1 .fade{background:linear-gradient(180deg,rgba(6,42,54,.55) 0%,rgba(6,42,54,.1) 28%,rgba(6,42,54,.75) 52%,var(--navy) 70%)}
+#a1 .inn{bottom:70px;display:grid;gap:34px}
+.termo{position:absolute;right:64px;top:52px;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);border-radius:22px;padding:18px 26px;font:800 58px/1 "Barlow Condensed";display:flex;gap:12px;align-items:center}
+.termo span{font:700 22px/1.2 Manrope;color:#cfe;max-width:140px}
+
+/* 2 – Bad */
+#a2{background:#f3efe9;color:var(--navy)}
+#a2 .bg{background-image:url(bilder/bad.jpg);height:600px;bottom:auto;background-position:center 30%}
+#a2 .logo{filter:none}
+#a2 .badge{position:absolute;left:64px;top:60px;background:var(--navy);border-radius:12px;padding:18px 22px}
+#a2 .badge img{height:52px;display:block}
+#a2 .inn{top:648px;display:grid;gap:28px}
+#a2 h1{font-size:104px;color:var(--navy)}
+#a2 h1 em{color:var(--teal)}
+#a2 .punkter li:before{background-color:var(--navy);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23c8f23c' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+#a2 .cta{background:var(--navy);color:#fff}
+#a2 .rad{display:flex;justify-content:space-between;align-items:center}
+#a2 .merker img{height:84px}
+#a2 .merker .mester{filter:none}
+
+/* 3 – Showroom */
+#a3 .bg{background-image:url(bilder/butikk.jpg);background-position:58% center}
+#a3 .fade{background:linear-gradient(180deg,rgba(6,42,54,.6) 0%,rgba(6,42,54,0) 22%,rgba(6,42,54,0) 40%,rgba(6,42,54,.85) 60%,var(--navy) 74%)}
+#a3 .inn{bottom:70px;display:grid;gap:30px}
+.info{display:grid;grid-template-columns:auto 1fr;gap:14px 22px;font:700 32px/1.25 Manrope}
+.info i{font-style:normal;color:var(--lime);font-weight:800}
+
+/* 4 – Team */
+#a4 .bg{background-image:url(bilder/gruppe.jpg);height:760px;bottom:auto;background-position:center 62%}
+#a4 .fade{background:linear-gradient(180deg,rgba(6,42,54,.55) 0%,rgba(6,42,54,0) 20%,rgba(6,42,54,0) 44%,var(--navy) 57%)}
+#a4 .inn{bottom:70px;display:grid;gap:34px}
+#a4 .tall{display:flex;gap:56px}
+#a4 .tall div{font:800 96px/1 "Barlow Condensed";color:var(--lime)}
+#a4 .tall span{display:block;font:700 26px/1.2 Manrope;color:#d7e5ea;margin-top:6px}
+
+/* Story-versjon av 1 */
+#s1 .bg{background-image:url(bilder/rorlegger.jpg);background-position:64% center}
+#s1 .fade{background:linear-gradient(180deg,rgba(6,42,54,.6) 0%,rgba(6,42,54,0) 18%,rgba(6,42,54,.2) 40%,rgba(6,42,54,.9) 58%,var(--navy) 68%)}
+#s1 .logo{top:170px}
+#s1 .termo{top:160px}
+#s1 .inn{bottom:300px;display:grid;gap:40px}
+#s1 h1{font-size:150px}
+</style>
+</head>
+<body>
+
+<!-- 1: Frost før det blir vannskade -->
+<section class="ad" id="a1">
+  <div class="bg"></div><div class="fade"></div>
+  <img class="logo" src="bilder/logo.png" alt="">
+  <div class="inn">
+    <span class="tag" style="justify-self:start">Vinterråd fra rørleggeren</span>
+    <h1>Fryser rørene,<br><em>betaler du for vannskaden.</em></h1>
+    <p class="sub">Lite trykk, ising ved stoppekranen eller rør i kalde rom? Vi sjekker det før det sprekker.</p>
+    <div><span class="cta">Ring 62 55 03 30 <b>→</b></span></div>
+  </div>
+</section>
+
+<!-- 2: Nytt bad -->
+<section class="ad" id="a2">
+  <div class="bg"></div>
+  <div class="badge"><img src="bilder/logo.png" alt=""></div>
+  <div class="inn">
+    <span class="tag" style="justify-self:start;background:var(--navy);color:var(--lime)">Bad 2027</span>
+    <h1>Nytt bad til sommeren?<br><em>Book befaring nå.</em></h1>
+    <ul class="punkter">
+      <li>Fra riving til ferdig bad – én fast kontaktperson</li>
+      <li>Samsvarserklæring og ferdigattest etter våtromsnormen</li>
+    </ul>
+    <div class="rad"><span class="cta">Book befaring <b style="color:var(--navy)">→</b></span>
+      <div class="merker"><img class="mester" src="bilder/Mesterbedrift.png" alt=""><img src="bilder/Miljofyrtarn.png" alt=""></div></div>
+  </div>
+</section>
+
+<!-- 3: Showroom -->
+<section class="ad" id="a3">
+  <div class="bg"></div><div class="fade"></div>
+  <img class="logo" src="bilder/logo.png" alt="">
+  <div class="inn">
+    <span class="tag" style="justify-self:start">Showroom i Hamar</span>
+    <h1>Kjenn på kranen<br><em>før du bestemmer deg.</em></h1>
+    <p class="sub">Se baderomsløsninger på nært hold og få råd fra rørleggerne som skal montere dem.</p>
+    <div class="info"><i>Hvor</i><span>Aslak Bolts gate 51, Hamar</span><i>Når</i><span>Man–fre 08.30–15.30</span><i>Bil</i><span>Gratis parkering</span></div>
+  </div>
+</section>
+
+<!-- 4: Lokalt team -->
+<section class="ad" id="a4">
+  <div class="bg"></div><div class="fade"></div>
+  <img class="logo" src="bilder/logo.png" alt="">
+  <div class="inn">
+    <h1>14 rørleggere.<br><em>Ett nummer.</em></h1>
+    <div class="tall"><div>60+<span>års erfaring</span></div><div>14<span>ansatte i Hamar</span></div></div>
+    <p class="sub">Service, bad, varme og avløp – for hjem, hytter og bedrifter i Hamar, Ridabu og Ottestad.</p>
+    <div class="rad" style="display:flex;justify-content:space-between;align-items:center"><span class="cta">Ring 62 55 03 30 <b>→</b></span>
+      <div class="merker"><img class="mester" src="bilder/Mesterbedrift.png" alt=""><img src="bilder/Miljofyrtarn.png" alt=""></div></div>
+  </div>
+</section>
+
+<!-- Story 9:16 av annonse 1 -->
+<section class="ad story" id="s1">
+  <div class="bg"></div><div class="fade"></div>
+  <img class="logo" src="bilder/logo.png" alt="">
+  <div class="inn">
+    <span class="tag" style="justify-self:start">Vinterråd fra rørleggeren</span>
+    <h1>Fryser rørene,<br><em>betaler du for vannskaden.</em></h1>
+    <p class="sub">Vi sjekker stoppekran, rør i kalde rom og trykk – før det sprekker.</p>
+    <div><span class="cta">Ring 62 55 03 30 <b>→</b></span></div>
+  </div>
+</section>
+
+<script>
+const v=new URLSearchParams(location.search).get('ad');
+if(v){document.body.classList.add('en');document.getElementById(v).classList.add('vis')}
+</script>
+</body>
+</html>
