@@ -483,6 +483,7 @@ Kjerne({{nokkel:'{nokkel}',loader:1300}});
 {mjs}
 </script>
 <script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="../assets/tilbud.js" defer></script>
 </body>
 </html>
 """
