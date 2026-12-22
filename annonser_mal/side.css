@@ -74,3 +74,6 @@ footer{text-align:center;font-size:13px;color:#65737a;padding:24px}
 .pk a{display:inline-block;margin-top:22px;background:var(--a);color:var(--m);font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none}
 .om .fot{margin-top:24px;color:#b8cdd4;font-size:14.5px}
 @media(max-width:860px){.pakker{grid-template-columns:1fr}}
+.garanti{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:24px;border:2px dashed var(--a);border-radius:16px;padding:18px 24px;color:#fff}
+.garanti b{font:800 28px/1 "Barlow Condensed";text-transform:uppercase;color:var(--a)}
+.garanti span{flex:1;min-width:260px;font-size:15.5px}
