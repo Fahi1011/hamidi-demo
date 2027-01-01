@@ -264,10 +264,28 @@ footer .logo{display:inline-block;text-align:left;color:#f3efe8}
  .fgrid{grid-template-columns:1fr 1fr}
  .fgrid>div:first-child{grid-column:1/-1}
 }
+/* ---------- ny flaske (SVG tegnet etter Velours bilder) ---------- */
+.fl{display:block;width:100%;height:auto;overflow:visible}
+.duft .tile .fl{width:min(72%,190px);transition:transform .8s var(--ease)}
+.duft .tile:hover .fl{transform:translateY(-5px)}
+.duft .tile .foto{display:none}
+.panel .stor #mf{width:min(300px,72%)}
+.uten-bilde .bilde .reserve #hf{width:62%}
+.resultat .mini img{width:96px;height:120px;object-fit:cover;display:block}
+.eske-bilder{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:520px;justify-self:center;width:100%}
+.eske-bilder figure{margin:0}
+.eske-bilder img{display:block;width:100%;max-width:260px;aspect-ratio:4/5;object-fit:cover}
+.eske-bilder figcaption{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);margin-top:12px}
+@media (max-width:760px){
+ .duft .tile .fl{display:none}
+ .duft .tile .foto{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+ .panel .stor #mf{width:170px}
+ .eske-bilder{gap:10px}
+}
 </style>
 </head>
 <body>
-<div class="forslag"><b>Forslag v3:</b> ny startside for Velour Fragrance, laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>. Bildet på starten er Velours eget, foreløpig i lav oppløsning. Flaskene i kolleksjonen er tegnet. Kjøpsknappene går til dagens nettbutikk.</div>
+<div class="forslag"><b>Forslag v3:</b> ny startside for Velour Fragrance, laget av <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>. Bildet på starten er Velours eget, foreløpig i lav oppløsning. Flaskebildene er Velours egne fra TikTok, også i lav oppløsning, og de større flaskene er tegnet etter dem. Kjøpsknappene går til dagens nettbutikk.</div>
 
 <header class="start" id="top">
   <div class="wrap toppfelt">
@@ -285,7 +303,7 @@ footer .logo{display:inline-block;text-align:left;color:#f3efe8}
     <div class="bilde">
       <!-- MIDLERTIDIG: Velours eget bilde, klippet fra chat (819 px). Bytt til originalfilen når den kommer. -->
       <img src="flaske.jpg" alt="Velour-flaske med gullkork på en stein" onerror="document.getElementById('top').classList.add('uten-bilde')">
-      <div class="reserve persp"><div class="flaske" id="hf"></div></div>
+      <div class="reserve"><div id="hf"></div></div>
     </div>
   </div>
   <div class="rull" aria-hidden="true"></div>
@@ -305,11 +323,14 @@ footer .logo{display:inline-block;text-align:left;color:#f3efe8}
   <div class="mer-innhold" id="merinnhold"><div>
 
     <div class="blokk" id="esken"><div class="to">
-      <div class="eske-stage"><div class="eske" id="eske"></div></div>
+      <div class="eske-bilder">
+        <figure><img src="rod.jpg" alt="Rød Velour-flaske i rød eske fôret med lys sateng" loading="lazy"><figcaption>Rød · for henne</figcaption></figure>
+        <figure><img src="svart.jpg" alt="Svart Velour-flaske i svart eske fôret med lys sateng" loading="lazy"><figcaption>Svart · for ham</figcaption></figure>
+      </div>
       <div>
         <span class="kicker">Ny flaske · ny eske</span>
         <h2>Klar til å <em>gis bort.</em></h2>
-        <p>Flasken har gullkork og navnet i glasset, og den kommer i en svart eske med lokk.</p>
+        <p>Flasken er bred og åttekantet, med skrå, fasetterte sider, VELOUR FRAGRANCE i gull på fronten og en stor, rund gullkork. Den røde flasken ligger i en rød eske og den svarte i en svart, begge fôret med lys sateng.</p>
       </div>
     </div></div>
 
@@ -355,7 +376,7 @@ footer .logo{display:inline-block;text-align:left;color:#f3efe8}
 
 <div class="modal" id="modal" aria-hidden="true"><div class="panel" role="dialog" aria-modal="true" aria-labelledby="mtittel">
   <button class="lukk" id="lukk" aria-label="Lukk">×</button>
-  <div class="stor persp"><div class="flaske" id="mf"></div></div>
+  <div class="stor"><div id="mf"></div></div>
   <div class="info" id="minfo"></div>
 </div></div>
 
@@ -369,7 +390,7 @@ const D=[
   kort:'Sjasmin, bitter mandel, ambra',
   bes:'Sofistikert og langvarig. Luftig sjasmin åpner lyst, en varm glød med hint av karamell og bitter mandel gir dybde, og ambra, treslag og musk gir en innhyllende avslutning.',
   topp:'Sjasmin',hjerte:'Karamelltoner, bitter mandel',base:'Ambra, treslag, musk'},
- {id:'altaire',navn:'Altairé',hvem:'elle',fam:'Varm · Krydret · Vanilje',pris:650,ok:0,
+ {id:'altaire',navn:'Altairé',hvem:'lui',fam:'Varm · Krydret · Vanilje',pris:650,ok:0,
   kort:'Kardemomme, vanilje, praline',
   bes:'En elegant balanse mellom varme og friskhet. Vanilje, sitrus og krydder smelter sammen med raffinerte treslag, tidløs og moderne på samme tid.',
   topp:'Bergamott, appelsinblomst, kanel, kardemomme',hjerte:'Vanilje, elemi',base:'Guaiacum, musk, praline'},
@@ -384,28 +405,59 @@ const D=[
 ];
 const url=id=>`https://www.velour-f.no/products/velour-${id}`;
 
-/* tegnet flaske; duftnavnet står på glasset */
-function prisme(kl,innhold){const f=['bunn','k4','bak','k3','vs','hs','k2','k1','front','topp'];return `<div class="p ${kl}">`+f.map(x=>`<div class="f ${x}${x[0]=='k'&&x.length==2?' k':''}">${x=='front'&&innhold?innhold:''}</div>`).join('')+'</div>'}
-const flaskeHTML=(navn='50 ML')=>prisme('kork')+prisme('hals')+prisme('kropp',`<div class="etikett">VELOUR<small>${navn.toUpperCase()}</small></div>`)+'<div class="skygge"></div>';
-const flaske=d=>`<div class="persp"><div class="flaske${d.hvem==='lui'?' svart':''}">${flaskeHTML(d.navn)}</div></div>`;
-
-document.getElementById('hf').innerHTML=flaskeHTML();
-document.getElementById('eske').innerHTML=prisme('bunnboks','<div class="merke2">VELOUR</div>')+prisme('lokk')+'<div class="flaske klar">'+flaskeHTML()+'</div><div class="eske-skygge"></div>';
+/* tegnet etter Velours egne bilder: bred åttekantet flaske med skrå fasetter, VELOUR FRAGRANCE i gull, stor rund og litt skjev gullkork */
+let _fn=0;
+function flaskeSVG(farge){const n='v'+(++_fn);const R=farge==='rod';
+ const c=R?{fr1:'#a3141b',fr2:'#4d0508',topp:'#c6494b',tv:'#d66a68',th:'#8f1016',v:'#7e0c12',h:'#3f0306',bv:'#5a070b',bh:'#2b0203',b:'#320305'}
+          :{fr1:'#2c2c31',fr2:'#060608',topp:'#5d5d64',tv:'#7a7a82',th:'#2a2a2e',v:'#222226',h:'#0b0b0d',bv:'#141416',bh:'#050506',b:'#08080a'};
+ const P=(pts,f)=>`<polygon points="${pts}" fill="${f}"/>`;
+ return `<svg class="fl" viewBox="0 0 240 314" role="img" aria-label="Velour-flaske i ${R?'rødt':'svart'} glass med gullkork">
+<defs>
+ <linearGradient id="${n}g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4cf"/><stop offset=".28" stop-color="#e6c274"/><stop offset=".6" stop-color="#a97b26"/><stop offset="1" stop-color="#5e4010"/></linearGradient>
+ <radialGradient id="${n}k" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#fff8dc"/><stop offset=".22" stop-color="#f0d488"/><stop offset=".55" stop-color="#b8892f"/><stop offset=".85" stop-color="#6b4a12"/><stop offset="1" stop-color="#8e6a22"/></radialGradient>
+ <linearGradient id="${n}f" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="${c.fr1}"/><stop offset="1" stop-color="${c.fr2}"/></linearGradient>
+ <linearGradient id="${n}s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <linearGradient id="${n}t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e3a8"/><stop offset="1" stop-color="#b98c35"/></linearGradient>
+</defs>
+<ellipse cx="120" cy="304" rx="100" ry="7" fill="#000" opacity=".18"/>
+${P('44,120 196,120 182,138 58,138',c.topp)}
+${P('196,120 226,156 200,158 182,138',c.th)}
+${P('14,156 44,120 58,138 40,158',c.tv)}
+${P('14,156 40,158 40,260 14,264',c.v)}
+${P('226,156 226,264 200,260 200,158',c.h)}
+${P('14,264 40,260 58,280 44,298',c.bv)}
+${P('226,264 196,298 182,280 200,260',c.bh)}
+${P('44,298 58,280 182,280 196,298',c.b)}
+${P('40,158 58,138 182,138 200,158 200,260 182,280 58,280 40,260',`url(#${n}f)`)}
+<polygon points="40,158 58,138 182,138 200,158 200,260 182,280 58,280 40,260" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1"/>
+<polygon points="14,156 44,120 196,120 226,156 226,264 196,298 44,298 14,264" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
+<polygon points="64,142 80,142 66,276 52,276" fill="url(#${n}s)"/>
+<polygon points="150,142 158,142 150,276 143,276" fill="#fff" opacity=".05"/>
+<text x="120" y="214" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="27" letter-spacing="5" fill="url(#${n}t)">VELOUR</text>
+<text x="121" y="232" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="8.5" letter-spacing="4.2" fill="url(#${n}t)">FRAGRANCE</text>
+<rect x="95" y="100" width="50" height="22" rx="2" fill="url(#${n}g)"/>
+<rect x="95" y="108" width="50" height="2" fill="#5e4010" opacity=".35"/>
+<g transform="translate(122 62) scale(.9) translate(-122 -62) rotate(-7 122 58)"><path d="M74,26 C88,8 156,6 172,24 C186,40 186,84 172,98 C158,110 86,112 72,98 C60,84 60,42 74,26 Z" fill="url(#${n}k)"/>
+<path d="M86,26 C100,16 136,15 150,22 C132,22 104,26 92,40 Z" fill="#fff" opacity=".45"/></g>
+</svg>`}
+const farge=d=>d.hvem==='lui'?'svart':'rod';
+const foto=d=>`<img class="foto" src="${farge(d)}.jpg" alt="${d.navn}: ${farge(d)==='rod'?'rød':'svart'} Velour-flaske i eske med sateng" loading="lazy">`;
+document.getElementById('hf').innerHTML=flaskeSVG('svart');
 
 /* kolleksjon: hver duft har egen kjøpknapp */
 const g=document.getElementById('grid');
 D.forEach((d,i)=>{const a=document.createElement('article');a.className='duft rv r'+(i%5+1);
- a.innerHTML=`<div class="tile" role="button" tabindex="0" aria-label="Se ${d.navn}">${d.ok?'':'<span class="merke">Kommer snart</span>'}${flaske(d)}</div>
+ a.innerHTML=`<div class="tile" role="button" tabindex="0" aria-label="Se ${d.navn}">${d.ok?'':'<span class="merke">Kommer snart</span>'}${flaskeSVG(farge(d))}${foto(d)}</div>
  <div class="info"><div class="rad"><h3>${d.navn}</h3><span class="pris">${d.pris} kr</span></div><div class="hvem">${d.hvem==='elle'?'Pour Elle':'Pour Lui'}</div><p class="noter">${d.kort}</p>
  ${d.ok?`<button class="knapp">Trykk for å kjøpe</button>`:'<span class="knapp av">Kommer snart</span>'}</div>`;
  a.querySelector('.tile').onclick=()=>vis(d);a.querySelector('.tile').onkeydown=e=>{if(e.key==='Enter')vis(d)};
  const k=a.querySelector('button.knapp');if(k)k.onclick=()=>vis(d);
  g.appendChild(a)});
 
-/* kjøp-panel: viser duften, og at flasken kan fylles på */
+/* kjøp-panel: flasken, notene og lenke til nettbutikken */
 const M=document.getElementById('modal'),mf=document.getElementById('mf');
 function vis(d){
- mf.className='flaske'+(d.hvem==='lui'?' svart':'');mf.innerHTML=flaskeHTML(d.navn);
+ mf.innerHTML=flaskeSVG(farge(d));
  document.getElementById('minfo').innerHTML=`<span class="kicker">${d.hvem==='elle'?'Pour Elle':'Pour Lui'} · ${d.fam}</span><h3 id="mtittel">${d.navn}</h3><div class="pris">${d.pris} kr · 50 ml</div><p class="bes">${d.bes}</p>
  <dl class="pyramide"><dt>Topp</dt><dd>${d.topp}</dd><dt>Hjerte</dt><dd>${d.hjerte}</dd><dt>Base</dt><dd>${d.base}</dd></dl>
  ${d.ok?`<a class="knapp" href="${url(d.id)}" target="_blank" rel="noopener">Kjøp i nettbutikken</a>`:'<span class="knapp av">Kommer snart</span>'}`;
@@ -427,7 +479,7 @@ document.querySelectorAll('.valg').forEach(v=>v.querySelectorAll('button').forEa
 function svar(){if(!valg.hvem||!valg.tid||!valg.stil)return;
  let id=R[valg.hvem][valg.stil];if(valg.hvem==='elle'&&valg.tid==='kveld'&&valg.stil!=='frisk')id='rouge';if(valg.hvem==='lui'&&valg.tid==='dag'&&valg.stil==='sot')id='limagine';
  const d=D.find(x=>x.id===id);
- const s=document.getElementById('svar');s.innerHTML=`<div class="resultat"><div class="mini">${flaske(d)}</div><div><span class="kicker">Din duft</span><h3>${d.navn}</h3><p>${d.kort}. ${d.fam}.</p><button class="knapp" id="svarknapp">Trykk for å kjøpe</button></div></div>`;document.getElementById('svarknapp').onclick=()=>vis(d)}
+ const s=document.getElementById('svar');s.innerHTML=`<div class="resultat"><div class="mini">${foto(d)}</div><div><span class="kicker">Din duft</span><h3>${d.navn}</h3><p>${d.kort}. ${d.fam}.</p><button class="knapp" id="svarknapp">Trykk for å kjøpe</button></div></div>`;document.getElementById('svarknapp').onclick=()=>vis(d)}
 
 /* spørsmål */
 document.querySelectorAll('.sp button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('åpen'));
