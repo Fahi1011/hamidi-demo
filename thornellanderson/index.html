@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Thörnell &amp; Anderson – herrbutiken på Höglandet, Eksjö (förslag)</title>
+<link rel="icon" href="bilder/ikon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bla:#1c4f8c;--marin:#142a44;--gron:#5d7a62;--rod:#b5343b;--ljus:#f4f6f8;--text:#1a2230;--mjuk:#5a6473}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.forslag{background:#111;color:#ddd;font-size:13px;text-align:center;padding:8px 16px}
+.forslag b{color:#fff}
+
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e6e9ee}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+nav .logo img{height:44px;width:auto}
+nav ul{display:flex;gap:28px;list-style:none;font-weight:700;font-size:14px}
+nav ul a{text-decoration:none;color:var(--mjuk)}
+nav ul a:hover{color:var(--bla)}
+.knapp{display:inline-block;text-decoration:none;font-weight:800;font-size:15px;padding:14px 24px;border-radius:999px;background:var(--bla);color:#fff;transition:transform .2s,background .2s}
+.knapp:hover{transform:translateY(-2px);background:var(--marin)}
+.knapp.ljus{background:#fff;color:var(--bla);border:1.5px solid #cfd8e3}
+.knapp.ljus:hover{background:var(--ljus)}
+nav .knapp{padding:10px 18px;font-size:14px}
+
+.hero{background:linear-gradient(180deg,var(--ljus),#fff);padding:72px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.etikett{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--bla);background:#e3ebf5;padding:6px 12px;border-radius:999px;margin-bottom:22px}
+.hero h1{font-size:clamp(38px,5.2vw,64px);color:var(--marin)}
+.hero h1 em{font-style:italic;color:var(--bla)}
+.hero p{font-size:18px;color:var(--mjuk);margin:22px 0 32px;max-width:520px}
+.hero .knappar{display:flex;gap:12px;flex-wrap:wrap}
+.ram{position:relative}
+.ram .foto{border-radius:22px;box-shadow:0 30px 60px -25px rgba(20,42,68,.45);width:100%;aspect-ratio:650/386;object-fit:cover}
+.ram .tag{position:absolute;left:-22px;bottom:-26px;width:190px;filter:drop-shadow(0 10px 18px rgba(20,42,68,.3));transform:rotate(-4deg)}
+
+.info{background:var(--marin);color:#fff}
+.info .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:26px;padding-bottom:26px}
+.info div{display:flex;flex-direction:column;gap:2px}
+.info b{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb6d3}
+.info a,.info span{font-weight:700;font-size:16px;text-decoration:none}
+
+section{padding:96px 0}
+.rubrik{max-width:640px;margin-bottom:44px}
+.rubrik .etikett{margin-bottom:14px}
+.rubrik h2{font-size:clamp(30px,3.6vw,44px);color:var(--marin)}
+.rubrik p{color:var(--mjuk);font-size:17px;margin-top:14px}
+
+.kort3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.kort{background:var(--ljus);border-radius:20px;padding:30px;transition:transform .25s,box-shadow .25s}
+.kort:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(20,42,68,.35)}
+.kort .nr{font-family:'Playfair Display',serif;font-size:34px;color:var(--bla);line-height:1}
+.kort h3{font-size:22px;margin:14px 0 8px;color:var(--marin)}
+.kort p{color:var(--mjuk);font-size:15.5px}
+
+.marken{background:var(--ljus)}
+.marklista{display:flex;flex-wrap:wrap;gap:10px}
+.marklista span{background:#fff;border:1px solid #dde3ea;border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px;color:var(--marin)}
+.marken .not{margin-top:26px;color:var(--mjuk);font-size:15px}
+
+.styling .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.styling .bild{border-radius:22px;overflow:hidden;background:var(--bla);color:#fff;padding:44px;position:relative;min-height:360px;display:flex;flex-direction:column;justify-content:flex-end}
+.styling .bild::before{content:"";position:absolute;inset:18px;border:1.5px dashed rgba(255,255,255,.45);border-radius:14px;pointer-events:none}
+.styling .stamp{position:absolute;top:44px;left:44px;width:200px;transform:rotate(-4deg);filter:drop-shadow(0 8px 16px rgba(0,0,0,.35))}
+.styling .bild h3{font-size:30px;position:relative}
+.styling .bild p{position:relative;color:#dbe6f3;margin-top:10px}
+.tillfallen{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 30px}
+.tillfallen span{background:#e3ebf5;color:var(--bla);font-weight:800;font-size:13px;padding:7px 14px;border-radius:999px}
+.styling ul{list-style:none;display:grid;gap:12px;margin-bottom:30px}
+.styling li{padding-left:28px;position:relative;color:var(--mjuk)}
+.styling li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:8px;border-left:2.5px solid var(--bla);border-bottom:2.5px solid var(--bla);transform:rotate(-45deg)}
+
+.besok{background:var(--marin);color:#fff}
+.besok .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.besok h2{font-size:clamp(30px,3.6vw,44px)}
+.besok p{color:#c8d4e3;margin:16px 0 28px}
+.besok .knapp{background:#fff;color:var(--marin)}
+table{width:100%;border-collapse:collapse}
+td{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:16px}
+td:last-child{text-align:right;font-weight:700}
+tr.idag td{color:#ffd37a}
+
+.om .wrap{max-width:820px}
+.om p{font-size:18px;color:var(--mjuk);margin-top:18px}
+
+.erbj{padding:80px 0;background:var(--ljus)}
+.erbj .box{max-width:760px;margin:0 auto;background:#fff;border-radius:24px;padding:48px;text-align:center;box-shadow:0 24px 60px -30px rgba(20,42,68,.35)}
+.erbj h2{font-size:32px;color:var(--marin)}
+.erbj p{color:var(--mjuk);margin-top:12px}
+.erbj .stor{font-family:'Playfair Display',serif;font-size:52px;color:var(--bla);margin-top:18px}
+
+footer{padding:34px 24px 40px;text-align:center;font-size:13px;color:var(--mjuk)}
+.mobilbar{display:none}
+
+.upp{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.upp.syns{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.upp{opacity:1;transform:none;transition:none}.knapp,.kort{transition:none}}
+
+@media (max-width:900px){
+ nav ul{display:none}
+ .hero{padding:44px 0 64px}
+ .hero .wrap,.styling .wrap,.besok .wrap{grid-template-columns:1fr;gap:40px}
+ .ram .tag{width:140px;left:-8px;bottom:-22px}
+ .info .wrap{grid-template-columns:1fr;gap:14px}
+ .kort3{grid-template-columns:1fr}
+ section{padding:68px 0}
+ .erbj .box{padding:34px 24px}
+ body{padding-bottom:78px}
+ .mobilbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid #e3e7ec}
+ .mobilbar a{text-align:center;text-decoration:none;font-weight:800;padding:14px;border-radius:14px;background:var(--bla);color:#fff}
+ .mobilbar a.b{background:var(--marin)}
+}
+</style>
+</head>
+<body>
+<div class="forslag"><b>Förslag:</b> ny webbplats för Thörnell &amp; Anderson, gjord av Hamidi Partners med bilder och fakta från thornellanderson.se.</div>
+
+<nav>
+ <div class="wrap">
+  <a class="logo" href="#"><img src="bilder/logo.png" alt="Thörnell &amp; Anderson"></a>
+  <ul>
+   <li><a href="#sortiment">Sortiment</a></li>
+   <li><a href="#varumarken">Varumärken</a></li>
+   <li><a href="#styling">Personlig styling</a></li>
+   <li><a href="#besok">Öppettider</a></li>
+  </ul>
+  <a class="knapp" href="https://www.retailr.se/retailrs/thornell-anderson/">Webbshop</a>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <span class="etikett">Stora Torget 5 · Eksjö</span>
+   <h1>Herrbutiken på <em>Höglandet</em></h1>
+   <p>En anrik herrklädesbutik mitt i Eksjö. Utvalda varumärken, kläder i alla storlekar och personlig hjälp av folk som kan sitt hantverk.</p>
+   <div class="knappar">
+    <a class="knapp" href="#besok">Besök butiken</a>
+    <a class="knapp ljus" href="https://www.retailr.se/retailrs/thornell-anderson/">Handla online</a>
+   </div>
+  </div>
+  <div class="ram">
+   <img class="foto" src="bilder/fasad.jpg" alt="Butiken Thörnell &amp; Anderson vid Stora Torget i Eksjö">
+   <img class="tag" src="bilder/logo.png" alt="">
+  </div>
+ </div>
+</header>
+
+<div class="info">
+ <div class="wrap">
+  <div><b>Idag</b><span id="idag">Öppet 10 – 18</span></div>
+  <div><b>Ring oss</b><a href="tel:+4638110272">0381-102 72</a></div>
+  <div><b>Hitta hit</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Stora+Torget+5%2C+575+32+Eksj%C3%B6">Stora Torget 5, 575 32 Eksjö</a></div>
+ </div>
+</div>
+
+<section id="sortiment">
+ <div class="wrap">
+  <div class="rubrik upp">
+   <span class="etikett">Därför Thörnell &amp; Anderson</span>
+   <h2>Klassiskt herrmode, personligt bemötande</h2>
+  </div>
+  <div class="kort3">
+   <div class="kort upp"><div class="nr">01</div><h3>Alla storlekar</h3><p>Vare sig du är liten, stor, kort eller lång har vi kläder som passar dig.</p></div>
+   <div class="kort upp"><div class="nr">02</div><h3>Utvalda varumärken</h3><p>Kostym, skjorta, stickat, ytterkläder och accessoarer från märken vi själva tror på.</p></div>
+   <div class="kort upp"><div class="nr">03</div><h3>Hjälp på riktigt</h3><p>Vi tar oss tid, provar med dig och hjälper dig hitta plagget som passar just dig.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="marken" id="varumarken">
+ <div class="wrap">
+  <div class="rubrik upp">
+   <span class="etikett">Varumärken</span>
+   <h2>Märken du hittar i butiken</h2>
+  </div>
+  <div class="marklista upp">
+   <span>Tiger of Sweden</span><span>Stenströms</span><span>Eterna</span><span>Oscar Jacobson</span><span>Amanda Christensen</span><span>Alan Paine</span><span>Matinique</span><span>Alberto</span><span>Meyer</span><span>Digel</span><span>Cavaliere</span><span>Sätila</span><span>Hestra</span><span>Tenson</span><span>Fynch-Hatton</span><span>Jacob Hansen</span><span>Wigéns</span><span>Taylor</span><span>Clean Cut</span><span>Decisive</span><span>Milestone</span><span>Boomerang</span><span>Salming</span><span>Jockey</span><span>Dalarnas Paraplyfabrik</span><span>Oscar Sweden</span><span>Ambassador</span><span>Cabano</span><span>Loyed</span><span>Reset</span><span>Topeco</span><span>Tag Socks</span>
+  </div>
+  <p class="not">Sortimentet varierar över säsongen. Ring gärna innan om du letar efter något särskilt.</p>
+ </div>
+</section>
+
+<section class="styling" id="styling">
+ <div class="wrap">
+  <div class="bild upp">
+   <img class="stamp" src="bilder/logo.png" alt="">
+   <h3>En kväll i butiken, bara för er</h3>
+   <p>Något gott att dricka, tilltugg och full uppmärksamhet från butikens ägare.</p>
+  </div>
+  <div class="upp">
+   <span class="etikett">Personlig styling</span>
+   <h2 style="font-size:clamp(30px,3.6vw,44px);color:var(--marin)">Boka butikens expertis</h2>
+   <div class="tillfallen"><span>Bröllop</span><span>Student</span><span>Företagsevent</span><span>Ny garderob</span></div>
+   <ul>
+    <li>En kväll, en helgdag eller bara en timme, helt efter era behov.</li>
+    <li>Perfekt för ett helt bröllopssällskap som vill klä upp sig tillsammans.</li>
+    <li>Lång erfarenhet av att klä herrar till livets alla stunder.</li>
+   </ul>
+   <a class="knapp" href="mailto:info@thornellanderson.se?subject=Boka%20personlig%20styling">Skicka en förfrågan</a>
+  </div>
+ </div>
+</section>
+
+<section class="om">
+ <div class="wrap upp">
+  <span class="etikett">Om oss</span>
+  <h2 style="font-size:clamp(30px,3.6vw,44px);color:var(--marin)">Där stil och tradition möts</h2>
+  <p>Thörnell &amp; Anderson är Eksjös herrklädesbutik med anrika rötter. Sedan våra första dagar har vi klätt herrar i alla åldrar, med tidlösa plagg, väl utvalda varumärken och skräddarsydda lösningar.</p>
+  <p>Butiken är mer än en plats att handla. Det är en mötesplats där erfarenhet möter din stil. Välkommen in till Stora Torget i centrala Eksjö.</p>
+ </div>
+</section>
+
+<section class="besok" id="besok">
+ <div class="wrap">
+  <div class="upp">
+   <h2>Välkommen in</h2>
+   <p>Stora Torget 5, 575 32 Eksjö<br>0381-102 72 · info@thornellanderson.se</p>
+   <a class="knapp" href="https://www.google.com/maps/search/?api=1&amp;query=Stora+Torget+5%2C+575+32+Eksj%C3%B6">Visa vägen</a>
+  </div>
+  <div class="upp">
+   <table id="tider">
+    <tr data-d="1"><td>Måndag</td><td>10 – 18</td></tr>
+    <tr data-d="2"><td>Tisdag</td><td>10 – 18</td></tr>
+    <tr data-d="3"><td>Onsdag</td><td>10 – 18</td></tr>
+    <tr data-d="4"><td>Torsdag</td><td>10 – 18</td></tr>
+    <tr data-d="5"><td>Fredag</td><td>10 – 18</td></tr>
+    <tr data-d="6"><td>Lördag</td><td>10 – 14</td></tr>
+    <tr data-d="0"><td>Söndag</td><td>Stängt</td></tr>
+    <tr><td>Långlördag (sista lördagen i månaden)</td><td>10 – 15</td></tr>
+   </table>
+  </div>
+ </div>
+</section>
+
+<section class="erbj">
+ <div class="box upp">
+  <h2>Vill ni ha den här webbplatsen?</h2>
+  <p>Vi bygger den färdigt med era bilder, kopplar den till webbshopen och håller allt uppdaterat åt er.</p>
+  <div class="stor">495 kr/mån</div>
+  <p><b>de tre första månaderna, halva priset.</b> Därefter 990 kr/mån. Ingen startavgift och ingen bindningstid de tre första månaderna. Är ni inte nöjda efter första månaden betalar ni ingenting.</p>
+ </div>
+</section>
+
+<footer>Förslag gjort av Hamidi Partners · Bild och logotyp tillhör Thörnell &amp; Anderson och är hämtade från thornellanderson.se · <a href="mailto:farshad@hamidipartners.com">farshad@hamidipartners.com</a></footer>
+
+<div class="mobilbar"><a href="tel:+4638110272">Ring</a><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=Stora+Torget+5%2C+575+32+Eksj%C3%B6">Hitta hit</a></div>
+
+<script>
+const d=new Date(),wd=d.getDay(),r=document.querySelector('#tider tr[data-d="'+wd+'"]');
+let txt=r?r.lastElementChild.textContent:'';
+const sistaLor=wd===6&&new Date(d.getFullYear(),d.getMonth(),d.getDate()+7).getMonth()!==d.getMonth();
+if(sistaLor)txt='10 – 15 (långlördag)';
+if(r){r.classList.add('idag');document.getElementById('idag').textContent=txt==='Stängt'?'Stängt idag':'Öppet '+txt;}
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('syns');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.upp').forEach(el=>io.observe(el));
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
