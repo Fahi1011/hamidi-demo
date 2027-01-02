@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Velour Fragrance (proposal v4)</title>
+<meta name="description" content="The story behind Velour Fragrance. Proposal made by Hamidi Partners.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+ --bg:#faf9f7;--flate:#f0eeea;--txt:#151314;--dim:#77716c;--linje:rgba(21,19,20,.1);
+ --rod:#9e1230;--svart:#151314;--gull:#c9a24e;--natt:#0a0f15;
+ --serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;
+ --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:var(--sans);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.forslag{background:#000;color:#8d8780;font-size:11.5px;text-align:center;padding:7px 16px}
+.forslag b{color:#fff;font-weight:500}.forslag a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.kicker{display:block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-.01em;line-height:1.04}
+h2{font-size:clamp(36px,4.2vw,56px)}
+em{font-style:italic}
+.knapp{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:50px;padding:0 30px;background:var(--svart);color:#fff;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;transition:background .3s,color .3s}
+.knapp:hover{background:var(--rod)}
+section{padding:clamp(80px,10vw,130px) 0}
+.flate{background:var(--flate)}
+/* top */
+.topp{background:var(--natt);color:#f3efe8;position:relative;overflow:hidden}
+.topp{min-height:calc(92svh - 30px);display:flex;flex-direction:column}
+.scene{position:absolute;inset:0;z-index:0}
+.scene img{width:100%;height:100%;object-fit:cover;object-position:100% 100%;display:block}
+.topp::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(10,15,21,.6) 0%,rgba(10,15,21,0) 50%)}
+.toppfelt{position:relative;z-index:3;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:88px;padding-top:6px;width:100%}
+.tilbake{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#cfc8bd;display:flex;align-items:center;gap:10px}
+.tilbake:hover{color:#fff}
+.tilbake svg{width:14px;height:14px}
+.logo{font-family:var(--serif);font-size:24px;letter-spacing:.36em;padding-left:.36em;text-align:center;line-height:1}
+.logo small{display:block;font-family:var(--sans);font-size:7.5px;letter-spacing:.62em;opacity:.6;margin-top:5px}
+.kurv{justify-self:end;display:flex;margin-right:-4px}.kurv svg{width:20px;height:20px}
+.topp-inn{position:relative;z-index:1;flex:1;display:flex;align-items:center;width:100%;padding-top:clamp(20px,3vw,40px);padding-bottom:clamp(150px,17vw,240px)}
+.topp .kicker{color:var(--gull)}
+.topp h1{font-size:clamp(42px,4.6vw,70px);margin:18px 0 22px;color:#ece6dc}
+.topp h1 em{color:var(--gull)}
+.topp p{color:#b3ada4;font-size:16.5px;max-width:480px}
+.topp-tekst{max-width:520px}
+
+/* pillars */
+.tre{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(44px,5vw,64px);border-top:1px solid var(--linje);border-bottom:1px solid var(--linje)}
+.tre div{padding:clamp(34px,4vw,56px) 20px;text-align:center}
+.tre div+div{border-left:1px solid var(--linje)}
+.tre .nr{font-family:var(--serif);font-size:16px;color:var(--gull)}
+.tre h3{font-size:clamp(32px,3.4vw,48px);margin:14px 0 0}
+.midt{text-align:center;max-width:760px;margin:0 auto}
+.midt h2{margin-top:14px}
+
+/* box */
+.to{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.to h2{margin:14px 0 18px}
+.to p{color:var(--dim);max-width:440px}
+.eske-bilder{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:520px;justify-self:center;width:100%}
+.eske-bilder figure{margin:0}
+.eske-bilder img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.eske-bilder figcaption{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);margin-top:12px}
+
+/* find your scent */
+.spm{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:34px}
+.spm h4{font-weight:500;font-size:14px;margin-bottom:14px;display:flex;gap:12px;align-items:center}
+.spm h4 span{width:26px;height:26px;border:1px solid var(--linje);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:11px}
+.valg{display:flex;flex-wrap:wrap;gap:8px}
+.valg button{border:1px solid var(--linje);padding:10px 16px;font-size:13px;transition:all .25s;background:#fff}
+.valg button:hover{border-color:var(--txt)}
+.valg button.på{background:var(--svart);color:#fff;border-color:var(--svart)}
+.svar{margin-top:34px;min-height:110px;border:1px solid var(--linje);background:#fff;display:flex;align-items:center;padding:20px 26px}
+.svar .tom{color:var(--dim);font-size:14px}
+.resultat{display:flex;align-items:center;gap:26px;width:100%}
+.resultat img{width:96px;height:120px;object-fit:cover;display:block;flex:none}
+.resultat h3{font-size:34px;margin:4px 0 2px}
+.resultat p{margin-bottom:14px;color:var(--dim)}
+
+/* giving back */
+.gir{background:var(--natt);color:#e9e3d9;text-align:center}
+.gir .kicker{color:var(--gull)}
+.gir h2{margin:14px auto 18px;max-width:780px}
+.gir h2 em{color:var(--gull)}
+.gir p{color:#a9a39b;max-width:540px;margin:0 auto}
+.gir .tall{font-family:var(--serif);font-size:clamp(90px,12vw,160px);line-height:1;color:var(--gull);font-weight:300}
+/* footer */
+footer{background:var(--natt);color:#cfc8bd;padding:clamp(50px,7vw,80px) 0 30px;border-top:1px solid rgba(255,255,255,.08)}
+footer .logo{display:inline-block;text-align:left;color:#f3efe8}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.fgrid p{color:#8d8780;font-size:13.5px;margin-top:18px;max-width:260px}
+.fgrid h5{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;color:#8d8780;margin-bottom:16px}
+.fgrid a{display:block;font-size:14px;margin-bottom:9px;transition:color .3s}
+.fgrid a:hover{color:#fff}
+.fbunn{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:60px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#8d8780}
+.fbunn a{text-decoration:underline;text-underline-offset:3px}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.vis{opacity:1;transform:none}
+.r2{transition-delay:.08s}.r3{transition-delay:.16s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+@media (max-width:760px){
+ .toppfelt{height:68px;padding-top:4px}
+ .tilbake span{display:none}
+ .logo{font-size:20px}
+ .topp{min-height:max(640px,calc(100svh - 70px))}
+ .topp::after{background:linear-gradient(180deg,rgba(10,15,21,.55) 0%,rgba(10,15,21,0) 45%)}
+ .topp-inn{align-items:flex-start;padding-top:14px;padding-bottom:0}
+ .topp h1{font-size:clamp(36px,10.4vw,46px);margin:14px 0 16px}
+ .topp p{font-size:15px}
+ .tre{grid-template-columns:1fr}
+ .tre div{padding:28px 10px}
+ .tre div+div{border-left:0;border-top:1px solid var(--linje)}
+ .to{grid-template-columns:1fr}
+ .spm{grid-template-columns:1fr}
+ .resultat{flex-direction:column;align-items:flex-start;gap:6px}
+ .eske-bilder{gap:10px}
+ .fgrid{grid-template-columns:1fr 1fr}
+ .fgrid>div:first-child{grid-column:1/-1}
+}
+</style>
+</head>
+<body>
+<div class="forslag"><b>Proposal v4:</b> an About page for Velour Fragrance, made by <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a>. The text uses only what Velour already says on its own pages.</div>
+
+<header class="topp mork">
+  <picture class="scene">
+    <source media="(max-width:760px)" srcset="start-m.jpg">
+    <img src="start.jpg" alt="Velour bottle with a gold cap floating above a dark stone with gold cracks">
+  </picture>
+  <div class="wrap toppfelt">
+    <a href="index.html" class="tilbake"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Back to the scents</span></a>
+    <a href="index.html" class="logo">VELOUR<small>FRAGRANCE</small></a>
+    <a href="https://www.velour-f.no/cart" class="kurv" aria-label="Shopping cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></a>
+  </div>
+  <div class="wrap topp-inn">
+    <div class="topp-tekst">
+      <span class="kicker rv">Our story</span>
+      <h1 class="rv r2">Why should a good scent <em>cost a fortune?</em></h1>
+      <p class="rv r3">Velour started with that question. The answer became a small collection from Norway, where every bottle is about three things: quality, longevity and an exceptional scent.</p>
+    </div>
+  </div>
+</header>
+
+<section><div class="wrap">
+  <div class="midt">
+    <span class="kicker rv">What we focus on</span>
+    <h2 class="rv r2">Luxury doesn't need to be <em>expensive.</em></h2>
+  </div>
+  <div class="tre rv r2">
+    <div><span class="nr">01</span><h3>Quality</h3></div>
+    <div><span class="nr">02</span><h3>Longevity</h3></div>
+    <div><span class="nr">03</span><h3>Exceptional scent</h3></div>
+  </div>
+</div></section>
+
+<section class="flate" id="box"><div class="wrap to">
+  <div class="eske-bilder rv">
+    <figure><img src="rod.jpg" alt="Red Velour bottle in a red box lined with light satin" loading="lazy"><figcaption>Red · for her</figcaption></figure>
+    <figure><img src="svart.jpg" alt="Black Velour bottle in a black box lined with light satin" loading="lazy"><figcaption>Black · for him</figcaption></figure>
+  </div>
+  <div class="rv r2">
+    <span class="kicker">New bottle · new box</span>
+    <h2>Ready to be <em>given.</em></h2>
+    <p>The bottle is wide and octagonal, with bevelled, faceted sides, VELOUR FRAGRANCE in gold on the front and a large, round gold cap. The red bottle comes in a red box and the black in a black one, both lined with light satin. Every bottle holds 50 ml.</p>
+  </div>
+</div></section>
+
+<section id="find"><div class="wrap">
+  <span class="kicker rv">Find your scent</span>
+  <h2 class="rv r2">Three questions. <em>One scent.</em></h2>
+  <div class="spm">
+    <div><h4><span>1</span>Who is it for?</h4><div class="valg" data-q="hvem"><button data-v="elle">Her</button><button data-v="lui">Him</button></div></div>
+    <div><h4><span>2</span>When will it be worn?</h4><div class="valg" data-q="tid"><button data-v="dag">During the day</button><button data-v="kveld">In the evening</button></div></div>
+    <div><h4><span>3</span>What draws you in?</h4><div class="valg" data-q="stil"><button data-v="frisk">Fresh and clean</button><button data-v="sot">Sweet and warm</button><button data-v="mork">Dark and intense</button></div></div>
+  </div>
+  <div class="svar" id="svar"><div class="tom">Answer three questions and we will find your scent.</div></div>
+</div></section>
+
+<section class="gir mork" id="giving"><div class="wrap">
+  <span class="kicker rv">Giving back</span>
+  <div class="tall rv r2">5%</div>
+  <h2 class="rv r2">of our profits go to <em>charity.</em></h2>
+  <p class="rv r3">With every purchase, we give back to those in need. Every year, you help decide which cause we support. Your purchase makes a difference.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><a href="index.html" class="logo">VELOUR<small>FRAGRANCE</small></a><p>Signature scents from Norway. Red for her, black for him.</p></div>
+    <div><h5>Shop</h5><a href="index.html#scents">All scents</a><a href="#find">Find your scent</a></div>
+    <div><h5>Follow us</h5><a href="https://www.instagram.com/velour_fragrance" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@velour_fragrance" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/share/1BueYpiCh5/" target="_blank" rel="noopener">Facebook</a></div>
+    <div><h5>Contact</h5><a href="mailto:support@velour-f.no">support@velour-f.no</a></div>
+  </div>
+  <div class="fbunn"><span>© <span id="aar">2027</span> Velour Fragrance · Org. no. 936061389</span><span>Proposal made by <a href="https://hamidipartners.com" target="_blank" rel="noopener">Hamidi Partners</a></span></div>
+</div></footer>
+
+<script>
+const D={oriel:{navn:'Oriel',kort:'Mandarin, blackcurrant, marshmallow',fam:'Sweet · Fruity · Floral',f:'rod'},
+ rouge:{navn:'Rouge',kort:'Jasmine, bitter almond, amber',fam:'Amber · Floral · Woody',f:'rod'},
+ limagine:{navn:"L'Imaginé",kort:'Citrus, ginger, black tea',fam:'Fresh · Woody',f:'svart'},
+ seduct:{navn:'Seduct',kort:'Tobacco, rum, spiced vanilla',fam:'Dark · Intense',f:'svart'}};
+const valg={};
+const R={elle:{frisk:'oriel',sot:'oriel',mork:'rouge'},lui:{frisk:'limagine',sot:'seduct',mork:'seduct'}};
+document.querySelectorAll('.valg').forEach(v=>v.querySelectorAll('button').forEach(b=>b.onclick=()=>{v.querySelectorAll('button').forEach(x=>x.classList.remove('på'));b.classList.add('på');valg[v.dataset.q]=b.dataset.v;svar()}));
+function svar(){if(!valg.hvem||!valg.tid||!valg.stil)return;
+ let id=R[valg.hvem][valg.stil];if(valg.hvem==='elle'&&valg.tid==='kveld'&&valg.stil!=='frisk')id='rouge';if(valg.hvem==='lui'&&valg.tid==='dag'&&valg.stil==='sot')id='limagine';
+ const d=D[id];
+ document.getElementById('svar').innerHTML=`<div class="resultat"><img src="${d.f}.jpg" alt="${d.navn}: ${d.f==='rod'?'red':'black'} Velour bottle in a box lined with satin"><div><span class="kicker">Your scent</span><h3>${d.navn}</h3><p>${d.kort}. ${d.fam}.</p><a class="knapp" href="https://www.velour-f.no/products/velour-${id}" target="_blank" rel="noopener">Tap to buy</a></div></div>`}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('aar').textContent=new Date().getFullYear();
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
