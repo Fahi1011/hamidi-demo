@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Osteria Italia – italiensk restaurang i Lund (förslag)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--gron:#2f4a37;--salvia:#6f8f74;--ljus:#f6f4ee;--tomat:#c4452f;--text:#1f2420;--mjuk:#5b655d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.forslag{background:#111;color:#ddd;font-size:13px;text-align:center;padding:8px 16px}
+.forslag b{color:#fff}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e7e7e2}
+nav .inn{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:10px 22px}
+nav .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 24px/1 "Cormorant Garamond",serif;color:var(--gron)}
+nav .logo img{width:44px;height:44px}
+nav ul{display:flex;gap:26px;list-style:none;font-size:14.5px;font-weight:500}
+nav ul a{text-decoration:none;color:var(--mjuk)}
+nav ul a:hover{color:var(--gron)}
+.knapp{display:inline-flex;align-items:center;gap:8px;background:var(--tomat);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 22px;border-radius:999px;transition:transform .2s,background .2s}
+.knapp:hover{background:#a9381f;transform:translateY(-2px)}
+.knapp.ljus{background:#fff;color:var(--gron)}
+.knapp.ljus:hover{background:var(--ljus)}
+nav .knapp{padding:10px 18px;font-size:14px}
+header.hero{position:relative;min-height:88vh;display:grid;align-items:end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,30,22,.75) 0%,rgba(20,30,22,.35) 55%,rgba(20,30,22,.1) 100%),linear-gradient(180deg,rgba(20,30,22,0) 50%,rgba(20,30,22,.6) 100%)}
+.hero .inn{position:relative;z-index:2;max-width:1180px;width:100%;margin:auto;padding:0 22px 9vh}
+.hero .ort{font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;opacity:.9}
+.hero h1{font:500 clamp(46px,8vw,104px)/.95 "Cormorant Garamond",serif;margin:14px 0 18px;max-width:900px}
+.hero h1 em{color:#f1c9a9}
+.hero p{font-size:clamp(16px,2vw,19px);max-width:560px;opacity:.95}
+.hero .rad{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.info{background:var(--gron);color:#e9efe9}
+.info .inn{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.info div{padding:22px;border-right:1px solid rgba(255,255,255,.12);font-size:14.5px}
+.info div:last-child{border-right:0}
+.info b{display:block;color:#fff;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+section{padding:96px 22px}
+.rubrik{max-width:1180px;margin:0 auto 40px}
+.rubrik small{color:var(--tomat);font-weight:800;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase}
+.rubrik h2{font:500 clamp(38px,5vw,60px)/1.02 "Cormorant Garamond",serif;color:var(--gron);margin-top:8px}
+.rubrik p{color:var(--mjuk);max-width:620px;margin-top:12px}
+.meny{background:var(--ljus)}
+.flikar{max-width:1180px;margin:0 auto 30px;display:flex;gap:8px;flex-wrap:wrap}
+.flikar button{font:700 14px Manrope,sans-serif;border:1px solid #cfd6cf;background:#fff;color:var(--gron);padding:10px 18px;border-radius:999px;cursor:pointer;transition:.2s}
+.flikar button[aria-selected=true]{background:var(--gron);color:#fff;border-color:var(--gron)}
+.lista{max-width:1180px;margin:auto;display:none;grid-template-columns:1fr 1fr;gap:6px 56px}
+.lista.vis{display:grid;animation:in .4s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ratt{padding:18px 0;border-bottom:1px dashed #c9d0c8}
+.ratt .top{display:flex;align-items:baseline;gap:12px}
+.ratt h3{font:600 24px/1.2 "Cormorant Garamond",serif;color:var(--text)}
+.ratt .linje{flex:1;border-bottom:1px dotted #aab5aa;transform:translateY(-5px)}
+.ratt .pris{font-weight:800;color:var(--gron);white-space:nowrap}
+.ratt p{color:var(--mjuk);font-size:14.5px;margin-top:2px}
+.menyfot{max-width:1180px;margin:30px auto 0;font-size:14px;color:var(--mjuk)}
+.split{display:grid;grid-template-columns:1.05fr 1fr;min-height:620px}
+.split img{width:100%;height:100%;object-fit:cover}
+.split .text{padding:90px 7vw;display:flex;flex-direction:column;justify-content:center;background:var(--gron);color:#e9efe9}
+.split h2{font:500 clamp(36px,4.5vw,56px)/1.03 "Cormorant Garamond",serif;color:#fff;margin:10px 0 18px}
+.split small{color:#f1c9a9;font-weight:800;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase}
+.split p{max-width:480px;margin-bottom:14px}
+.bento{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.kort{background:var(--ljus);border-radius:22px;padding:30px;transition:transform .25s}
+.kort:hover{transform:translateY(-4px)}
+.kort .ik{width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--tomat);margin-bottom:18px}
+.kort h3{font:600 27px/1.1 "Cormorant Garamond",serif;color:var(--gron);margin-bottom:8px}
+.kort p{color:var(--mjuk);font-size:15px}
+.kort a{display:inline-block;margin-top:14px;font-weight:700;color:var(--tomat);text-decoration:none}
+.besok{background:var(--ljus)}
+.besok .inn{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:12px 0;border-bottom:1px solid #dfe3dc}
+td:last-child{text-align:right;font-weight:700;color:var(--gron)}
+tr.idag td{color:var(--tomat)}
+.adress{font:500 34px/1.15 "Cormorant Garamond",serif;color:var(--gron);margin:6px 0 18px}
+.erbj{background:#fff}
+.erbj .box{max-width:900px;margin:auto;border:2px dashed var(--salvia);border-radius:24px;padding:40px;text-align:center}
+.erbj h2{font:500 42px/1.05 "Cormorant Garamond",serif;color:var(--gron);margin-bottom:12px}
+.erbj .stor{font:800 40px/1 Manrope,sans-serif;color:var(--tomat);margin:18px 0 6px}
+.erbj p{color:var(--mjuk);max-width:620px;margin:8px auto 0}
+footer{background:#18221b;color:#a9b5aa;font-size:13.5px;padding:34px 22px 110px;text-align:center}
+footer a{color:#fff}
+.mobilbar{display:none}
+.upp{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.upp.syns{opacity:1;transform:none}
+@media(max-width:860px){
+ nav ul{display:none}
+ .info .inn{grid-template-columns:1fr}
+ .info div{border-right:0;border-bottom:1px solid rgba(255,255,255,.12);padding:16px 22px}
+ .lista{grid-template-columns:1fr}
+ .split{grid-template-columns:1fr}
+ .split img{height:360px}
+ .split .text{padding:60px 22px}
+ .bento{grid-template-columns:1fr}
+ .besok .inn{grid-template-columns:1fr}
+ section{padding:70px 20px}
+ header.hero{min-height:82vh}
+ .mobilbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid #e3e3de}
+ .mobilbar a{text-align:center;text-decoration:none;font-weight:800;padding:14px;border-radius:14px;background:var(--gron);color:#fff}
+ .mobilbar a.b{background:var(--tomat)}
+}
+</style>
+</head>
+<body>
+<div class="forslag"><b>Förslag:</b> ny webbplats för Osteria Italia, gjord av Hamidi Partners med bilder och fakta från osteriaitalia.se.</div>
+
+<nav><div class="inn">
+ <a class="logo" href="#"><img src="bilder/logo.png" alt="Osteria Italia">Osteria Italia</a>
+ <ul><li><a href="#meny">Meny</a></li><li><a href="#avhamtning">Avhämtning</a></li><li><a href="#besok">Hitta hit</a></li></ul>
+ <a class="knapp" href="https://book.easytable.com/book/?ref=mb&amp;id=a8526&amp;lang=sv">Boka bord</a>
+</div></nav>
+
+<header class="hero">
+ <img src="bilder/pizza.jpg" alt="Fyra av pizzorna på Osteria Italia">
+ <div class="inn">
+  <div class="ort">Stora Gråbrödersgatan 4 · Lund</div>
+  <h1>Äkta italiensk mat, <em>mitt i Lund</em></h1>
+  <p>Pizza på San Marzano-tomat och mozzarella di bufala, lasagne från ugnen och tiramisu med amaretto. Sätt dig hos oss eller hämta med dig hem.</p>
+  <div class="rad"><a class="knapp" href="https://book.easytable.com/book/?ref=mb&amp;id=a8526&amp;lang=sv">Boka ett bord</a><a class="knapp ljus" href="#meny">Se menyn</a></div>
+ </div>
+</header>
+
+<div class="info"><div class="inn">
+ <div><b>Idag</b><span id="idag">Öppet 11:30 – 22:00</span></div>
+ <div><b>Ring och beställ</b><a href="tel:+4646200424">046-20 04 24</a></div>
+ <div><b>Adress</b>Stora Gråbrödersgatan 4, 222 21 Lund</div>
+</div></div>
+
+<section class="meny" id="meny">
+ <div class="rubrik upp"><small>Vår meny</small><h2>Från antipasti till dolci</h2><p>Hela menyn, med priser. Lunchmeny och engelsk meny finns som PDF längst ner.</p></div>
+ <div class="flikar" role="tablist">
+  <button role="tab" aria-selected="true" data-f="antipasti">Antipasti</button>
+  <button role="tab" aria-selected="false" data-f="primi">Primi</button>
+  <button role="tab" aria-selected="false" data-f="rosse">Pizze rosse</button>
+  <button role="tab" aria-selected="false" data-f="bianche">Pizze bianche</button>
+  <button role="tab" aria-selected="false" data-f="dolci">Dolci</button>
+ </div>
+
+ <div class="lista vis" id="antipasti">
+  <div class="ratt"><div class="top"><h3>Olive</h3><span class="linje"></span><span class="pris">39 kr</span></div><p>Marinerade gröna oliver, citronzest</p></div>
+  <div class="ratt"><div class="top"><h3>Pane all'aglio</h3><span class="linje"></span><span class="pris">49 kr</span></div><p>Bröd, vitlök, persilja, extra jungfruolivolja</p></div>
+  <div class="ratt"><div class="top"><h3>Caprese</h3><span class="linje"></span><span class="pris">105 kr</span></div><p>Bufala mozzarella, tomater, basilika, extra jungfruolivolja</p></div>
+  <div class="ratt"><div class="top"><h3>Carpaccio di Bresaola</h3><span class="linje"></span><span class="pris">149 kr</span></div><p>Bresaola, ruccola, pinjenötter, Parmigiano Reggiano, crema di balsamico, citron</p></div>
+  <div class="ratt"><div class="top"><h3>Tagliere misto</h3><span class="linje"></span><span class="pris">215 kr</span></div><p>Prosciutto crudo, fänkålssalami, tryffelsalami, salami ventricina, pecorino piccante, Grana Padano, gröna oliver, crostini</p></div>
+ </div>
+
+ <div class="lista" id="primi">
+  <div class="ratt"><div class="top"><h3>Parmigiana di melanzane</h3><span class="linje"></span><span class="pris">149 kr</span></div><p>Aubergine, San Marzano-tomat, parmesan, basilika, mozzarella</p></div>
+  <div class="ratt"><div class="top"><h3>Lasagna al forno</h3><span class="linje"></span><span class="pris">159 kr</span></div><p>Köttfärs, San Marzano-tomat, mozzarella, parmesan</p></div>
+  <div class="ratt"><div class="top"><h3>Cannelloni al forno</h3><span class="linje"></span><span class="pris">149 kr</span></div><p>Cannelloni, spenat, ricotta, San Marzano-tomat, mozzarella</p></div>
+  <div class="ratt"><div class="top"><h3>Cannelloni con ricotta, salsiccia e funghi</h3><span class="linje"></span><span class="pris">169 kr</span></div><p>Cannelloni, svamp, salsiccia, ricotta, béchamel, parmesan</p></div>
+ </div>
+
+ <div class="lista" id="rosse">
+  <div class="ratt"><div class="top"><h3>Margherita Bufala</h3><span class="linje"></span><span class="pris">149 kr</span></div><p>San Marzano-tomat, mozzarella di bufala D.O.P., basilika, extra jungfruolivolja</p></div>
+  <div class="ratt"><div class="top"><h3>Margherita</h3><span class="linje"></span><span class="pris">139 kr</span></div><p>San Marzano-tomat, fior di latte mozzarella, basilika, extra jungfruolivolja</p></div>
+  <div class="ratt"><div class="top"><h3>Funghi</h3><span class="linje"></span><span class="pris">159 kr</span></div><p>San Marzano-tomat, fior di latte mozzarella, kastanjechampinjoner, vitlök, basilika</p></div>
+  <div class="ratt"><div class="top"><h3>Scicliana</h3><span class="linje"></span><span class="pris">155 kr</span></div><p>San Marzano-tomat, fior di latte mozzarella, aubergine, zucchini, extra jungfruolivolja, pesto genovese, basilika</p></div>
+  <div class="ratt"><div class="top"><h3>Parma</h3><span class="linje"></span><span class="pris">185 kr</span></div><p>San Marzano-tomat, fior di latte mozzarella, prosciutto crudo, burrata, extra jungfruolivolja, parmesan, rucola</p></div>
+  <div class="ratt"><div class="top"><h3>Diavola</h3><span class="linje"></span><span class="pris">159 kr</span></div><p>San Marzano-tomat, fior di latte mozzarella, salami ventricina, nduja, basilika</p></div>
+  <div class="ratt"><div class="top"><h3>Bresaola</h3><span class="linje"></span><span class="pris">185 kr</span></div><p>San Marzano-tomat, fior di latte mozzarella, bresaola, rucola, parmesan, basilika</p></div>
+  <div class="ratt"><div class="top"><h3>Vesuvio</h3><span class="linje"></span><span class="pris">165 kr</span></div><p>San Marzano-tomat, fior di latte mozzarella, prosciutto cotto, parmesan, basilika, extra jungfruolivolja</p></div>
+  <div class="ratt"><div class="top"><h3>Capricciosa</h3><span class="linje"></span><span class="pris">179 kr</span></div><p>San Marzano-tomat, fior di latte mozzarella, prosciutto cotto, kastanjechampinjoner, basilika, extra jungfruolivolja</p></div>
+  <div class="ratt"><div class="top"><h3>Al Salame</h3><span class="linje"></span><span class="pris">165 kr</span></div><p>San Marzano-tomat, mozzarella fior di latte, salame Napoli, extra jungfruolivolja</p></div>
+  <div class="ratt"><div class="top"><h3>Al Tonno</h3><span class="linje"></span><span class="pris">179 kr</span></div><p>San Marzano-tomat, mozzarella fior di latte, tonfisk, kapris, rödlök, vitlök, extra jungfruolivolja</p></div>
+ </div>
+
+ <div class="lista" id="bianche">
+  <div class="ratt"><div class="top"><h3>Sweet &amp; Truffle</h3><span class="linje"></span><span class="pris">169 kr</span></div><p>Sötpotatis, chili fraiche, parmesan, tryffeltapenade, salvia</p></div>
+  <div class="ratt"><div class="top"><h3>Salsiccia</h3><span class="linje"></span><span class="pris">189 kr</span></div><p>Salsiccia, tryffelfraiche, kastanjechampinjoner, parmesan</p></div>
+ </div>
+
+ <div class="lista" id="dolci">
+  <div class="ratt"><div class="top"><h3>Tiramisu</h3><span class="linje"></span><span class="pris">98 kr</span></div><p>Savoiardikex, mascarpone, ägg, kaffe, amaretto</p></div>
+  <div class="ratt"><div class="top"><h3>Panna cotta</h3><span class="linje"></span><span class="pris">98 kr</span></div><p>Vaniljpannacotta, jordgubbskompott, färska bär</p></div>
+  <div class="ratt"><div class="top"><h3>Affogato al limone</h3><span class="linje"></span><span class="pris">109 kr</span></div><p>Italiensk citronglass, limoncellokräm</p></div>
+  <div class="ratt"><div class="top"><h3>Affogato al caffè</h3><span class="linje"></span><span class="pris">119 kr</span></div><p>Italiensk vaniljglass, espresso, Galliano, mandelskorpa</p></div>
+  <div class="ratt"><div class="top"><h3>Gelato</h3><span class="linje"></span><span class="pris">35 kr/kula</span></div><p>Vaniljglass, citronsorbet eller hallonsorbet</p></div>
+ </div>
+ <p class="menyfot">Lunchmeny och engelsk meny finns som PDF på osteriaitalia.se.</p>
+</section>
+
+<div class="split">
+ <img class="upp" src="bilder/kvall.jpg" alt="Osteria Italia på Stora Gråbrödersgatan en kväll i december">
+ <div class="text upp">
+  <small>Osteria Italia</small>
+  <h2>En bit av Italien på Stora Gråbrödersgatan</h2>
+  <p>Vi vill ge en genuin smak av Italien och ta våra gäster dit genom autentiska smaker och en mysig atmosfär.</p>
+  <p>Målet är enkelt: att varje gäst ska få en matupplevelse som man minns.</p>
+  <div><a class="knapp" href="https://book.easytable.com/book/?ref=mb&amp;id=a8526&amp;lang=sv">Boka ett bord</a></div>
+ </div>
+</div>
+
+<section id="avhamtning">
+ <div class="rubrik upp"><small>Tre sätt att äta hos oss</small><h2>Här, hemma eller på väg</h2></div>
+ <div class="bento">
+  <div class="kort upp"><div class="ik"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Boka bord</h3><p>Boka direkt online, det tar under en minut.</p><a href="https://book.easytable.com/book/?ref=mb&amp;id=a8526&amp;lang=sv">Boka nu →</a></div>
+  <div class="kort upp"><div class="ik"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div><h3>Avhämtning</h3><p>Ring och beställ pizza, pasta eller efterrätt, så är den klar när du kommer.</p><a href="tel:+4646200424">046-20 04 24 →</a></div>
+  <div class="kort upp"><div class="ik"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></div><h3>Följ oss</h3><p>Bilder från köket och matsalen, och nyheter när menyn ändras.</p><a href="https://instagram.com/italia.osteria/">@italia.osteria →</a></div>
+ </div>
+</section>
+
+<section class="besok" id="besok">
+ <div class="inn">
+  <div class="upp">
+   <div class="rubrik" style="margin-bottom:10px"><small>Hitta hit</small></div>
+   <div class="adress">Stora Gråbrödersgatan 4<br>222 21 Lund</div>
+   <p style="color:var(--mjuk);margin-bottom:22px">Mitt i centrala Lund. Ring 046-20 04 24 eller mejla <a href="mailto:info@osteriaitalia.se">info@osteriaitalia.se</a>.</p>
+   <a class="knapp" href="https://maps.google.com/?q=Stora+Gr%C3%A5br%C3%B6dersgatan+4,+222+21+Lund">Öppna i Google Maps</a>
+  </div>
+  <div class="upp">
+   <div class="rubrik" style="margin-bottom:10px"><small>Öppettider</small></div>
+   <table id="tider">
+    <tr data-d="1"><td>Måndag</td><td>11:30 – 22:00</td></tr>
+    <tr data-d="2"><td>Tisdag</td><td>11:30 – 22:00</td></tr>
+    <tr data-d="3"><td>Onsdag</td><td>11:30 – 22:00</td></tr>
+    <tr data-d="4"><td>Torsdag</td><td>11:30 – 22:00</td></tr>
+    <tr data-d="5"><td>Fredag</td><td>11:30 – 23:00</td></tr>
+    <tr data-d="6"><td>Lördag</td><td>12:00 – 00:00</td></tr>
+    <tr data-d="0"><td>Söndag</td><td>12:00 – 21:00</td></tr>
+   </table>
+  </div>
+ </div>
+</section>
+
+<section class="erbj">
+ <div class="box upp">
+  <h2>Vill ni ha den här webbplatsen?</h2>
+  <p>Vi bygger den färdigt med era bilder, lägger in lunchmenyn och håller allt uppdaterat åt er.</p>
+  <div class="stor">495 kr/mån</div>
+  <p><b>de tre första månaderna, halva priset.</b> Därefter 990 kr/mån. Ingen startavgift och ingen bindningstid de tre första månaderna. Är ni inte nöjda efter första månaden betalar ni ingenting.</p>
+ </div>
+</section>
+
+<footer>Förslag gjort av Hamidi Partners · Bilder, logotyp och meny tillhör Osteria Italia och är hämtade från osteriaitalia.se · <a href="mailto:farshad@hamidipartners.com">farshad@hamidipartners.com</a></footer>
+
+<div class="mobilbar"><a href="tel:+4646200424">Ring</a><a class="b" href="https://book.easytable.com/book/?ref=mb&amp;id=a8526&amp;lang=sv">Boka bord</a></div>
+
+<script>
+document.querySelectorAll('.flikar button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.flikar button').forEach(x=>x.setAttribute('aria-selected',x===b));
+ document.querySelectorAll('.lista').forEach(l=>l.classList.toggle('vis',l.id===b.dataset.f));
+}));
+const d=new Date().getDay(),r=document.querySelector('#tider tr[data-d="'+d+'"]');
+if(r){r.classList.add('idag');document.getElementById('idag').textContent='Öppet '+r.lastElementChild.textContent;}
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('syns');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.upp').forEach(el=>io.observe(el));
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
