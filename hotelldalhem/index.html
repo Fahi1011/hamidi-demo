@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hotell Dalhem – bo på en lantgård mitt på Gotland (förslag)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ladu:#9b2f24;--gran:#2f4a36;--ang:#7e9a5a;--sand:#f5efe4;--morkt:#1d2420;--text:#26302a;--mjuk:#5f6a62}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.08}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.forslag{background:#111;color:#ddd;font-size:13px;text-align:center;padding:8px 16px}
+.forslag b{color:#fff}
+
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #ece6da}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.merke{font-family:'DM Serif Display',serif;font-size:25px;text-decoration:none;color:var(--gran)}
+.merke i{color:var(--ladu)}
+nav ul{display:flex;gap:28px;list-style:none;font-weight:700;font-size:14px}
+nav ul a{text-decoration:none;color:var(--mjuk)}
+nav ul a:hover{color:var(--ladu)}
+.knapp{display:inline-block;text-decoration:none;font-weight:800;font-size:15px;padding:14px 26px;border-radius:999px;background:var(--ladu);color:#fff;transition:transform .2s,background .2s}
+.knapp:hover{transform:translateY(-2px);background:#80251c}
+.knapp.ljus{background:#fff;color:var(--gran)}
+.knapp.ljus:hover{background:var(--sand)}
+nav .knapp{padding:10px 18px;font-size:14px}
+
+.hero{padding:56px 0 90px;background:var(--sand)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.over{font-size:12.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--ladu)}
+.hero h1{font-size:clamp(42px,5.6vw,72px);color:var(--morkt);margin:16px 0 20px}
+.hero h1 i{color:var(--gran)}
+.hero p{font-size:18px;color:var(--mjuk);max-width:500px;margin-bottom:30px}
+.hero .knappar{display:flex;gap:12px;flex-wrap:wrap}
+.hero .knapp.ljus{border:1.5px solid #d8cfbf}
+.kollage{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:230px 230px;gap:14px}
+.kollage img{width:100%;height:100%;object-fit:cover;border-radius:20px}
+.kollage .hog{grid-row:span 2}
+.fakta{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.fakta b{display:block;font-family:'DM Serif Display',serif;font-size:36px;color:var(--gran);line-height:1}
+.fakta span{font-size:13px;font-weight:700;color:var(--mjuk)}
+
+section{padding:100px 0}
+.etikett{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ladu);margin-bottom:14px}
+h2{font-size:clamp(34px,4.2vw,52px);color:var(--morkt)}
+.ingress{font-size:18px;color:var(--mjuk);margin-top:14px;max-width:620px}
+
+.djur h2,.djur .ingress{text-align:center;margin-left:auto;margin-right:auto}
+.djur .topp{text-align:center;margin-bottom:46px}
+.djurrad{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.djurrad figure{border-radius:20px;overflow:hidden;position:relative;aspect-ratio:3/4}
+.djurrad img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.djurrad figure:hover img{transform:scale(1.05)}
+.djurrad figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.94);font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px;color:var(--morkt)}
+
+.rum{background:var(--sand)}
+.rum .topp{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.rumskort{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rk{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px -28px rgba(29,36,32,.4);display:flex;flex-direction:column}
+.rk img{height:220px;width:100%;object-fit:cover}
+.rk .inn{padding:26px;display:flex;flex-direction:column;gap:6px;flex:1}
+.rk h3{font-size:26px;color:var(--morkt)}
+.rk p{color:var(--mjuk);font-size:15px;flex:1}
+.rk .pris{font-weight:800;color:var(--ladu);font-size:17px;margin-top:8px}
+.rk .pris small{font-weight:600;color:var(--mjuk);font-size:13px}
+.rum .not{margin-top:24px;color:var(--mjuk);font-size:14.5px}
+.gemensamt{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+.gemensamt span{background:#fff;border:1px solid #e4dccd;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;color:var(--gran)}
+
+.split .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split .bild img{border-radius:22px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.split p{color:var(--mjuk);font-size:17px;margin-top:14px}
+.split ul{list-style:none;display:grid;gap:10px;margin:22px 0 30px}
+.split li{padding-left:26px;position:relative;color:var(--text)}
+.split li::before{content:"";position:absolute;left:0;top:10px;width:12px;height:12px;border-radius:50%;background:var(--ang)}
+.split.omvand .bild{order:2}
+
+.fest{background:var(--gran);color:#fff}
+.fest h2{color:#fff}
+.fest p{color:#d7e0d4}
+.fest li{color:#fff}
+.fest .bildpar{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fest .bildpar img{border-radius:20px;width:100%;height:260px;object-fit:cover}
+.fest .bildpar img:first-child{grid-column:span 2;height:300px}
+
+.omgivning{position:relative;color:#fff;min-height:520px;display:flex;align-items:flex-end;overflow:hidden;padding:0}
+.omgivning>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.omgivning::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,36,32,0) 30%,rgba(29,36,32,.85) 100%)}
+.omgivning .wrap{position:relative;z-index:2;padding-bottom:64px;width:100%}
+.omgivning h2{color:#fff;max-width:720px}
+.omgivning p{color:#eef2ea;max-width:560px;margin-top:12px;font-size:17px}
+
+.kontakt{background:var(--sand)}
+.kontakt .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.kontakt .info{background:#fff;border-radius:22px;padding:34px;box-shadow:0 18px 40px -28px rgba(29,36,32,.4)}
+.kontakt .info div{padding:14px 0;border-bottom:1px solid #eee5d6;display:flex;justify-content:space-between;gap:18px}
+.kontakt .info div:last-child{border:0}
+.kontakt .info b{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ladu)}
+.kontakt p{color:var(--mjuk);font-size:17px;margin:14px 0 26px}
+
+.erbj{padding:84px 0}
+.erbj .boks{max-width:760px;margin:0 auto;background:#fff;border:1px solid #ece6da;border-radius:24px;padding:48px;text-align:center;box-shadow:0 24px 60px -30px rgba(29,36,32,.35)}
+.erbj h2{font-size:34px}
+.erbj p{color:var(--mjuk);margin-top:12px}
+.erbj .stor{font-family:'DM Serif Display',serif;font-size:56px;color:var(--ladu);margin-top:16px}
+
+footer{padding:34px 24px 40px;text-align:center;font-size:13px;color:var(--mjuk)}
+.mobilbar{display:none}
+
+.upp{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.upp.syns{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.upp{opacity:1;transform:none;transition:none}.knapp,.djurrad img{transition:none}}
+
+@media (max-width:900px){
+ nav ul{display:none}
+ .hero{padding:36px 0 30px}
+ .hero .wrap,.split .wrap,.kontakt .wrap{grid-template-columns:1fr;gap:38px}
+ .split.omvand .bild{order:0}
+ .kollage{grid-template-rows:170px 170px}
+ .djurrad{grid-template-columns:repeat(2,1fr)}
+ .djurrad figure:last-child{grid-column:span 2;aspect-ratio:16/9}
+ .rumskort{grid-template-columns:1fr}
+ section{padding:70px 0}
+ .omgivning{min-height:440px;padding:0}
+ .erbj{padding:70px 20px}
+ .erbj .boks{padding:34px 24px}
+ body{padding-bottom:78px}
+ .mobilbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid #ece6da}
+ .mobilbar a{text-align:center;text-decoration:none;font-weight:800;padding:14px;border-radius:14px;background:var(--gran);color:#fff}
+ .mobilbar a.b{background:var(--ladu)}
+}
+</style>
+</head>
+<body>
+<div class="forslag"><b>Förslag:</b> ny webbplats för Hotell Dalhem, gjord av Hamidi Partners med bilder och fakta från hotelldalhem.se.</div>
+
+<nav>
+ <div class="wrap">
+  <a class="merke" href="#">Hotell <i>Dalhem</i></a>
+  <ul>
+   <li><a href="#rum">Rum</a></li>
+   <li><a href="#djur">Djuren</a></li>
+   <li><a href="#konferens">Konferens &amp; fest</a></li>
+   <li><a href="#ridhus">Ridhus</a></li>
+   <li><a href="#kontakt">Kontakt</a></li>
+  </ul>
+  <a class="knapp" href="#kontakt">Boka rum</a>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <div class="over">Dalhem · mitt på Gotland</div>
+   <h1>Bo på en lantgård, <i>15 minuter från Visby</i></h1>
+   <p>Ett litet hotell mitt på ön, med hästar, höns, ankor, minigrisar och en och annan förrymd get. Här ska alla trivas.</p>
+   <div class="knappar">
+    <a class="knapp" href="#kontakt">Fråga om lediga rum</a>
+    <a class="knapp ljus" href="#rum">Se rummen</a>
+   </div>
+   <div class="fakta">
+    <div><b>10</b><span>rum på övre plan</span></div>
+    <div><b>35</b><span>konferensplatser</span></div>
+    <div><b>15 min</b><span>till Visby</span></div>
+   </div>
+  </div>
+  <div class="kollage">
+   <img class="hog" src="bilder/fol.jpg" alt="Föl på gården">
+   <img src="bilder/hotellet.jpg" alt="Hotell Dalhem, rött trähus bland björkar">
+   <img src="bilder/rum-solnedgang.jpg" alt="Dubbelrum med skogstapet">
+  </div>
+ </div>
+</header>
+
+<section class="rum" id="rum">
+ <div class="wrap">
+  <div class="topp upp">
+   <div>
+    <span class="etikett">Våra rum</span>
+    <h2>Enkelt, rent och nära naturen</h2>
+   </div>
+   <p class="ingress">Sex dubbelrum och fyra familjerum, samlade på övre plan. Nedervåningen delar ni med de andra gästerna.</p>
+  </div>
+  <div class="rumskort">
+   <div class="rk upp">
+    <img src="bilder/rum-skog.jpg" alt="Dubbelrum med eget badrum">
+    <div class="inn"><h3>Dubbelrum med eget badrum</h3><p>Dubbelsäng och eget badrum.</p><div class="pris">från 930 kr <small>/ natt, sommar</small></div></div>
+   </div>
+   <div class="rk upp">
+    <img src="bilder/rum-solnedgang.jpg" alt="Dubbelrum med delat badrum">
+    <div class="inn"><h3>Dubbelrum med delat badrum</h3><p>Dubbelsäng, badrum delas med andra gäster.</p><div class="pris">från 750 kr <small>/ natt, sommar</small></div></div>
+   </div>
+   <div class="rk upp">
+    <img src="bilder/garden.jpg" alt="Gården med vitt staket">
+    <div class="inn"><h3>Familjerum</h3><p>En dubbelsäng och en våningssäng, för två vuxna och två barn. Delat badrum.</p><div class="pris">från 1 050 kr <small>/ natt, sommar</small></div></div>
+   </div>
+  </div>
+  <div class="gemensamt upp"><span>Stort gemensamt kök</span><span>Matsal och uppehållsrum</span><span>Dart och sällskapsspel</span><span>Kyl, frys, ugn och kaffebryggare</span></div>
+  <p class="not">Sängkläder och slutstädning kan läggas till mot avgift. September till maj bokar du enklast genom att ringa eller sms:a.</p>
+ </div>
+</section>
+
+<section class="djur" id="djur">
+ <div class="wrap">
+  <div class="topp upp">
+   <span class="etikett">Gården</span>
+   <h2>Grannarna har fyra ben</h2>
+   <p class="ingress">Hotellet ligger på en lantgård mellan Dalhem och Roma kyrka. Barnen brukar hitta djuren innan ni ens packat upp.</p>
+  </div>
+  <div class="djurrad upp">
+   <figure><img src="bilder/fol.jpg" alt="Föl"><figcaption>Hästar</figcaption></figure>
+   <figure><img src="bilder/gris.jpg" alt="Minigris"><figcaption>Minigrisar</figcaption></figure>
+   <figure><img src="bilder/get.jpg" alt="Vit get"><figcaption>Getter</figcaption></figure>
+   <figure><img src="bilder/ankor.jpg" alt="Ankor i dammen"><figcaption>Ankor</figcaption></figure>
+   <figure><img src="bilder/ponny.jpg" alt="Shetlandsponny"><figcaption>Ponnyer</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="split fest" id="konferens">
+ <div class="wrap">
+  <div class="bildpar upp">
+   <img src="bilder/matsal.jpg" alt="Matsalen dukad för middag">
+   <img src="bilder/konferens.jpg" alt="Konferensrummet">
+   <img src="bilder/fest-ute.jpg" alt="Fest utomhus på gården">
+  </div>
+  <div class="upp">
+   <span class="etikett" style="color:#f0c2b0">Konferens &amp; fest</span>
+   <h2>Från bröllopsfest till företagsevent</h2>
+   <p>Vi hjälper er med en helhetslösning: lokal, boende och en god middag. Hör av er så får ni en prisidé.</p>
+   <ul>
+    <li>Konferensrum på drygt 50 kvm, plats för cirka 35 personer</li>
+    <li>Wifi, projektor och whiteboard</li>
+    <li>Boende för hela gruppen i samma hus</li>
+    <li>Bröllopsfest, företagsevent och privata tillställningar</li>
+   </ul>
+   <a class="knapp ljus" href="mailto:kontakt@hotelldalhem.se?subject=Konferens%20eller%20fest">Be om en prisidé</a>
+  </div>
+ </div>
+</section>
+
+<section class="split omvand" id="ridhus">
+ <div class="wrap">
+  <div class="bild upp"><img src="bilder/ponny.jpg" alt="Ponny på gården" style="object-position:center 40%"></div>
+  <div class="upp">
+   <span class="etikett">Ridhus</span>
+   <h2>Ridhus och uteridbana att hyra</h2>
+   <p>Ridhuset är 20 × 54 meter, med en botten som fylls på kontinuerligt. Utomhus finns en belyst ridbana på 20 × 60 meter.</p>
+   <ul>
+    <li>Hyr per timme eller per dag</li>
+    <li>Belyst uteridbana, 20 × 60 m</li>
+    <li>Kontakta oss för pris och lediga tider</li>
+   </ul>
+   <a class="knapp" href="mailto:kontakt@hotelldalhem.se?subject=Hyra%20ridhus">Fråga om ridhuset</a>
+  </div>
+ </div>
+</section>
+
+<section class="omgivning">
+ <img src="bilder/angtag.jpg" alt="Ångtåg på rälsen genom gotländsk natur">
+ <div class="wrap upp">
+  <h2>Mitt på ön, nära allt</h2>
+  <p>Landsbygd runt knuten och Visby en kvart bort. Ett lugnt utgångsläge för hela Gotland.</p>
+ </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+ <div class="wrap">
+  <div class="upp">
+   <span class="etikett">Bokning</span>
+   <h2>Välkommen till Dalhem</h2>
+   <p>Ring eller mejla för bokning och frågor.</p>
+   <a class="knapp" href="tel:+46735628550">Ring och boka</a>
+  </div>
+  <div class="info upp">
+   <div><b>Telefon</b><a href="tel:+46735628550">0735-62 85 50</a></div>
+   <div><b>E-post</b><a href="mailto:kontakt@hotelldalhem.se">kontakt@hotelldalhem.se</a></div>
+   <div><b>Adress</b><span>Dalhem Nygårds 639, 622 56 Dalhem</span></div>
+   <div><b>Hitta hit</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Dalhem+Nyg%C3%A5rds+639%2C+622+56+Dalhem">Öppna karta</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="erbj">
+ <div class="boks upp">
+  <h2>Vill ni ha den här webbplatsen?</h2>
+  <p>Vi bygger den färdigt med era bilder, lägger in bokningen och håller allt uppdaterat åt er.</p>
+  <div class="stor">495 kr/mån</div>
+  <p><b>de tre första månaderna, halva priset.</b> Därefter 990 kr/mån. Ingen startavgift och ingen bindningstid de tre första månaderna. Är ni inte nöjda efter första månaden betalar ni ingenting.</p>
+ </div>
+</section>
+
+<footer>Förslag gjort av Hamidi Partners · Bilder tillhör Hotell Dalhem och är hämtade från hotelldalhem.se · <a href="mailto:farshad@hamidipartners.com">farshad@hamidipartners.com</a></footer>
+
+<div class="mobilbar"><a href="tel:+46735628550">Ring</a><a class="b" href="mailto:kontakt@hotelldalhem.se">Mejla</a></div>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('syns');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.upp').forEach(el=>io.observe(el));
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
