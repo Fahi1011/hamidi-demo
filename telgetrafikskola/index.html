@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Telge Trafikskola – ta körkort i Södertälje (förslag)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--rod:#e0282e;--gul:#f7b500;--gron:#2fa84f;--svart:#15171a;--gra:#f3f4f2;--linje:#e3e5e1;--mjuk:#5d636a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--svart);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.forslag{background:#000;color:#ccc;font-size:13px;text-align:center;padding:8px 16px}
+.forslag b{color:#fff}
+.etikett{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mjuk);margin-bottom:14px}
+.ljus3{display:inline-flex;gap:4px}
+.ljus3 i{width:9px;height:9px;border-radius:50%;display:block}
+.ljus3 i:nth-child(1){background:var(--rod)}.ljus3 i:nth-child(2){background:var(--gul)}.ljus3 i:nth-child(3){background:var(--gron)}
+h2{font-size:clamp(34px,4.4vw,56px)}
+.ingress{font-size:18px;color:var(--mjuk);max-width:600px;margin-top:14px}
+.knapp{display:inline-block;text-decoration:none;font-weight:700;font-size:15.5px;padding:15px 26px;border-radius:14px;background:var(--svart);color:#fff;transition:transform .2s,background .2s}
+.knapp:hover{transform:translateY(-2px)}
+.knapp.gron{background:var(--gron)}
+.knapp.ljus{background:#fff;color:var(--svart);border:1.5px solid var(--linje)}
+section{padding:100px 0}
+
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--linje)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+nav .logo img{height:44px;width:auto}
+nav ul{display:flex;gap:26px;list-style:none;font-weight:600;font-size:14.5px}
+nav ul a{text-decoration:none;color:var(--mjuk)}
+nav ul a:hover{color:var(--svart)}
+nav .knapp{padding:11px 18px;font-size:14px;border-radius:12px}
+
+.hero{padding:64px 0 80px;background:var(--gra);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(50px,7vw,96px);margin:6px 0 20px}
+.hero h1 span{display:block}
+.hero h1 .r{color:var(--rod)}.hero h1 .g{color:var(--gul)}.hero h1 .gr{color:var(--gron)}
+.hero p{font-size:19px;color:var(--mjuk);max-width:520px;margin-bottom:28px}
+.knappar{display:flex;gap:12px;flex-wrap:wrap}
+.bildram{position:relative}
+.bildram img{border-radius:28px;width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 30px 60px -36px rgba(0,0,0,.5)}
+.bildram .bricka{position:absolute;left:-26px;bottom:34px;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 20px 40px -24px rgba(0,0,0,.35)}
+.bricka b{display:block;font-family:Archivo,sans-serif;font-size:30px;font-weight:900;line-height:1}
+.bricka span{font-size:13.5px;color:var(--mjuk)}
+.oppet{display:flex;gap:26px;margin-top:36px;flex-wrap:wrap;font-size:14.5px}
+.oppet b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mjuk);font-weight:700}
+
+.priser .topp{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.paket{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.pk{border:1.5px solid var(--linje);border-radius:22px;padding:26px;display:flex;flex-direction:column;position:relative;background:#fff}
+.pk .prick{width:14px;height:14px;border-radius:50%;margin-bottom:18px}
+.pk h3{font-size:24px}
+.pk .inne{color:var(--mjuk);font-size:14.5px;margin:6px 0 18px;flex:1}
+.pk .pris{font-family:Archivo,sans-serif;font-size:38px;font-weight:900;line-height:1}
+.pk .pris small{font-family:Inter,sans-serif;font-size:14px;font-weight:600;color:var(--mjuk)}
+.pk.stjarna{border-color:var(--svart);box-shadow:0 24px 50px -34px rgba(0,0,0,.45)}
+.smaa{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.sm{background:var(--gra);border-radius:20px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.sm b{font-size:16px}
+.sm span{display:block;color:var(--mjuk);font-size:13.5px}
+.sm .pris{font-family:Archivo,sans-serif;font-size:28px;font-weight:900;white-space:nowrap}
+.not{margin-top:22px;color:var(--mjuk);font-size:14.5px}
+
+.utb{background:var(--svart);color:#fff}
+.utb h2{color:#fff}
+.utb .etikett{color:#a9aeb4}
+.utb .ingress{color:#b9bec4}
+.kort6{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.k6{background:#202327;border:1px solid #2d3136;border-radius:22px;padding:28px}
+.k6 .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;margin-bottom:16px}
+.k6 h3{font-size:26px;margin-bottom:8px}
+.k6 p{color:#b9bec4;font-size:15px}
+.k6 .liten{margin-top:12px;font-size:14px;color:#e6e8ea;font-weight:600}
+
+.halk .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.tider{display:grid;gap:10px;margin-top:26px}
+.tider div{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid var(--linje);padding:12px 0;font-size:16px}
+.tider b{font-weight:700}
+.sprak{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.sprak span{border:1.5px solid var(--linje);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px}
+.ruta{background:var(--gra);border-radius:28px;padding:40px}
+.ruta h3{font-size:30px;margin-bottom:12px}
+.ruta ol{margin:18px 0 0 20px;display:grid;gap:12px;color:var(--mjuk)}
+.ruta ol b{color:var(--svart)}
+
+.betal{background:var(--gra)}
+.tre{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.tre>div{background:#fff;border-radius:22px;padding:28px}
+.tre h3{font-size:22px;margin-bottom:10px}
+.tre p{color:var(--mjuk);font-size:15px}
+
+.kontakt .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.kort{border:1.5px solid var(--linje);border-radius:22px;padding:10px 28px}
+.kort div{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px solid var(--linje);font-size:15.5px}
+.kort div:last-child{border:0}
+.kort b{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mjuk)}
+.kort a{text-decoration:none}
+
+.erbj{padding:84px 0;background:#fff}
+.erbj .boks{max-width:760px;margin:0 auto;border:1.5px solid var(--linje);border-radius:26px;padding:48px;text-align:center;box-shadow:0 24px 60px -30px rgba(0,0,0,.25)}
+.erbj h2{font-size:34px}
+.erbj p{color:var(--mjuk);margin-top:12px}
+.erbj .stor{font-family:Archivo,sans-serif;font-weight:900;font-size:58px;color:var(--gron);margin-top:14px}
+footer{padding:34px 24px 44px;text-align:center;font-size:13px;color:var(--mjuk)}
+.mobilbar{display:none}
+
+.upp{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.upp.syns{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.upp{opacity:1;transform:none;transition:none}.knapp{transition:none}}
+
+@media (max-width:980px){
+ nav ul{display:none}
+ .paket{grid-template-columns:repeat(2,1fr)}
+ .smaa,.kort6,.tre{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+ nav .wrap{height:66px}
+ nav .logo img{height:36px}
+ .hero{padding:36px 0 56px}
+ .hero .wrap,.halk .wrap,.kontakt .wrap{grid-template-columns:1fr;gap:40px}
+ .hero h1{font-size:clamp(46px,13vw,64px)}
+ .bildram{max-width:420px}
+ .bildram .bricka{left:12px;bottom:14px}
+ section{padding:72px 0}
+ .ruta{padding:28px}
+ .erbj{padding:70px 20px}
+ .erbj .boks{padding:34px 24px}
+ .erbj .stor{font-size:46px}
+ body{padding-bottom:78px}
+ .mobilbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--linje)}
+ .mobilbar a{text-align:center;text-decoration:none;font-weight:700;padding:14px;border-radius:14px;background:var(--svart);color:#fff}
+ .mobilbar a.b{background:var(--gron)}
+}
+@media (max-width:520px){.paket{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="forslag"><b>Förslag:</b> ny webbplats för Telge Trafikskola, gjord av Hamidi Partners med bild och fakta från telgetrafikskola.se.</div>
+
+<nav>
+ <div class="wrap">
+  <a class="logo" href="#"><img src="bilder/logo.png" alt="Telge Trafikskola AB"></a>
+  <ul>
+   <li><a href="#priser">Priser</a></li>
+   <li><a href="#utbildningar">Utbildningar</a></li>
+   <li><a href="#halkbana">Halkbana</a></li>
+   <li><a href="#betalning">Betalning</a></li>
+   <li><a href="#kontakt">Kontakt</a></li>
+  </ul>
+  <a class="knapp" href="tel:+46855085020">08-550 850 20</a>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <span class="etikett"><span class="ljus3"><i></i><i></i><i></i></span> Trafikskola i centrala Södertälje</span>
+   <h1><span class="r">Redo.</span><span class="g">Kör.</span><span class="gr">Körkort.</span></h1>
+   <p>Vi hjälper dig hela vägen till körkortet, med en trygg och individanpassad utbildning, oavsett om du är nybörjare eller har kört tidigare.</p>
+   <div class="knappar">
+    <a class="knapp gron" href="#priser">Se paket och priser</a>
+    <a class="knapp ljus" href="tel:+46855085020">Ring och boka</a>
+   </div>
+   <div class="oppet">
+    <div><b>Körning</b>Mån–fre 08–20, även helger</div>
+    <div><b>Kontoret</b>Mån–tors 10–18, fre 10–16</div>
+   </div>
+  </div>
+  <div class="bildram upp">
+   <img src="bilder/bilen.jpg" alt="Telge Trafikskolas vita övningsbil med trafikljuslogo utanför skolan">
+   <div class="bricka"><b>299 kr</b><span>Testlektion, 40 min</span></div>
+  </div>
+ </div>
+</header>
+
+<section class="priser" id="priser">
+ <div class="wrap">
+  <div class="topp upp">
+   <div>
+    <span class="etikett"><span class="ljus3"><i></i><i></i><i></i></span> Körpaket</span>
+    <h2>Välj ditt paket</h2>
+   </div>
+   <p class="ingress">Lektionerna är 45 minuter. Alla köp gäller i tolv månader. Räntefri delbetalning upp till 24 månader via Resursbank.</p>
+  </div>
+  <div class="paket">
+   <div class="pk upp"><div class="prick" style="background:var(--gron)"></div><h3>Mini</h3><p class="inne">5 körlektioner à 45 min</p><div class="pris">3 190 <small>kr</small></div></div>
+   <div class="pk upp"><div class="prick" style="background:var(--gul)"></div><h3>Mellan</h3><p class="inne">10 körlektioner à 45 min</p><div class="pris">5 690 <small>kr</small></div></div>
+   <div class="pk upp"><div class="prick" style="background:var(--rod)"></div><h3>Stor</h3><p class="inne">15 körlektioner à 45 min</p><div class="pris">8 490 <small>kr</small></div></div>
+   <div class="pk upp"><div class="prick" style="background:var(--svart)"></div><h3>X Stor</h3><p class="inne">20 körlektioner à 45 min</p><div class="pris">11 000 <small>kr</small></div></div>
+  </div>
+  <div class="smaa">
+   <div class="sm upp"><div><b>Testlektion</b><span>40 minuter</span></div><div class="pris">299 kr</div></div>
+   <div class="sm upp"><div><b>Risk 1 + Risk 2</b><span>Riskettan och halkbanan</span></div><div class="pris">1 990 kr</div></div>
+   <div class="sm upp"><div><b>Nybörjarpaket</b><span>30 lektioner, böcker, Risk 1 + 2</span></div><div class="pris">19 390 kr</div></div>
+  </div>
+  <p class="not upp">7 % studentrabatt enligt villkoren i prislistan. Priserna är skolans aktuella erbjudanden och kan ändras.</p>
+ </div>
+</section>
+
+<section class="utb" id="utbildningar">
+ <div class="wrap">
+  <div class="upp">
+   <span class="etikett"><span class="ljus3"><i></i><i></i><i></i></span> Utbildningar</span>
+   <h2>Från moped till taxi</h2>
+   <p class="ingress">Du kan köra enbart hos oss eller kombinera med privat övningskörning.</p>
+  </div>
+  <div class="kort6">
+   <div class="k6 upp"><span class="tag" style="background:var(--gron);color:#fff">B-körkort</span><h3>Personbil</h3><p>Individanpassad utbildning med erfarna trafiklärare, hela vägen fram till godkänt körprov.</p></div>
+   <div class="k6 upp"><span class="tag" style="background:var(--gul);color:#15171a">Obligatorisk</span><h3>Riskutbildning 1</h3><p>Alkohol, droger, trötthet och andra beteenden som påverkar körförmågan. Tre timmar, giltig i fem år.</p></div>
+   <div class="k6 upp"><span class="tag" style="background:var(--rod);color:#fff">Halkbana</span><h3>Riskutbildning 2</h3><p>På Strängnäs motorbana, Åkers bilbana. Samling på trafikskolan och gemensam buss dit och hem.</p></div>
+   <div class="k6 upp"><span class="tag" style="background:#fff;color:#15171a">AM</span><h3>Moped klass 1</h3><p>EU-moped, 45 km/h. Teori i grupp, manöverbana och stadstrafik. Digital AM-bok ingår.</p><p class="liten">Nu 6 790 kr (ord. 9 490 kr)</p></div>
+   <div class="k6 upp"><span class="tag" style="background:#fff;color:#15171a">Yrke</span><h3>Taxiförare</h3><p>Komplett och strukturerad taxiförarutbildning i centrala Södertälje, fram till Trafikverkets prov.</p></div>
+   <div class="k6 upp"><span class="tag" style="background:#fff;color:#15171a">MC</span><h3>Risk 1 och 2 för MC</h3><p>De obligatoriska riskutbildningarna för motorcykel. Nya kurser planeras till våren 2027.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="halk" id="halkbana">
+ <div class="wrap">
+  <div class="upp">
+   <span class="etikett"><span class="ljus3"><i></i><i></i><i></i></span> Halkbana</span>
+   <h2>Risk 2, flera dagar i veckan</h2>
+   <p class="ingress">Vi hämtar och lämnar på trafikskolan. Bokning per telefon eller mejl, betalning 1 925 kr med Swish vid bokning.</p>
+   <div class="tider">
+    <div><b>Måndag</b><span>08.15 (på engelska)</span></div>
+    <div><b>Onsdag</b><span>08.15 och 11.45</span></div>
+    <div><b>Fredag</b><span>08.15 och 11.45</span></div>
+    <div><b>Lördag</b><span>09.00, utan transport</span></div>
+   </div>
+   <div class="sprak"><span>Svenska</span><span>Engelska</span><span>Arabiska</span></div>
+  </div>
+  <div class="ruta upp">
+   <h3>Så kommer du igång</h3>
+   <p style="color:var(--mjuk)">Vi hjälper dig hela vägen till uppkörning.</p>
+   <ol>
+    <li><b>Ansök om körkortstillstånd</b> via Körkortsportalen.</li>
+    <li><b>Börja med teori och körning</b> hos oss, eller kombinera med privat övningskörning.</li>
+    <li><b>Handledartillstånd</b> behövs för den som ska övningsköra med dig privat.</li>
+   </ol>
+   <a class="knapp gron" style="margin-top:26px" href="tel:+46855085020">Ring 08-550 850 20</a>
+  </div>
+ </div>
+</section>
+
+<section class="betal" id="betalning">
+ <div class="wrap">
+  <div class="upp">
+   <span class="etikett"><span class="ljus3"><i></i><i></i><i></i></span> Betalning och avbokning</span>
+   <h2>Tydliga villkor</h2>
+  </div>
+  <div class="tre">
+   <div class="upp"><h3>Betala i förskott</h3><p>Kort, bankgiro eller Swish. Räntefri delbetalning upp till 24 månader via Resursbank.</p></div>
+   <div class="upp"><h3>Avboka i tid</h3><p>Körlektioner och Risk 1 avbokas senast kl. 13.00 vardagen innan. Risk 2 senast 48 timmar innan.</p></div>
+   <div class="upp"><h3>Sjuk?</h3><p>Vid sjukdom gäller inte avbokningsreglerna, om du lämnar ett läkarintyg senast tre dagar efter.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+ <div class="wrap">
+  <div class="upp">
+   <span class="etikett"><span class="ljus3"><i></i><i></i><i></i></span> Kontakt</span>
+   <h2>Boka din första lektion</h2>
+   <p class="ingress">Ring receptionen eller mejla oss, så hjälper vi dig med allt från bokningar till teorifrågor.</p>
+   <div class="knappar" style="margin-top:26px">
+    <a class="knapp gron" href="tel:+46855085020">Ring 08-550 850 20</a>
+    <a class="knapp ljus" href="mailto:info@telgetrafikskola.se">Mejla oss</a>
+   </div>
+  </div>
+  <div class="kort upp">
+   <div><b>Adress</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Dalgatan+15a%2C+151+33+S%C3%B6dert%C3%A4lje">Dalgatan 15a, 151 33 Södertälje</a></div>
+   <div><b>Telefon</b><a href="tel:+46855085020">08-550 850 20</a></div>
+   <div><b>E-post</b><a href="mailto:info@telgetrafikskola.se">info@telgetrafikskola.se</a></div>
+   <div><b>Kontoret</b><span>Mån–tors 10–18, fre 10–16<br><small style="color:var(--mjuk)">Lunchstängt 13–14</small></span></div>
+   <div><b>Körning</b><span>Mån–fre 08–20, även helger</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="erbj">
+ <div class="boks upp">
+  <h2>Vill ni ha den här webbplatsen?</h2>
+  <p>Vi bygger den färdigt med era bilder, lägger in bokningen och håller priserna uppdaterade åt er.</p>
+  <div class="stor">495 kr/mån</div>
+  <p><b>de tre första månaderna, halva priset.</b> Därefter 990 kr/mån. Ingen startavgift och ingen bindningstid de tre första månaderna. Är ni inte nöjda efter första månaden betalar ni ingenting.</p>
+ </div>
+</section>
+
+<footer>Förslag gjort av Hamidi Partners · Bild och logotyp tillhör Telge Trafikskola och är hämtade från telgetrafikskola.se · <a href="mailto:farshad@hamidipartners.com">farshad@hamidipartners.com</a></footer>
+
+<div class="mobilbar"><a href="tel:+46855085020">Ring</a><a class="b" href="mailto:info@telgetrafikskola.se">Mejla</a></div>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('syns');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.upp').forEach(el=>io.observe(el));
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

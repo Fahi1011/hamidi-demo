@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Linneas Blomsterhörna – begravningsblommor i Göteborg (förslag)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--gron:#4f7a3a;--mork:#24301f;--salvia:#e9eee3;--papper:#fbfaf6;--text:#2b3128;--mjuk:#66705f;--ros:#b8566b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;color:var(--text);background:var(--papper);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.08}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.forslag{background:#111;color:#ddd;font-size:13px;text-align:center;padding:8px 16px}
+.forslag b{color:#fff}
+.etikett{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gron);margin-bottom:12px}
+h2{font-size:clamp(36px,4.4vw,56px);color:var(--mork)}
+.ingress{font-size:18px;color:var(--mjuk);max-width:600px;margin-top:14px}
+.knapp{display:inline-block;text-decoration:none;font-weight:600;font-size:15px;padding:14px 26px;border-radius:999px;background:var(--gron);color:#fff;transition:transform .2s,background .2s}
+.knapp:hover{transform:translateY(-2px);background:#3f6330}
+.knapp.ljus{background:#fff;color:var(--mork);border:1.5px solid #d8ded0}
+section{padding:100px 0}
+
+nav{background:rgba(251,250,246,.95);backdrop-filter:blur(8px);position:sticky;top:0;z-index:20;border-bottom:1px solid #e6e9e0}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+nav .logo img{height:64px;width:auto}
+nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
+nav ul a{text-decoration:none;color:var(--mjuk)}
+nav ul a:hover{color:var(--gron)}
+nav .knapp{padding:10px 18px;font-size:14px}
+
+.hero{padding:70px 0 90px;background:linear-gradient(180deg,var(--salvia),var(--papper))}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(48px,6vw,80px);color:var(--mork);margin:10px 0 18px}
+.hero h1 i{color:var(--gron)}
+.hero p{font-size:18.5px;color:var(--mjuk);max-width:480px;margin-bottom:28px}
+.knappar{display:flex;gap:12px;flex-wrap:wrap}
+.trio{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;align-items:end}
+.trio img{width:100%;aspect-ratio:7/10;object-fit:cover;border-radius:200px 200px 18px 18px;box-shadow:0 26px 50px -34px rgba(36,48,31,.55)}
+.trio img:nth-child(2){transform:translateY(-34px)}
+.fakta{display:flex;gap:36px;margin-top:40px;flex-wrap:wrap}
+.fakta b{display:block;font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:500;color:var(--gron);line-height:1}
+.fakta span{font-size:14px;color:var(--mjuk)}
+
+.steg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+.steg>div{background:#fff;border:1px solid #e6e9e0;border-radius:22px;padding:30px}
+.steg .nr{width:42px;height:42px;border-radius:50%;background:var(--salvia);color:var(--gron);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:24px}
+.steg h3{font-size:28px;color:var(--mork);margin:16px 0 6px}
+.steg p{color:var(--mjuk);font-size:15.5px}
+
+.galleri{background:#fff}
+.galleri .topp{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.flikar{display:flex;gap:8px;flex-wrap:wrap;margin-top:34px}
+.flikar button{font:inherit;font-size:14px;font-weight:500;border:1px solid #dfe4d8;background:var(--papper);color:var(--mjuk);padding:9px 16px;border-radius:999px;cursor:pointer}
+.flikar button.pa{background:var(--mork);border-color:var(--mork);color:#fff}
+.rutnat{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
+.rutnat figure{margin:0}
+.rutnat img{width:100%;aspect-ratio:7/10;object-fit:cover;border-radius:16px}
+.rutnat figcaption{font-size:14.5px;color:var(--text);margin-top:10px;line-height:1.45}
+.rutnat figcaption small{display:block;color:var(--mjuk);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.rutnat figure.dold{display:none}
+.prisrad{margin-top:34px;padding:22px 26px;background:var(--salvia);border-radius:18px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.prisrad b{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:500;color:var(--mork)}
+.prisrad span{color:var(--mjuk)}
+
+.kyrka .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.kyrka img{border-radius:24px;width:100%;aspect-ratio:7/10;object-fit:cover;max-height:600px}
+.lista{list-style:none;margin-top:24px;display:grid;gap:12px}
+.lista li{padding-left:28px;position:relative}
+.lista li::before{content:"";position:absolute;left:0;top:10px;width:12px;height:12px;border-radius:50%;background:var(--ros);opacity:.75}
+
+.om{background:var(--mork);color:#fff;text-align:center}
+.om h2{color:#fff;max-width:780px;margin:0 auto}
+.om p{color:#cfd8c8;max-width:620px;margin:18px auto 0;font-size:18px}
+.om .etikett{color:#b9d3a6}
+.om .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.om .chips span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;font-size:14.5px}
+
+.kontakt .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.kort{background:#fff;border:1px solid #e6e9e0;border-radius:22px;padding:12px 30px}
+.kort div{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px solid #eef0ea;font-size:15.5px}
+.kort div:last-child{border:0}
+.kort b{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gron);font-weight:600}
+.kort a{text-decoration:none}
+.kort small{display:block;color:var(--mjuk);font-size:13px;text-align:right}
+
+.erbj{padding:84px 0}
+.erbj .boks{max-width:760px;margin:0 auto;background:#fff;border:1px solid #e6e9e0;border-radius:24px;padding:48px;text-align:center;box-shadow:0 24px 60px -30px rgba(36,48,31,.3)}
+.erbj h2{font-size:36px}
+.erbj p{color:var(--mjuk);margin-top:12px}
+.erbj .stor{font-family:'Cormorant Garamond',serif;font-size:60px;color:var(--gron);margin-top:12px}
+footer{padding:34px 24px 44px;text-align:center;font-size:13px;color:var(--mjuk)}
+.mobilbar{display:none}
+
+.upp{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.upp.syns{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.upp{opacity:1;transform:none;transition:none}.knapp{transition:none}}
+
+@media (max-width:900px){
+ nav ul{display:none}
+ nav .wrap{height:68px}
+ nav .logo img{height:46px}
+ .hero{padding:40px 0 50px}
+ .hero .wrap,.kyrka .wrap,.kontakt .wrap{grid-template-columns:1fr;gap:40px}
+ .trio img:nth-child(2){transform:translateY(-18px)}
+ section{padding:72px 0}
+ .steg{grid-template-columns:1fr}
+ .rutnat{grid-template-columns:repeat(2,1fr);gap:14px}
+ .kyrka img{max-height:420px}
+ .erbj{padding:70px 20px}
+ .erbj .boks{padding:34px 24px}
+ .erbj .stor{font-size:48px}
+ body{padding-bottom:78px}
+ .mobilbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,250,246,.96);border-top:1px solid #e6e9e0}
+ .mobilbar a{text-align:center;text-decoration:none;font-weight:600;padding:14px;border-radius:14px;background:var(--mork);color:#fff}
+ .mobilbar a.b{background:var(--gron)}
+}
+</style>
+</head>
+<body>
+<div class="forslag"><b>Förslag:</b> ny webbplats för Linneas Blomsterhörna, gjord av Hamidi Partners med bilder och fakta från linneasblomsterhorna.se.</div>
+
+<nav>
+ <div class="wrap">
+  <a class="logo" href="#"><img src="bilder/logga.jpg" alt="Linneas Blomsterhörna"></a>
+  <ul>
+   <li><a href="#bestall">Så beställer du</a></li>
+   <li><a href="#dekorationer">Dekorationer</a></li>
+   <li><a href="#leverans">Leverans</a></li>
+   <li><a href="#kontakt">Kontakt</a></li>
+  </ul>
+  <a class="knapp" href="tel:+46707228325">Ring oss</a>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <span class="etikett">Begravningsbinderi i Göteborg</span>
+   <h1>Ett sista farväl, <i>bundet med omsorg</i></h1>
+   <p>Kransar, hjärtan, stående dekorationer och kistdekorationer. Vi kör ut till alla kyrkor och kapell i och runt Göteborg.</p>
+   <div class="knappar">
+    <a class="knapp" href="tel:+46707228325">Ring 070-722 83 25</a>
+    <a class="knapp ljus" href="#dekorationer">Se dekorationer</a>
+   </div>
+   <div class="fakta">
+    <div><b>40+ år</b><span>i branschen</span></div>
+    <div><b>800–2 200 kr</b><span>stående dekorationer</span></div>
+    <div><b>150 kr</b><span>leverans inom Göteborg</span></div>
+   </div>
+  </div>
+  <div class="trio">
+   <img src="bilder/snoflinga.jpg" alt="Stående dekoration med vita rosor">
+   <img src="bilder/alskad.jpg" alt="Hjärta av rosa rosor och grönt">
+   <img src="bilder/vintervit.jpg" alt="Krans med vita rosor">
+  </div>
+ </div>
+</header>
+
+<section id="bestall">
+ <div class="wrap">
+  <div class="upp">
+   <span class="etikett">Så beställer du</span>
+   <h2>Enkelt, personligt och i tid</h2>
+   <p class="ingress">Alla beställningar görs direkt med oss, per telefon eller mejl. Vi hjälper dig välja färger, blommor och storlek.</p>
+  </div>
+  <div class="steg">
+   <div class="upp"><div class="nr">1</div><h3>Ring eller mejla</h3><p>Berätta om ceremonin, vilken kyrka eller vilket kapell och vilka färger du tänker dig.</p></div>
+   <div class="upp"><div class="nr">2</div><h3>Betala enkelt</h3><p>Betalning sker vid beställning med Swish eller banköverföring, om inget annat överenskoms.</p></div>
+   <div class="upp"><div class="nr">3</div><h3>Vi levererar</h3><p>Vi kör ut dekorationen till kyrkan eller kapellet. 150 kr inom Göteborg, utanför staden enligt överenskommelse.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="galleri" id="dekorationer">
+ <div class="wrap">
+  <div class="topp upp">
+   <div>
+    <span class="etikett">Dekorationer</span>
+    <h2>Handbundet, varje gång</h2>
+   </div>
+   <p class="ingress">Ett urval av det vi har bundit. Alla dekorationer kan anpassas i färg och storlek.</p>
+  </div>
+  <div class="flikar upp" role="tablist">
+   <button class="pa" data-f="alla">Alla</button>
+   <button data-f="staende">Stående dekorationer</button>
+   <button data-f="hjarta">Hjärtan</button>
+   <button data-f="krans">Kransar</button>
+   <button data-f="kista">Kista och urna</button>
+  </div>
+  <div class="rutnat upp">
+   <figure data-k="hjarta"><img src="bilder/alskad.jpg" alt="Hjärta av rosa rosor" loading="lazy"><figcaption><small>Hjärta</small>Rosa rosor och grönt</figcaption></figure>
+   <figure data-k="staende"><img src="bilder/snovind.jpg" alt="Stående dekoration med röda och vita rosor" loading="lazy"><figcaption><small>Stående</small>Vita och röda rosor</figcaption></figure>
+   <figure data-k="krans"><img src="bilder/vintervit.jpg" alt="Krans med vita rosor" loading="lazy"><figcaption><small>Krans</small>Handgjord, med vita rosor</figcaption></figure>
+   <figure data-k="staende"><img src="bilder/hostlov.jpg" alt="Stående dekoration i varma färger" loading="lazy"><figcaption><small>Stående</small>I varma färger</figcaption></figure>
+   <figure data-k="hjarta"><img src="bilder/blavitt-hjarta.jpg" alt="Hjärta av vita rosor och blå hortensia" loading="lazy"><figcaption><small>Hjärta</small>Vita rosor och hortensia</figcaption></figure>
+   <figure data-k="staende"><img src="bilder/skira-liljor.jpg" alt="Skira liljor med delphinium" loading="lazy"><figcaption><small>Stående</small>Skira liljor med delphinium</figcaption></figure>
+   <figure data-k="krans"><img src="bilder/varmorgon.jpg" alt="Krans i rosa och vitt" loading="lazy"><figcaption><small>Krans</small>I rosa och vitt</figcaption></figure>
+   <figure data-k="kista"><img src="bilder/kistdekoration.jpg" alt="Kistdekoration i blå nyanser framför altaret" loading="lazy"><figcaption><small>Kista</small>Kistdekoration i blå nyanser</figcaption></figure>
+   <figure data-k="staende"><img src="bilder/frostmorgon.jpg" alt="Stående dekoration med gula rosor" loading="lazy"><figcaption><small>Stående</small>Gula rosor och brudslöja</figcaption></figure>
+   <figure data-k="kista"><img src="bilder/rosenkrans.jpg" alt="Urnkrans i vita nyanser" loading="lazy"><figcaption><small>Urna</small>Urnkrans i vita nyanser</figcaption></figure>
+   <figure data-k="staende"><img src="bilder/sensommardag.jpg" alt="Stående dekoration med orange rosor och germini" loading="lazy"><figcaption><small>Stående</small>Orange rosor och germini</figcaption></figure>
+   <figure data-k="krans"><img src="bilder/vinterbla.jpg" alt="Krans i vitt och blått" loading="lazy"><figcaption><small>Krans</small>I vitt och blått</figcaption></figure>
+  </div>
+  <div class="prisrad upp"><b>Stående dekorationer 800–2 200 kr</b><span>Priset beror på storlek och blomval. Kontakta oss för övriga priser.</span></div>
+ </div>
+</section>
+
+<section class="kyrka" id="leverans">
+ <div class="wrap">
+  <img class="upp" src="bilder/kistdekoration.jpg" alt="Kistdekoration i blått och vitt i kyrkan">
+  <div class="upp">
+   <span class="etikett">Leverans</span>
+   <h2>Till alla kyrkor och kapell i och runt Göteborg</h2>
+   <p class="ingress">Vi kör ut dekorationen direkt till kyrkan eller kapellet.</p>
+   <ul class="lista">
+    <li>Fast avgift 150 kr för leverans inom Göteborg</li>
+    <li>Utanför Göteborg kommer vi överens om frakten vid beställning</li>
+    <li>Begravningsband kan läggas till dekorationen</li>
+    <li>Alla priser i SEK inklusive moms</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="om">
+ <div class="wrap upp">
+  <span class="etikett">Om oss</span>
+  <h2>Över 40 år med blommor för sorg och högtid</h2>
+  <p>Linneas Blomsterhörna finns i Partihallarna i Göteborg och har varit aktiva i över 40 år. Vi tillhandahåller blommor till alla typer av sorg- och högtidsdagar.</p>
+  <div class="chips"><span>Snittblommor</span><span>Begravningsbinderi</span><span>Handbuketter</span><span>Krukväxter</span><span>Högtidsdagar</span></div>
+ </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+ <div class="wrap">
+  <div class="upp">
+   <span class="etikett">Kontakt</span>
+   <h2>Ring oss, så hjälper vi dig</h2>
+   <p class="ingress">Vi tar emot beställningar per telefon och mejl.</p>
+   <div class="knappar" style="margin-top:26px">
+    <a class="knapp" href="tel:+46707228325">Ring 070-722 83 25</a>
+    <a class="knapp ljus" href="mailto:info@linneasblomsterhorna.se">Mejla oss</a>
+   </div>
+  </div>
+  <div class="kort upp">
+   <div><b>Telefon</b><a href="tel:+46707228325">070-722 83 25</a></div>
+   <div><b>E-post</b><a href="mailto:info@linneasblomsterhorna.se">info@linneasblomsterhorna.se</a></div>
+   <div><b>Öppettider</b><span>Endast telefonbokningar</span></div>
+   <div><b>Postadress</b><span>Norra Dalhemsvägen 19, 423 61 Torslanda<small>Endast för post</small></span></div>
+  </div>
+ </div>
+</section>
+
+<section class="erbj">
+ <div class="boks upp">
+  <h2>Vill ni ha den här webbplatsen?</h2>
+  <p>Vi bygger den färdigt med era bilder och håller allt uppdaterat åt er.</p>
+  <div class="stor">495 kr/mån</div>
+  <p><b>de tre första månaderna, halva priset.</b> Därefter 990 kr/mån. Ingen startavgift och ingen bindningstid de tre första månaderna. Är ni inte nöjda efter första månaden betalar ni ingenting.</p>
+ </div>
+</section>
+
+<footer>Förslag gjort av Hamidi Partners · Bilder tillhör Linneas Blomsterhörna och är hämtade från linneasblomsterhorna.se · <a href="mailto:farshad@hamidipartners.com">farshad@hamidipartners.com</a></footer>
+
+<div class="mobilbar"><a href="tel:+46707228325">Ring</a><a class="b" href="mailto:info@linneasblomsterhorna.se">Mejla</a></div>
+
+<script>
+document.querySelectorAll('.flikar button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.flikar button').forEach(x=>x.classList.remove('pa'));b.classList.add('pa');
+ document.querySelectorAll('.rutnat figure').forEach(f=>f.classList.toggle('dold',b.dataset.f!=='alla'&&f.dataset.k!==b.dataset.f));
+});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('syns');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.upp').forEach(el=>io.observe(el));
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

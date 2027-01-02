@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tolkens Trafikskola – körkort i Arvika (förslag)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bla:#04529c;--mork:#05223f;--rod:#d9262c;--is:#eef4fa;--text:#15202b;--mjuk:#5a6673;--linje:#dfe6ee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;font-weight:700;line-height:1.06;letter-spacing:-.02em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.forslag{background:#000;color:#ccc;font-size:13px;text-align:center;padding:8px 16px}
+.forslag b{color:#fff}
+.etikett{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--bla);margin-bottom:12px}
+h2{font-size:clamp(32px,4.2vw,52px);color:var(--mork)}
+.ingress{font-size:18px;color:var(--mjuk);max-width:600px;margin-top:14px}
+.knapp{display:inline-block;text-decoration:none;font-weight:700;font-size:15.5px;padding:15px 26px;border-radius:12px;background:var(--rod);color:#fff;transition:transform .2s,background .2s}
+.knapp:hover{transform:translateY(-2px);background:#b91f24}
+.knapp.ljus{background:#fff;color:var(--mork)}
+.knapp.bla{background:var(--bla)}
+section{padding:100px 0}
+
+.marke{display:flex;align-items:center;gap:12px;text-decoration:none}
+.skylt{width:34px;height:42px;background:var(--bla);border:2px solid #fff;outline:1px solid var(--bla);border-radius:4px;position:relative;flex:none}
+.skylt::before{content:"";position:absolute;left:50%;top:6px;width:6px;height:24px;margin-left:-3px;background:#fff}
+.skylt::after{content:"";position:absolute;left:50%;top:6px;width:16px;height:6px;margin-left:-8px;background:var(--rod)}
+.marke b{font-family:Sora,sans-serif;font-size:19px;line-height:1;color:#fff}
+.marke small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#cfe0f1;margin-top:3px}
+
+.hero{position:relative;min-height:calc(100svh - 34px);display:flex;flex-direction:column;color:#fff;overflow:hidden;background:var(--mork)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,34,63,.88) 0%,rgba(5,34,63,.6) 50%,rgba(5,34,63,.15) 85%),linear-gradient(180deg,rgba(5,34,63,.6) 0%,rgba(5,34,63,.1) 40%,rgba(5,34,63,.75) 100%)}
+.hero nav,.hero .inn{position:relative;z-index:2}
+.hero nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.hero nav ul{display:flex;gap:28px;list-style:none;font-weight:600;font-size:14.5px}
+.hero nav ul a{text-decoration:none;color:#e2ecf6}
+.hero nav .knapp{padding:11px 18px;font-size:14px}
+.hero .inn{margin-top:auto;padding-bottom:64px}
+.hero h1{font-size:clamp(44px,5.4vw,76px);max-width:760px;margin:10px 0 18px}
+.hero h1 i{font-style:normal;color:#9cc7f0}
+.hero p{font-size:19px;color:#dbe6f1;max-width:560px;margin-bottom:28px}
+.knappar{display:flex;gap:12px;flex-wrap:wrap}
+.hero .over{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:#9cc7f0}
+
+.band{background:var(--bla);color:#fff}
+.band .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:30px;padding-bottom:30px}
+.band b{display:block;font-family:Sora,sans-serif;font-size:26px;line-height:1.1}
+.band span{font-size:14px;color:#cfe0f1}
+
+.utb .rutor{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}
+.ru{border:1.5px solid var(--linje);border-radius:20px;padding:28px;background:#fff}
+.ru .ikon{width:44px;height:44px;border-radius:12px;background:var(--is);display:flex;align-items:center;justify-content:center;color:var(--bla);font-family:Sora,sans-serif;font-weight:800;font-size:16px}
+.ru h3{font-size:23px;margin:16px 0 8px;color:var(--mork)}
+.ru p{color:var(--mjuk);font-size:15px}
+
+.priser{background:var(--is)}
+.priser .topp{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.paket{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.pk{background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.pk h3{font-size:20px;color:var(--mork)}
+.pk ul{list-style:none;margin:14px 0 20px;display:grid;gap:6px;color:var(--mjuk);font-size:14.5px;flex:1}
+.pk li::before{content:"✓";color:var(--bla);font-weight:700;margin-right:8px}
+.pk .pris{font-family:Sora,sans-serif;font-size:34px;font-weight:800;color:var(--mork);line-height:1}
+.pk .pris small{font-family:Inter,sans-serif;font-size:14px;color:var(--mjuk);font-weight:600}
+.styck{margin-top:22px;background:#fff;border-radius:20px;padding:10px 28px;display:grid;grid-template-columns:1fr 1fr;column-gap:50px}
+.styck div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--linje);font-size:15.5px}
+.styck b{font-weight:700;white-space:nowrap}
+.not{margin-top:18px;color:var(--mjuk);font-size:14.5px}
+
+.intensiv .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.lista{list-style:none;margin-top:24px;display:grid;gap:14px}
+.lista li{padding-left:34px;position:relative}
+.lista li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:6px;background:var(--rod)}
+.lista li b{color:var(--mork)}
+.veckor{background:var(--mork);color:#fff;border-radius:26px;padding:36px}
+.veckor h3{font-size:26px;margin-bottom:18px}
+.veckor div{display:flex;justify-content:space-between;gap:18px;padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}
+.veckor span{color:#b9cde0}
+.veckor .pris{margin-top:20px;font-size:14.5px;color:#b9cde0}
+.veckor .pris b{display:block;font-family:Sora,sans-serif;font-size:30px;color:#fff}
+
+.sprak{background:var(--mork);color:#fff}
+.sprak h2{color:#fff}
+.sprak .etikett{color:#9cc7f0}
+.sprak .ingress{color:#b9cde0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;font-size:14.5px}
+.chips span.hel{background:#fff;color:var(--mork);border-color:#fff;font-weight:600}
+
+.pagang .lista2{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.pg{border:1.5px solid var(--linje);border-radius:18px;padding:24px}
+.pg .datum{font-family:Sora,sans-serif;font-size:30px;font-weight:800;color:var(--rod);line-height:1}
+.pg h3{font-size:19px;margin:10px 0 4px;color:var(--mork)}
+.pg p{color:var(--mjuk);font-size:14.5px}
+
+.kontakt{background:var(--is)}
+.kontakt .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.kort{background:#fff;border-radius:22px;padding:10px 28px}
+.kort div{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px solid var(--linje);font-size:15.5px}
+.kort div:last-child{border:0}
+.kort b{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--bla)}
+.kort a{text-decoration:none}
+.kort span{text-align:right}
+
+.erbj{padding:84px 0}
+.erbj .boks{max-width:760px;margin:0 auto;border:1.5px solid var(--linje);border-radius:26px;padding:48px;text-align:center;box-shadow:0 24px 60px -30px rgba(5,34,63,.3)}
+.erbj h2{font-size:34px}
+.erbj p{color:var(--mjuk);margin-top:12px}
+.erbj .stor{font-family:Sora,sans-serif;font-weight:800;font-size:56px;color:var(--bla);margin-top:14px}
+footer{padding:34px 24px 44px;text-align:center;font-size:13px;color:var(--mjuk)}
+.mobilbar{display:none}
+
+.upp{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.upp.syns{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.upp{opacity:1;transform:none;transition:none}.knapp{transition:none}}
+
+@media (max-width:980px){
+ .hero nav ul{display:none}
+ .paket{grid-template-columns:repeat(2,1fr)}
+ .utb .rutor,.pagang .lista2{grid-template-columns:1fr}
+ .band .wrap{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+ .hero{min-height:620px}
+ .hero nav .wrap{height:70px}
+ .hero .inn{padding-bottom:40px}
+ .hero h1{font-size:clamp(40px,11vw,56px)}
+ .hero p{font-size:16.5px}
+ section{padding:72px 0}
+ .intensiv .wrap,.kontakt .wrap{grid-template-columns:1fr;gap:40px}
+ .styck{grid-template-columns:1fr}
+ .veckor{padding:28px}
+ .erbj{padding:70px 20px}
+ .erbj .boks{padding:34px 24px}
+ .erbj .stor{font-size:46px}
+ body{padding-bottom:78px}
+ .mobilbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--linje)}
+ .mobilbar a{text-align:center;text-decoration:none;font-weight:700;padding:14px;border-radius:14px;background:var(--mork);color:#fff}
+ .mobilbar a.b{background:var(--rod)}
+}
+@media (max-width:520px){.paket{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="forslag"><b>Förslag:</b> ny webbplats för Tolkens Trafikskola, gjord av Hamidi Partners med bild och fakta från tolkenstrafikskola.se.</div>
+
+<header class="hero">
+ <img src="bilder/bilarna.jpg" alt="Tolkens Trafikskolas två övningsbilar på torget i Arvika">
+ <nav>
+  <div class="wrap">
+   <a class="marke" href="#"><span class="skylt" aria-hidden="true"></span><span><b>Tolkens Trafikskola</b><small>Arvika</small></span></a>
+   <ul>
+    <li><a href="#utbildningar">Utbildningar</a></li>
+    <li><a href="#priser">Priser</a></li>
+    <li><a href="#intensivkurs">Intensivkurs</a></li>
+    <li><a href="#kontakt">Kontakt</a></li>
+   </ul>
+   <a class="knapp" href="tel:+46702243308">Ring oss</a>
+  </div>
+ </nav>
+ <div class="wrap inn">
+  <div class="over">Trafikskola mitt i Arvika</div>
+  <h1>Körkort i din takt, <i>eller intensivt med boende.</i></h1>
+  <p>Hos oss står du i centrum, oavsett om du gör hela eller delar av din körkortsutbildning här. Individanpassat, med hög kvalitet.</p>
+  <div class="knappar">
+   <a class="knapp" href="#priser">Se priser</a>
+   <a class="knapp ljus" href="#intensivkurs">Intensivkurs med boende</a>
+  </div>
+ </div>
+</header>
+
+<div class="band">
+ <div class="wrap">
+  <div><b>980 kr</b><span>körlektion, 60 min</span></div>
+  <div><b>Manuell och automat</b><span>välj växellåda</span></div>
+  <div><b>3 språk</b><span>undervisning på svenska, engelska och albanska</span></div>
+  <div><b>Torggatan 10</b><span>mitt i Arvika</span></div>
+ </div>
+</div>
+
+<section class="utb" id="utbildningar">
+ <div class="wrap">
+  <div class="upp">
+   <span class="etikett">Utbildningar</span>
+   <h2>Från moped till tungt släp</h2>
+  </div>
+  <div class="rutor">
+   <div class="ru upp"><div class="ikon">B</div><h3>Personbil</h3><p>Körlektioner på 60 minuter, i manuell eller automatväxlad bil. Allt fler väljer automat, det går oftast snabbare och blir billigare.</p></div>
+   <div class="ru upp"><div class="ikon">AM</div><h3>AM-körkort</h3><p>10 timmars teori och 7 timmar praktisk körning. Alla moment är obligatoriska. 6 900 kr komplett.</p></div>
+   <div class="ru upp"><div class="ikon">R</div><h3>Riskutbildning 1 och 2</h3><p>Riskettan och risktvåan för bil, som krävs innan du kan göra prov hos Trafikverket.</p></div>
+   <div class="ru upp"><div class="ikon">BE</div><h3>Tungt släp, BE/96</h3><p>Körlektioner på 120 minuter för dig som ska dra tyngre släp.</p></div>
+   <div class="ru upp"><div class="ikon">I</div><h3>Intensivkurs</h3><p>Från måndag till onsdag veckan efter, med eget rum på vandrarhem mitt emot skolan.</p></div>
+   <div class="ru upp"><div class="ikon">T</div><h3>Digitalt teorimaterial</h3><p>Teorifrågor på svenska, engelska och arabiska, och ytterligare nio språk.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="priser" id="priser">
+ <div class="wrap">
+  <div class="topp upp">
+   <div>
+    <span class="etikett">Priser bil</span>
+    <h2>Paket som passar</h2>
+   </div>
+   <p class="ingress">Alla paket innehåller digitalt teorimaterial och säkerhetskontroll. Trafikverkets avgifter för prov ingår inte.</p>
+  </div>
+  <div class="paket">
+   <div class="pk upp"><h3>Paket 1</h3><ul><li>5 körlektioner, 60 min</li><li>Digitalt teorimaterial</li><li>Säkerhetskontroll</li></ul><div class="pris">5 500 <small>kr</small></div></div>
+   <div class="pk upp"><h3>Paket 2</h3><ul><li>6 körlektioner, 60 min</li><li>Risk 1 och Risk 2</li><li>Teorimaterial och säkerhetskontroll</li></ul><div class="pris">10 500 <small>kr</small></div></div>
+   <div class="pk upp"><h3>Paket 3</h3><ul><li>10 körlektioner, 60 min</li><li>Risk 1 och Risk 2</li><li>Teorimaterial och säkerhetskontroll</li></ul><div class="pris">13 500 <small>kr</small></div></div>
+   <div class="pk upp"><h3>Paket 4</h3><ul><li>13 körlektioner, 60 min</li><li>Risk 1 och Risk 2</li><li>Teorimaterial och säkerhetskontroll</li></ul><div class="pris">15 500 <small>kr</small></div></div>
+  </div>
+  <div class="styck upp">
+   <div><span>Körlektion bil, 60 min</span><b>980 kr</b></div>
+   <div><span>11 körlektioner</span><b>9 800 kr</b></div>
+   <div><span>Risk 1 bil</span><b>950 kr</b></div>
+   <div><span>Risk 2 bil</span><b>3 200 kr</b></div>
+   <div><span>Digitalt teorimaterial</span><b>950 kr</b></div>
+   <div><span>Hyra av bil vid körprov</span><b>1 000 kr</b></div>
+   <div><span>AM-paket</span><b>6 900 kr</b></div>
+   <div><span>Körlektion BE/96, 120 min</span><b>2 400 kr</b></div>
+  </div>
+  <p class="not upp">Betala med Swish, kort eller bankgiro före lektionen. Avbokning senast 24 timmar innan.</p>
+ </div>
+</section>
+
+<section class="intensiv" id="intensivkurs">
+ <div class="wrap">
+  <div class="upp">
+   <span class="etikett">Intensivkurs med boende</span>
+   <h2>Åk hem med körkortet</h2>
+   <p class="ingress">För dig som vill ta körkortet på kort tid. Vi sätter upp målet att du ska kunna åka hem med ett körkort när utbildningen är klar.</p>
+   <ul class="lista">
+    <li><b>Eget rum i nio nätter</b> på vandrarhemmet Go to Sleep, mitt emot skolan</li>
+    <li><b>Sänglinne och städning</b> ingår under hela kursen</li>
+    <li><b>Teorin direkt</b>: digital körkortsbok och teorifrågor när du anmäler dig</li>
+    <li><b>Medboende</b> går bra, 250 kr per natt</li>
+   </ul>
+  </div>
+  <div class="veckor upp">
+   <h3>Så ser kursen ut</h3>
+   <div><b>Vecka 1 (jämn vecka)</b><span>Incheckning måndag, lunchtid</span></div>
+   <div><b>Vecka 2 (udda vecka)</b><span>Utcheckning onsdag, lunchtid</span></div>
+   <div><b>In- och utcheckning</b><span>På Hotell Scandic</span></div>
+   <p class="pris"><b>1 900 kr</b>i anmälningsavgift bekräftar platsen och dras av från intensivpaketet.</p>
+   <a class="knapp" style="margin-top:22px" href="mailto:info@tolkenstrafikskola.se?subject=Intensivkurs">Fråga om lediga veckor</a>
+  </div>
+ </div>
+</section>
+
+<section class="sprak">
+ <div class="wrap upp">
+  <span class="etikett">Språk</span>
+  <h2>Vi förstår dig</h2>
+  <p class="ingress">Vi undervisar på svenska, engelska och albanska. Teorifrågorna finns på svenska, engelska och arabiska, och är AI-översatta till nio språk till.</p>
+  <div class="chips">
+   <span class="hel">Svenska</span><span class="hel">Engelska</span><span class="hel">Arabiska</span>
+   <span>Persiska</span><span>Turkiska</span><span>Somaliska</span><span>Thailändska</span><span>Albanska</span><span>Spanska</span><span>Kurdiska (sorani)</span><span>Ryska</span><span>Tigrinska</span>
+  </div>
+ </div>
+</section>
+
+<section class="pagang">
+ <div class="wrap">
+  <div class="upp">
+   <span class="etikett">På gång</span>
+   <h2>Nästa kurstillfällen</h2>
+  </div>
+  <div class="lista2">
+   <div class="pg upp"><div class="datum">14/1</div><h3>Risk 1, bil</h3><p>Kl. 09.00 · lediga platser</p></div>
+   <div class="pg upp"><div class="datum">27/1</div><h3>AM-utbildning</h3><p>Onsdag och torsdag 15.30–20.30 · lediga platser</p></div>
+   <div class="pg upp"><div class="datum">31/3</div><h3>AM-utbildning</h3><p>Onsdag och torsdag 13.00–18.00 · lediga platser</p></div>
+  </div>
+  <p class="not upp">Risk 2 för bil: kontakta kontoret för nästa tillfälle.</p>
+ </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+ <div class="wrap">
+  <div class="upp">
+   <span class="etikett">Kontakt</span>
+   <h2>Välkommen att ta körkortet hos oss</h2>
+   <p class="ingress">Ring, mejla eller skriv till oss, så hör vi av oss så fort vi kan.</p>
+   <div class="knappar" style="margin-top:26px">
+    <a class="knapp" href="tel:+46702243308">Ring 070-224 33 08</a>
+    <a class="knapp bla" href="mailto:info@tolkenstrafikskola.se">Mejla oss</a>
+   </div>
+  </div>
+  <div class="kort upp">
+   <div><b>Adress</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Torggatan+10%2C+671+31+Arvika">Torggatan 10, 671 31 Arvika</a></div>
+   <div><b>Telefon</b><a href="tel:+46702243308">070-224 33 08</a></div>
+   <div><b>E-post</b><a href="mailto:info@tolkenstrafikskola.se">info@tolkenstrafikskola.se</a></div>
+   <div><b>Öppettider</b><span>Mån–tors 08.00–17.30<br>Fre 08.00–16.30</span></div>
+   <div><b>Lunch</b><span>11.30–13.30</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="erbj">
+ <div class="boks upp">
+  <h2>Vill ni ha den här webbplatsen?</h2>
+  <p>Vi bygger den färdigt med era bilder, lägger in bokningen och håller kursdatumen uppdaterade åt er.</p>
+  <div class="stor">495 kr/mån</div>
+  <p><b>de tre första månaderna, halva priset.</b> Därefter 990 kr/mån. Ingen startavgift och ingen bindningstid de tre första månaderna. Är ni inte nöjda efter första månaden betalar ni ingenting.</p>
+ </div>
+</section>
+
+<footer>Förslag gjort av Hamidi Partners · Bilden tillhör Tolkens Trafikskola och är hämtad från tolkenstrafikskola.se · <a href="mailto:farshad@hamidipartners.com">farshad@hamidipartners.com</a></footer>
+
+<div class="mobilbar"><a href="tel:+46702243308">Ring</a><a class="b" href="mailto:info@tolkenstrafikskola.se">Mejla</a></div>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('syns');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.upp').forEach(el=>io.observe(el));
+</script>
+<script data-goatcounter="https://hamidipartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
